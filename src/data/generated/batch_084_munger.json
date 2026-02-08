@@ -1,0 +1,212 @@
+[
+    {
+        "id": "wisdom-munger-001",
+        "title": "Inversion",
+        "category": "psychology",
+        "source": {
+            "book": "Poor Charlie's Almanack",
+            "author": "Charlie Munger"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Inversion",
+                "content": "Invert, always invert. Instead of asking how to succeed, ask how to fail - then avoid that. Many problems are best solved backwards."
+            },
+            {
+                "type": "explanation",
+                "title": "The Backwards Solution",
+                "content": "It's often easier to know what will fail than what will succeed. Identify the failure paths and avoid them. What remains may succeed.\n\nAvoid stupidity rather than seek brilliance."
+            },
+            {
+                "type": "example",
+                "title": "The Investment Inversion",
+                "content": "Instead of asking 'what's a good investment?' ask 'how do people lose money?' Avoid those ways. What remains has better odds.\n\nThe inversion clarified the path."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Take your goal and invert it: how would you guarantee failure?",
+                    "List all the ways to fail",
+                    "Avoid those ways systematically",
+                    "What remains is more likely to succeed"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Invert, always invert.",
+                "quoteAuthor": "Charlie Munger"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-munger-002",
+        "title": "The Latticework of Mental Models",
+        "category": "psychology",
+        "source": {
+            "book": "Poor Charlie's Almanack",
+            "author": "Charlie Munger"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Latticework of Mental Models",
+                "content": "You need models from multiple disciplines: psychology, economics, physics, biology. Hang them on a latticework of theory. Use multiple models, not just one."
+            },
+            {
+                "type": "explanation",
+                "title": "The Multi-Model Mind",
+                "content": "The person with one model applies it everywhere - like the hammer seeing all nails. With many models, you can see problems from multiple angles.\n\nBuild your latticework."
+            },
+            {
+                "type": "example",
+                "title": "The Cross-Disciplinary Solution",
+                "content": "A business problem might be illuminated by evolutionary biology (competition), psychology (motivation), and physics (leverage). Each model reveals something new.\n\nThe models combined to see what each alone couldn't."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Learn the core models from major disciplines",
+                    "When facing a problem, apply multiple models",
+                    "Don't be the hammer seeing only nails",
+                    "Build your latticework with diverse mental models"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "You need a latticework of mental models.",
+                "quoteAuthor": "Charlie Munger"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-munger-003",
+        "title": "Circle of Competence",
+        "category": "psychology",
+        "source": {
+            "book": "Poor Charlie's Almanack",
+            "author": "Charlie Munger"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Circle of Competence",
+                "content": "Know your circle of competence and stay inside it. The size of the circle isn't what matters; knowing the edge is. Outside your circle, you're guessing."
+            },
+            {
+                "type": "explanation",
+                "title": "Know Your Edge",
+                "content": "You can expand your circle, but you can never know everything. The key is knowing where your competence ends. Inside, you have an edge. Outside, you're average.\n\nStay where you have an edge."
+            },
+            {
+                "type": "example",
+                "title": "The Focused Investor",
+                "content": "Buffett avoids tech stocks he doesn't understand. His circle is smaller but he knows its edge. Others with bigger but undefined circles make more mistakes.\n\nKnowing the edge beat expanding the circle."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Map your circle of competence",
+                    "Identify clearly where it ends",
+                    "Stay inside for big decisions",
+                    "Expand deliberately, but always know the edge"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Know your circle of competence and stay inside it.",
+                "quoteAuthor": "Charlie Munger"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-munger-004",
+        "title": "Avoiding Stupidity",
+        "category": "psychology",
+        "source": {
+            "book": "Poor Charlie's Almanack",
+            "author": "Charlie Munger"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Avoiding Stupidity",
+                "content": "It's remarkable how much long-term advantage people like us have gotten by trying to be consistently not stupid, instead of trying to be very intelligent."
+            },
+            {
+                "type": "explanation",
+                "title": "The Stupidity Avoidance",
+                "content": "Intelligence is overrated; avoiding stupidity is underrated. Most failures come not from lack of brilliance but from obvious mistakes. Avoid the obvious errors.\n\nNot stupid beats trying to be brilliant."
+            },
+            {
+                "type": "example",
+                "title": "The Conservative Success",
+                "content": "A conservative investor avoids all obvious mistakes. Over decades, this beats the 'brilliant' investor who occasionally makes spectacular errors.\n\nThe avoidance of stupidity won."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify the obvious ways to fail in your domain",
+                    "Systematically avoid them",
+                    "Don't try to be brilliant; try to be non-stupid",
+                    "Long-term success comes from error avoidance"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Be consistently not stupid rather than very intelligent.",
+                "quoteAuthor": "Charlie Munger"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-munger-005",
+        "title": "Sit on Your Ass",
+        "category": "psychology",
+        "source": {
+            "book": "Poor Charlie's Almanack",
+            "author": "Charlie Munger"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Sit on Your Ass",
+                "content": "The big money is not in the buying and selling, but in the waiting. Patience is the edge most lack. Sit on your ass and wait for clear opportunities."
+            },
+            {
+                "type": "explanation",
+                "title": "The Patience Edge",
+                "content": "Most people are impatient. They trade, they act, they stay busy. The patient wait for fat pitches and then swing hard. Inaction is often the best action.\n\nPatience is a competitive advantage."
+            },
+            {
+                "type": "example",
+                "title": "The Patient Capital",
+                "content": "Berkshire sometimes goes years without a major acquisition. They wait for the right opportunity. When it comes, they act decisively.\n\nThe waiting created the edge."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Be willing to wait for the right opportunity",
+                    "Don't act just to feel productive",
+                    "Inaction is sometimes the best action",
+                    "Patience is your edge over the impatient masses"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The big money is in the waiting.",
+                "quoteAuthor": "Charlie Munger"
+            }
+        ]
+    }
+]

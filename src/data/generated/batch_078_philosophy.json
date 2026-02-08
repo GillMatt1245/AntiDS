@@ -1,0 +1,212 @@
+[
+    {
+        "id": "philosophy-schopenhauer-001",
+        "title": "Life Is Suffering",
+        "category": "philosophy",
+        "source": {
+            "book": "The World as Will and Representation",
+            "author": "Arthur Schopenhauer"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Life Is Suffering",
+                "content": "Life oscillates between suffering and boredom. We want, we get, we're bored. We want again, we suffer in wanting. This is the human condition."
+            },
+            {
+                "type": "explanation",
+                "title": "The Pendulum",
+                "content": "Desire creates suffering until satisfied. Satisfaction creates boredom that drives new desire. The cycle is endless.\n\nUnderstanding this cycle is the beginning of wisdom."
+            },
+            {
+                "type": "example",
+                "title": "The Acquisition Cycle",
+                "content": "Someone wants a car desperately - suffers until they get it. Brief pleasure, then boredom. Now they want a better car. The cycle repeats.\n\nThe wanting never ends."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Recognize the suffering/boredom oscillation in your life",
+                    "Don't expect satisfaction to last - it won't",
+                    "Find meaning beyond the acquisition cycle",
+                    "Understand the pattern to transcend it"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Life oscillates between suffering and boredom.",
+                "quoteAuthor": "Arthur Schopenhauer"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-kierkegaard-001",
+        "title": "The Leap of Faith",
+        "category": "philosophy",
+        "source": {
+            "book": "Fear and Trembling",
+            "author": "Søren Kierkegaard"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Leap of Faith",
+                "content": "Some things can't be reasoned into - they require a leap. Faith, commitment, major life choices - at some point, you must leap beyond what reason can guarantee."
+            },
+            {
+                "type": "explanation",
+                "title": "Beyond Reason",
+                "content": "Reason takes you far but not all the way. The final step in any major commitment is a leap into the unknown. You can't think your way there.\n\nEventually, you must jump."
+            },
+            {
+                "type": "example",
+                "title": "The Life Partner",
+                "content": "You can't reason your way into certainty about a life partner. At some point, you take the leap - or you don't. Analysis only goes so far.\n\nThe leap committed where reason couldn't."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Recognize where analysis has reached its limit",
+                    "Accept that some decisions require leaping beyond proof",
+                    "Don't let analysis paralysis prevent commitment",
+                    "At some point, leap"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Some things require a leap beyond reason.",
+                "quoteAuthor": "Søren Kierkegaard"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-camus-001",
+        "title": "The Absurd Hero",
+        "category": "philosophy",
+        "source": {
+            "book": "The Myth of Sisyphus",
+            "author": "Albert Camus"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Absurd Hero",
+                "content": "We must imagine Sisyphus happy. Condemned to roll a boulder up a hill forever, he finds meaning in the task itself. The struggle itself is enough."
+            },
+            {
+                "type": "explanation",
+                "title": "Meaning In the Meaningless",
+                "content": "Life may be absurd - no cosmic meaning. But the absurd hero creates meaning through engagement with the task. The struggle becomes the meaning.\n\nThe absurd is not despair; it's liberation."
+            },
+            {
+                "type": "example",
+                "title": "The Passionate Worker",
+                "content": "Someone works hard at a job that will ultimately be forgotten. But they find meaning in the work itself, not in permanent results. They're Sisyphus, happy.\n\nThe task became its own meaning."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Accept that there may be no cosmic meaning",
+                    "Find meaning in the struggle itself",
+                    "Let the engagement be the reward",
+                    "Imagine Sisyphus happy - then be him"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "We must imagine Sisyphus happy.",
+                "quoteAuthor": "Albert Camus"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-sartre-001",
+        "title": "Existence Precedes Essence",
+        "category": "philosophy",
+        "source": {
+            "book": "Existentialism Is a Humanism",
+            "author": "Jean-Paul Sartre"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Existence Precedes Essence",
+                "content": "You exist first, then you create yourself. There is no pre-defined human nature you must follow. You are what you make yourself to be."
+            },
+            {
+                "type": "explanation",
+                "title": "Radical Freedom",
+                "content": "A knife is designed before it exists - essence precedes existence. Humans exist first and create their essence through choices. You are your choices.\n\nThis is terrifying freedom."
+            },
+            {
+                "type": "example",
+                "title": "The Self-Creator",
+                "content": "Someone rejects the identity given by family and society. They create themselves through choices: career, values, relationships. They authored themselves.\n\nThey created their own essence."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Reject the idea of a fixed human nature you must follow",
+                    "Recognize that you create yourself through choices",
+                    "Take responsibility for what you become",
+                    "Author yourself deliberately"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Existence precedes essence. You create yourself.",
+                "quoteAuthor": "Jean-Paul Sartre"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-frankl-001",
+        "title": "Finding Meaning",
+        "category": "philosophy",
+        "source": {
+            "book": "Man's Search for Meaning",
+            "author": "Viktor Frankl"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Finding Meaning",
+                "content": "Those who have a 'why' to live can bear almost any 'how.' Meaning is the primary human motivation. Without it, life becomes unbearable."
+            },
+            {
+                "type": "explanation",
+                "title": "The Meaning Imperative",
+                "content": "Frankl survived the Holocaust and found that those with meaning survived where others didn't. Meaning is not luxury - it's survival necessity.\n\nFind your why and any how becomes possible."
+            },
+            {
+                "type": "example",
+                "title": "The Camp Survivor",
+                "content": "In concentration camps, those with something to live for - a person, a task, a mission - survived where others didn't. The meaning gave strength.\n\nMeaning was survival."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify your 'why' - what gives your life meaning",
+                    "In suffering, reconnect to that why",
+                    "Understand that meaning enables endurance",
+                    "Find meaning; bear anything"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Those with a 'why' can bear almost any 'how.'",
+                "quoteAuthor": "Viktor Frankl"
+            }
+        ]
+    }
+]

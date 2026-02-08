@@ -1,0 +1,212 @@
+[
+    {
+        "id": "habits-atomic-006",
+        "title": "Make It Attractive",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Make It Attractive",
+                "content": "The second law: make good habits irresistible. Pair habits you need to do with habits you want to do. Bundle pleasure with purpose."
+            },
+            {
+                "type": "explanation",
+                "title": "Temptation Bundling",
+                "content": "You can make any habit more attractive by connecting it to something you already enjoy. The pleasure becomes associated with the productive behavior.\n\nThis isn't cheating; it's engineering."
+            },
+            {
+                "type": "example",
+                "title": "The Exercise Podcast",
+                "content": "Only listen to your favorite podcast while exercising. Now exercise is associated with something you crave. The podcast makes the gym attractive.\n\nThe attraction transferred."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "List habits you need but don't enjoy",
+                    "List activities you enjoy but shouldn't overdo",
+                    "Pair them: do the needed thing to access the enjoyed thing",
+                    "Let the attractive behavior pull the useful one along"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Bundle what you need to do with what you want to do.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-007",
+        "title": "Make It Easy",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Make It Easy",
+                "content": "The third law: reduce friction for good habits. The easier a behavior, the more likely it happens. Remove obstacles; create downhill paths."
+            },
+            {
+                "type": "explanation",
+                "title": "Friction as Enemy",
+                "content": "Habits fail because of friction. Too many steps, too much effort, too far away. Reduce friction to nearly zero, and behavior becomes automatic.\n\nEase beats effort."
+            },
+            {
+                "type": "example",
+                "title": "The Gym Clothes Setup",
+                "content": "Sleeping in gym clothes sounds extreme. But the person who does it removes the friction of changing. They just get up and go.\n\nThe easy path is the taken path."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For key habits, identify all friction points",
+                    "Eliminate or reduce each one",
+                    "Prepare in advance: laying out clothes, prepping food, etc.",
+                    "Make the right thing the easiest thing"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The easiest behavior is the one that gets done.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-008",
+        "title": "The Two-Minute Rule",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Two-Minute Rule",
+                "content": "When starting a new habit, scale it down to two minutes. 'Read every night' becomes 'read one page.' 'Do yoga' becomes 'roll out the mat.'"
+            },
+            {
+                "type": "explanation",
+                "title": "The Starting Ritual",
+                "content": "Two minutes is a gateway. Once you start, continuing is easier than stopping. The hard part is starting; make starting trivially easy.\n\nMaster the art of showing up first."
+            },
+            {
+                "type": "example",
+                "title": "The One Pushup",
+                "content": "A goal of 50 pushups daily seems daunting. One pushup is easy. But once you're in pushup position, doing more than one is natural.\n\nThe one pushup is the gateway to fifty."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Take a habit you're struggling with",
+                    "Scale it down to a two-minute version",
+                    "Master showing up before optimizing performance",
+                    "Once showing up is automatic, add more"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "A habit must be established before it can be improved.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-009",
+        "title": "Make It Satisfying",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Make It Satisfying",
+                "content": "The fourth law: add immediate satisfaction to good habits. What is rewarded is repeated. The brain needs immediate payoff."
+            },
+            {
+                "type": "explanation",
+                "title": "The Satisfaction Principle",
+                "content": "Good habits often have delayed rewards; bad habits have immediate ones. Bridge this gap by adding immediate satisfaction to good behaviors.\n\nThe behavior that feels good in the moment gets repeated."
+            },
+            {
+                "type": "example",
+                "title": "The Savings Visualization",
+                "content": "Saving money feels like deprivation. But what if you move money into an account labeled with your goal (vacation, house) and visualize each time? The satisfaction becomes immediate.\n\nThe reward moved from 'someday' to 'now.'"
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify good habits with delayed rewards",
+                    "Add an immediate satisfaction: checkmark, visualization, small treat",
+                    "Make the moment of completion feel good",
+                    "Let satisfaction reinforce the behavior"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "What is immediately rewarded is repeated.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-010",
+        "title": "Habit Stacking",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Habit Stacking",
+                "content": "Link a new habit to an existing one: 'After I [current habit], I will [new habit].' The existing habit becomes the cue for the new one."
+            },
+            {
+                "type": "explanation",
+                "title": "The Chain of Habits",
+                "content": "You already have habits that happen reliably: making coffee, brushing teeth, arriving at work. Attach new habits to these anchors.\n\nThe existing habit provides the cue automatically."
+            },
+            {
+                "type": "example",
+                "title": "The Coffee Meditation",
+                "content": "'After I pour my coffee but before I drink it, I will meditate for one minute.' The coffee-making habit is reliable; the meditation attaches to it.\n\nThe anchor carries the passenger."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "List habits you already do reliably",
+                    "Choose one as an anchor",
+                    "Attach the new habit: 'After I [anchor], I will [new habit]'",
+                    "Build chains of habits stacked on anchors"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "After [current habit], I will [new habit].",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    }
+]

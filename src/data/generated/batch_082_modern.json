@@ -1,0 +1,212 @@
+[
+    {
+        "id": "philosophy-modern-001",
+        "title": "Antifragility",
+        "category": "philosophy",
+        "source": {
+            "book": "Antifragile",
+            "author": "Nassim Nicholas Taleb"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Antifragility",
+                "content": "Some things benefit from shock and stress. They are antifragile. Unlike the fragile (which breaks), the antifragile grows stronger from volatility."
+            },
+            {
+                "type": "explanation",
+                "title": "Beyond Resilience",
+                "content": "Fragile breaks under stress. Resilient resists stress. Antifragile gains from stress. The goal isn't just to survive volatility but to benefit from it.\n\nBuild antifragility into yourself and your life."
+            },
+            {
+                "type": "example",
+                "title": "The Trained Muscle",
+                "content": "Muscles are antifragile: stress makes them stronger. Bones too. Many natural systems gain from volatility. Over-protecting them makes them fragile.\n\nThe stress was the gift."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Ask: is this fragile, resilient, or antifragile?",
+                    "Build systems that gain from stress",
+                    "Welcome manageable volatility as a strengthener",
+                    "Avoid overprotection that creates fragility"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The antifragile gains from disorder.",
+                "quoteAuthor": "Nassim Nicholas Taleb"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-modern-002",
+        "title": "Via Negativa",
+        "category": "philosophy",
+        "source": {
+            "book": "Antifragile",
+            "author": "Nassim Nicholas Taleb"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Via Negativa",
+                "content": "We know what is wrong more reliably than what is right. Improve by removing negatives rather than adding positives. Subtraction beats addition."
+            },
+            {
+                "type": "explanation",
+                "title": "The Power of Removal",
+                "content": "It's easier to spot what's bad than what's good. Remove the clearly harmful, and what remains improves. Apply this to habits, beliefs, possessions.\n\nSubtraction is more reliable than addition."
+            },
+            {
+                "type": "example",
+                "title": "The Diet of Removal",
+                "content": "Instead of adding superfoods, remove obviously harmful foods. The removal is clearer and often more effective than the addition.\n\nSubtraction worked where addition couldn't."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Instead of adding more, try removing what's clearly harmful",
+                    "Identify the obvious negatives and eliminate them",
+                    "Trust subtraction more than addition",
+                    "Improve through removal"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Improve by removing negatives, not just adding positives.",
+                "quoteAuthor": "Nassim Nicholas Taleb"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-modern-003",
+        "title": "Lindy Effect",
+        "category": "philosophy",
+        "source": {
+            "book": "Antifragile",
+            "author": "Nassim Nicholas Taleb"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Lindy Effect",
+                "content": "Things that have survived a long time will likely continue to survive. A book in print for 100 years will probably be in print for another 100. Trust the time-tested."
+            },
+            {
+                "type": "explanation",
+                "title": "Time as Filter",
+                "content": "Time is the ultimate filter. What survives centuries has proven its robustness. What is new may not last. Prefer the time-tested over the novel.\n\nThe old is likely more robust than the new."
+            },
+            {
+                "type": "example",
+                "title": "The Ancient Wisdom",
+                "content": "Stoic philosophy is 2000 years old and still relevant. Most self-help books are forgotten in years. The Lindy effect predicts which will outlast.\n\nTime tested the quality."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Trust old ideas that have survived",
+                    "Be skeptical of the new and fashionable",
+                    "For important matters, choose the time-tested",
+                    "The longer it's lasted, the longer it's likely to last"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Trust what has survived time.",
+                "quoteAuthor": "Nassim Nicholas Taleb"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-modern-004",
+        "title": "Skin in the Game",
+        "category": "philosophy",
+        "source": {
+            "book": "Skin in the Game",
+            "author": "Nassim Nicholas Taleb"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Skin in the Game",
+                "content": "Never trust anyone who doesn't have skin in the game. Advice from those who don't bear consequences is worthless or dangerous. Risk symmetry matters."
+            },
+            {
+                "type": "explanation",
+                "title": "The Accountability Principle",
+                "content": "Those without personal risk are incentivized differently than those with it. The surgeon who gets paid regardless of outcome differs from one who stakes their reputation.\n\nRequire skin in the game."
+            },
+            {
+                "type": "example",
+                "title": "The War Hawk",
+                "content": "The politician who votes for war but won't send their children. The consultant who advises risk but won't share the downside. No skin, no trust.\n\nTheir incentives are misaligned."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Ask: does this person have skin in the game?",
+                    "Trust advice from those who bear consequences",
+                    "Distrust those who don't share the downside",
+                    "Put your own skin in the game for credibility"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "No skin in the game, no trust.",
+                "quoteAuthor": "Nassim Nicholas Taleb"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-modern-005",
+        "title": "The Map Is Not the Territory",
+        "category": "philosophy",
+        "source": {
+            "book": "Science and Sanity",
+            "author": "Alfred Korzybski"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Map Is Not the Territory",
+                "content": "Our models of reality are not reality itself. The map is always a simplification. Confusing map for territory leads to errors."
+            },
+            {
+                "type": "explanation",
+                "title": "Model Humility",
+                "content": "Every model, theory, or description is a simplification. It's useful but incomplete. Reality is always messier than our maps of it.\n\nHold maps lightly; reality is the test."
+            },
+            {
+                "type": "example",
+                "title": "The Economic Model",
+                "content": "Economic models are useful but not reality. The 2008 crisis happened partly because people confused the models for reality.\n\nThe map failed; the territory remained."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Remember that all models are simplifications",
+                    "Don't confuse your understanding for the thing itself",
+                    "When model and reality conflict, trust reality",
+                    "Hold your maps lightly; update them often"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The map is not the territory.",
+                "quoteAuthor": "Alfred Korzybski"
+            }
+        ]
+    }
+]

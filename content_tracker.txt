@@ -1,0 +1,645 @@
+# AntiDS Content Tracker
+# ========================
+# Total Concepts: 520
+# Generated: 0
+# Remaining: 520
+#
+# Status Key:
+# [ ] = Not started
+# [x] = Completed
+# [~] = In progress
+#
+# Last Updated: 2026-02-08
+# ========================
+
+================================================================================
+CATEGORY: STOICISM (Marcus Aurelius - Meditations)
+Expected: 50 concepts
+Completed: 0
+================================================================================
+
+[ ] stoic-marcus-001: The obstacle is the way
+[ ] stoic-marcus-002: You have power over your mind, not outside events
+[ ] stoic-marcus-003: The best revenge is not to be like your enemy
+[ ] stoic-marcus-004: Waste no time arguing about what a good man should be
+[ ] stoic-marcus-005: Accept the things to which fate binds you
+[ ] stoic-marcus-006: Never value anything as profitable that compels you to break your promise
+[ ] stoic-marcus-007: The soul becomes dyed with the color of its thoughts
+[ ] stoic-marcus-008: How much more grievous are the consequences of anger than the causes of it
+[ ] stoic-marcus-009: Begin each day by telling yourself: Today I shall meet with interference
+[ ] stoic-marcus-010: Loss is nothing else but change
+[ ] stoic-marcus-011: Everything we hear is an opinion, not a fact
+[ ] stoic-marcus-012: Very little is needed to make a happy life
+[ ] stoic-marcus-013: The object of life is not to be on the side of the majority
+[ ] stoic-marcus-014: When you arise in the morning, think of what a privilege it is to be alive
+[ ] stoic-marcus-015: Dwell on the beauty of life
+[ ] stoic-marcus-016: It is not death that a man should fear, but never beginning to live
+[ ] stoic-marcus-017: The happiness of your life depends upon the quality of your thoughts
+[ ] stoic-marcus-018: If it is not right, do not do it; if it is not true, do not say it
+[ ] stoic-marcus-019: Look back over the past with its changing empires
+[ ] stoic-marcus-020: Reject your sense of injury and the injury itself disappears
+[ ] stoic-marcus-021: The universe is change; our life is what our thoughts make it
+[ ] stoic-marcus-022: Confine yourself to the present
+[ ] stoic-marcus-023: Never esteem anything as an advantage that will make you break your word
+[ ] stoic-marcus-024: Receive without pride, let go without attachment
+[ ] stoic-marcus-025: To live happily is an inward power of the soul
+[ ] stoic-marcus-026: Adapt yourself to the things among which your lot has been cast
+[ ] stoic-marcus-027: Do not act as if you had ten thousand years to live
+[ ] stoic-marcus-028: How much trouble he avoids who does not look to see what his neighbor says
+[ ] stoic-marcus-029: Execute every act of your life as if it were your last
+[ ] stoic-marcus-030: Let not your mind run on what you lack as much as on what you have
+[ ] stoic-marcus-031: No man is happy who does not think himself so
+[ ] stoic-marcus-032: Remember that all is opinion
+[ ] stoic-marcus-033: A man's worth is no greater than his ambitions
+[ ] stoic-marcus-034: Look within. Within is the fountain of good
+[ ] stoic-marcus-035: The art of living is more like wrestling than dancing
+[ ] stoic-marcus-036: Anger cannot be dishonest
+[ ] stoic-marcus-037: Natural ability without education has more often attained to glory
+[ ] stoic-marcus-038: Forward, as occasion offers. Never look round to see whether any shall note it
+[ ] stoic-marcus-039: He who lives in harmony with himself lives in harmony with the universe
+[ ] stoic-marcus-040: Time is a sort of river of passing events
+[ ] stoic-marcus-041: The first rule is to keep an untroubled spirit
+[ ] stoic-marcus-042: Think of yourself as dead. Now take what's left and live it properly
+[ ] stoic-marcus-043: Be tolerant with others and strict with yourself
+[ ] stoic-marcus-044: What we do now echoes in eternity
+[ ] stoic-marcus-045: You always own the option of having no opinion
+[ ] stoic-marcus-046: Never let the future disturb you
+[ ] stoic-marcus-047: Here is a rule to remember: when something upsets you, the disturbance is not the thing
+[ ] stoic-marcus-048: Nothing happens to any man that he is not formed by nature to bear
+[ ] stoic-marcus-049: The memory of everything is very soon overwhelmed in time
+[ ] stoic-marcus-050: Dig within. Within is the wellspring of Good
+
+================================================================================
+CATEGORY: STOICISM (Seneca - Letters from a Stoic)
+Expected: 50 concepts
+Completed: 0
+================================================================================
+
+[ ] stoic-seneca-001: It is not that we have a short time to live, but that we waste a lot of it
+[ ] stoic-seneca-002: Luck is what happens when preparation meets opportunity
+[ ] stoic-seneca-003: We suffer more often in imagination than in reality
+[ ] stoic-seneca-004: Difficulties strengthen the mind, as labor does the body
+[ ] stoic-seneca-005: True happiness is to enjoy the present without anxious dependence on the future
+[ ] stoic-seneca-006: It is not the man who has too little, but the man who craves more, that is poor
+[ ] stoic-seneca-007: Associate with people who are likely to improve you
+[ ] stoic-seneca-008: While we are postponing, life speeds by
+[ ] stoic-seneca-009: Begin at once to live, and count each separate day as a separate life
+[ ] stoic-seneca-010: No man was ever wise by chance
+[ ] stoic-seneca-011: Religion is regarded as true by the common people, false by the wise
+[ ] stoic-seneca-012: Hang on to your youthful enthusiasms - you'll be able to use them better when you're older
+[ ] stoic-seneca-013: Every new beginning comes from some other beginning's end
+[ ] stoic-seneca-014: A sword never kills anybody; it is a tool in the killer's hand
+[ ] stoic-seneca-015: Most powerful is he who has himself in his own power
+[ ] stoic-seneca-016: Life is long if you know how to use it
+[ ] stoic-seneca-017: There is no genius without a touch of madness
+[ ] stoic-seneca-018: The whole future lies in uncertainty: live immediately
+[ ] stoic-seneca-019: As is a tale, so is life: not how long it is, but how good it is
+[ ] stoic-seneca-020: If a man knows not to which port he sails, no wind is favorable
+[ ] stoic-seneca-021: Wealth is the slave of a wise man and the master of a fool
+[ ] stoic-seneca-022: It is quality rather than quantity that matters
+[ ] stoic-seneca-023: A gem cannot be polished without friction
+[ ] stoic-seneca-024: Throw me to the wolves and I will return leading the pack
+[ ] stoic-seneca-025: Only time can heal what reason cannot
+[ ] stoic-seneca-026: Sometimes even to live is an act of courage
+[ ] stoic-seneca-027: He who is brave is free
+[ ] stoic-seneca-028: The sun also shines on the wicked
+[ ] stoic-seneca-029: It is not because things are difficult that we do not dare
+[ ] stoic-seneca-030: Anger is an acid that can do more harm to the vessel in which it is stored
+[ ] stoic-seneca-031: We are more often frightened than hurt
+[ ] stoic-seneca-032: Wherever there is a human being, there is an opportunity for kindness
+[ ] stoic-seneca-033: The mind that is anxious about future events is miserable
+[ ] stoic-seneca-034: What need is there to weep over parts of life when the whole of it calls for tears
+[ ] stoic-seneca-035: No man is free who is not master of himself
+[ ] stoic-seneca-036: To wish to be well is a part of becoming well
+[ ] stoic-seneca-037: The greatest remedy for anger is delay
+[ ] stoic-seneca-038: He suffers more than necessary, who suffers before it is necessary
+[ ] stoic-seneca-039: It is the power of the mind to be unconquerable
+[ ] stoic-seneca-040: Leisure without books is death
+[ ] stoic-seneca-041: The mind unlearns with difficulty what it has long learned
+[ ] stoic-seneca-042: There is no easy way from the earth to the stars
+[ ] stoic-seneca-043: Fire tests gold, suffering tests brave men
+[ ] stoic-seneca-044: Count each day as a separate life
+[ ] stoic-seneca-045: Nothing is more honorable than a grateful heart
+[ ] stoic-seneca-046: To be everywhere is to be nowhere
+[ ] stoic-seneca-047: The greatest obstacle to living is expectancy
+[ ] stoic-seneca-048: Enjoy present pleasures in such a way as not to injure future ones
+[ ] stoic-seneca-049: What progress have I made? I am beginning to be my own friend
+[ ] stoic-seneca-050: The bravest sight in the world is to see a great man struggling against adversity
+
+================================================================================
+CATEGORY: STOICISM (Epictetus - Enchiridion & Discourses)
+Expected: 40 concepts
+Completed: 0
+================================================================================
+
+[ ] stoic-epictetus-001: The dichotomy of control - what is in your power
+[ ] stoic-epictetus-002: It's not things that upset us, but our judgments about things
+[ ] stoic-epictetus-003: Make the best use of what is in your power
+[ ] stoic-epictetus-004: Don't demand that events happen as you wish
+[ ] stoic-epictetus-005: Circumstances don't make the man, they reveal him
+[ ] stoic-epictetus-006: We have two ears and one mouth so we can listen twice as much as we speak
+[ ] stoic-epictetus-007: Wealth consists not in having great possessions but in having few wants
+[ ] stoic-epictetus-008: First learn the meaning of what you say, and then speak
+[ ] stoic-epictetus-009: Freedom is the only worthy goal in life
+[ ] stoic-epictetus-010: He is a wise man who does not grieve for the things he has not
+[ ] stoic-epictetus-011: Know first who you are and then adorn yourself accordingly
+[ ] stoic-epictetus-012: Only the educated are free
+[ ] stoic-epictetus-013: No man is free who is not master of himself
+[ ] stoic-epictetus-014: It is impossible for a man to learn what he thinks he already knows
+[ ] stoic-epictetus-015: Men are disturbed not by things, but by the views they take of things
+[ ] stoic-epictetus-016: Practice yourself in little things and thence proceed to greater
+[ ] stoic-epictetus-017: If you wish to be a writer, write
+[ ] stoic-epictetus-018: Seek not the good in external things, seek it in yourselves
+[ ] stoic-epictetus-019: The key is to keep company only with people who uplift you
+[ ] stoic-epictetus-020: Don't explain your philosophy - embody it
+[ ] stoic-epictetus-021: Never depend on the admiration of others
+[ ] stoic-epictetus-022: Nature gave us one tongue and two ears so we could hear twice as much as we speak
+[ ] stoic-epictetus-023: Attach yourself to what is spiritually superior
+[ ] stoic-epictetus-024: Be careful to leave your sons well instructed rather than rich
+[ ] stoic-epictetus-025: It is difficulties that show what men are
+[ ] stoic-epictetus-026: The greater the difficulty the more glory in surmounting it
+[ ] stoic-epictetus-027: If you want to improve, be content to be thought foolish
+[ ] stoic-epictetus-028: Caretake this moment
+[ ] stoic-epictetus-029: Other people's views and troubles can be contagious
+[ ] stoic-epictetus-030: Don't seek to have events happen as you wish
+[ ] stoic-epictetus-031: You are not your body and hair-style, but your capacity for choosing well
+[ ] stoic-epictetus-032: The trials you encounter will introduce you to your strengths
+[ ] stoic-epictetus-033: He who laughs at himself never runs out of things to laugh at
+[ ] stoic-epictetus-034: Any person capable of angering you becomes your master
+[ ] stoic-epictetus-035: No one is ever unhappy because of someone else
+[ ] stoic-epictetus-036: Progress is not achieved by luck or accident
+[ ] stoic-epictetus-037: Preach not to others what they should eat, but eat as you should
+[ ] stoic-epictetus-038: If evil be spoken of you and it be true, correct yourself
+[ ] stoic-epictetus-039: Keep silence for the most part, say only what is necessary
+[ ] stoic-epictetus-040: The essence of philosophy is that a man should so live
+
+================================================================================
+CATEGORY: PHILOSOPHY (Diogenes of Sinope - Cynicism)
+Expected: 35 concepts
+Completed: 0
+================================================================================
+
+[ ] philosophy-diogenes-001: The lamp of Diogenes - searching for an honest man
+[ ] philosophy-diogenes-002: I am a citizen of the world
+[ ] philosophy-diogenes-003: Alexander and the sunlight - stand out of my light
+[ ] philosophy-diogenes-004: The man who has the most is the man who is content with the least
+[ ] philosophy-diogenes-005: Dogs and philosophers do the greatest good and get the fewest rewards
+[ ] philosophy-diogenes-006: The foundation of every state is the education of its youth
+[ ] philosophy-diogenes-007: I threw my cup away when I saw a child drinking from his hands
+[ ] philosophy-diogenes-008: It takes a wise man to discover a wise man
+[ ] philosophy-diogenes-009: We have two ears and one tongue so we may hear more and speak less
+[ ] philosophy-diogenes-010: He has the most who is most content with the least
+[ ] philosophy-diogenes-011: In a rich man's house there is no place to spit but his face
+[ ] philosophy-diogenes-012: I am not mocking you, I am mocking those who think you are important
+[ ] philosophy-diogenes-013: Blushing is the color of virtue
+[ ] philosophy-diogenes-014: Why not whip the teacher when the pupil misbehaves
+[ ] philosophy-diogenes-015: The mob is the mother of tyrants
+[ ] philosophy-diogenes-016: Most men are within a finger's breadth of being mad
+[ ] philosophy-diogenes-017: To one who asked what was the proper time for lunch, he said: If rich, when you will; if poor, when you can
+[ ] philosophy-diogenes-018: Discourse on virtue and they pass by in droves; whistle and dance and you've got an audience
+[ ] philosophy-diogenes-019: I pissed on the man who called me a dog. Why was he so surprised?
+[ ] philosophy-diogenes-020: What I like to drink most is wine that belongs to others
+[ ] philosophy-diogenes-021: People who talk well but do nothing are like musical instruments
+[ ] philosophy-diogenes-022: The art of being a slave is to rule one's master
+[ ] philosophy-diogenes-023: The only good is knowledge and the only evil is ignorance
+[ ] philosophy-diogenes-024: Education is the best provision for old age
+[ ] philosophy-diogenes-025: Self-sufficiency is the greatest wealth
+[ ] philosophy-diogenes-026: I became a Cynic when I saw a mouse running about, not looking for a place to lie down
+[ ] philosophy-diogenes-027: He once begged alms from a statue - to get practice in being refused
+[ ] philosophy-diogenes-028: When asked what wine he liked to drink, he replied: That which belongs to another
+[ ] philosophy-diogenes-029: Man is the most intelligent of animals and the most silly
+[ ] philosophy-diogenes-030: Poverty is a virtue which one can teach oneself
+[ ] philosophy-diogenes-031: The vine bears three kinds of grapes: pleasure, intoxication, and disgust
+[ ] philosophy-diogenes-032: One original thought is worth a thousand mindless quotings
+[ ] philosophy-diogenes-033: Of what use is a philosopher who doesn't hurt anybody's feelings
+[ ] philosophy-diogenes-034: I do not know whether there are gods, but there ought to be
+[ ] philosophy-diogenes-035: To become truly great, one has to stand with people, not above them
+
+================================================================================
+CATEGORY: STRATEGY (Sun Tzu - The Art of War)
+Expected: 50 concepts
+Completed: 0
+================================================================================
+
+[ ] strategy-sunzi-001: Know yourself, know your enemy
+[ ] strategy-sunzi-002: The supreme art of war is to subdue the enemy without fighting
+[ ] strategy-sunzi-003: Appear weak when you are strong, and strong when you are weak
+[ ] strategy-sunzi-004: All warfare is based on deception
+[ ] strategy-sunzi-005: Victorious warriors win first and then go to war
+[ ] strategy-sunzi-006: In the midst of chaos, there is also opportunity
+[ ] strategy-sunzi-007: Let your plans be dark and impenetrable as night
+[ ] strategy-sunzi-008: The greatest victory is that which requires no battle
+[ ] strategy-sunzi-009: Treat your men as you would your own beloved sons
+[ ] strategy-sunzi-010: Move swift as the wind and closely-formed as the wood
+[ ] strategy-sunzi-011: Opportunities multiply as they are seized
+[ ] strategy-sunzi-012: He will win who knows when to fight and when not to fight
+[ ] strategy-sunzi-013: Strategy without tactics is the slowest route to victory
+[ ] strategy-sunzi-014: The wise warrior avoids the battle
+[ ] strategy-sunzi-015: Build your opponent a golden bridge to retreat across
+[ ] strategy-sunzi-016: There is no instance of a nation benefiting from prolonged warfare
+[ ] strategy-sunzi-017: Attack him where he is unprepared, appear where you are not expected
+[ ] strategy-sunzi-018: Supreme excellence consists of breaking the enemy's resistance without fighting
+[ ] strategy-sunzi-019: The quality of decision is like the well-timed swoop of a falcon
+[ ] strategy-sunzi-020: If you know the enemy and know yourself, you need not fear a hundred battles
+[ ] strategy-sunzi-021: Speed is the essence of war
+[ ] strategy-sunzi-022: Engage people with what they expect; settle with what you can achieve
+[ ] strategy-sunzi-023: When the enemy is relaxed, make them toil
+[ ] strategy-sunzi-024: The control of a large force is the same principle as the control of a few men
+[ ] strategy-sunzi-025: If your enemy is secure at all points, be prepared for him
+[ ] strategy-sunzi-026: One may know how to conquer without being able to do it
+[ ] strategy-sunzi-027: Energy may be likened to the bending of a crossbow
+[ ] strategy-sunzi-028: Who wishes to fight must first count the cost
+[ ] strategy-sunzi-029: Do not press a desperate enemy too hard
+[ ] strategy-sunzi-030: When you surround an army, leave an outlet free
+[ ] strategy-sunzi-031: The good fighters of old first put themselves beyond the possibility of defeat
+[ ] strategy-sunzi-032: For to win one hundred victories in one hundred battles is not the acme of skill
+[ ] strategy-sunzi-033: The art of war is of vital importance to the State
+[ ] strategy-sunzi-034: A leader leads by example, not by force
+[ ] strategy-sunzi-035: When strong, avoid them. When weak, deceive them
+[ ] strategy-sunzi-036: Pretend inferiority and encourage his arrogance
+[ ] strategy-sunzi-037: Know the enemy, know yourself; your victory will never be endangered
+[ ] strategy-sunzi-038: Water shapes its course according to the nature of the ground
+[ ] strategy-sunzi-039: Victory comes from finding opportunities in problems
+[ ] strategy-sunzi-040: If fighting is sure to result in victory, then you must fight
+[ ] strategy-sunzi-041: The line between disorder and order lies in logistics
+[ ] strategy-sunzi-042: Attack is the secret of defense; defense is the planning of an attack
+[ ] strategy-sunzi-043: He who is prudent and lies in wait for an enemy who is not
+[ ] strategy-sunzi-044: Simulated disorder postulates perfect discipline
+[ ] strategy-sunzi-045: An army may march great distances without distress
+[ ] strategy-sunzi-046: The general who does not advance to seek glory or does not retreat to avoid punishment
+[ ] strategy-sunzi-047: Be extremely subtle, even to the point of formlessness
+[ ] strategy-sunzi-048: Ponder and deliberate before you make a move
+[ ] strategy-sunzi-049: Do not repeat the tactics which have gained you one victory
+[ ] strategy-sunzi-050: He wins his battles by making no mistakes
+
+================================================================================
+CATEGORY: STRATEGY (Miyamoto Musashi - Book of Five Rings)
+Expected: 40 concepts
+Completed: 0
+================================================================================
+
+[ ] strategy-musashi-001: Perceive that which cannot be seen with the eye
+[ ] strategy-musashi-002: Do nothing that is of no use
+[ ] strategy-musashi-003: The Way is in training
+[ ] strategy-musashi-004: Think lightly of yourself and deeply of the world
+[ ] strategy-musashi-005: There is nothing outside of yourself that can enable you to get better, richer, stronger
+[ ] strategy-musashi-006: In battle, if you make your opponent flinch, you have already won
+[ ] strategy-musashi-007: Do not regret what you have done
+[ ] strategy-musashi-008: Perceive those things which cannot be seen
+[ ] strategy-musashi-009: Today is victory over yourself of yesterday
+[ ] strategy-musashi-010: You must understand that there is more than one path to the top of the mountain
+[ ] strategy-musashi-011: The true science of martial arts means practicing them in such a way that they will be useful at any time
+[ ] strategy-musashi-012: Do not let the body be dragged along by the mind nor the mind be dragged along by the body
+[ ] strategy-musashi-013: Get beyond love and grief: exist for the good of man
+[ ] strategy-musashi-014: If you wish to control others you must first control yourself
+[ ] strategy-musashi-015: The purpose of today's training is to defeat yesterday's understanding
+[ ] strategy-musashi-016: In strategy it is important to see distant things as if they were close
+[ ] strategy-musashi-017: Respect Buddha and the gods without counting on their help
+[ ] strategy-musashi-018: The warrior is different in that studying the Way of strategy is based on overcoming men
+[ ] strategy-musashi-019: You can only fight the way you practice
+[ ] strategy-musashi-020: Become acquainted with every art
+[ ] strategy-musashi-021: Know the Ways of all professions
+[ ] strategy-musashi-022: Do not have any special fondness for a particular weapon
+[ ] strategy-musashi-023: From one thing, know ten thousand things
+[ ] strategy-musashi-024: In strategy, your spiritual bearing must not be any different from normal
+[ ] strategy-musashi-025: The Way of the warrior does not include other Ways
+[ ] strategy-musashi-026: No man is invincible, and therefore no man can fully understand that which would make him invincible
+[ ] strategy-musashi-027: Both in fighting and in everyday life you should be determined though calm
+[ ] strategy-musashi-028: When your opponent is hurrying, you should wait quietly
+[ ] strategy-musashi-029: The important thing in strategy is to suppress the enemy's useful actions
+[ ] strategy-musashi-030: Crossing at a ford occurs at places in one's career when there is a need to act
+[ ] strategy-musashi-031: It is difficult to know yourself if you do not know others
+[ ] strategy-musashi-032: Pay attention even to trifles
+[ ] strategy-musashi-033: Immature strategy is the cause of grief
+[ ] strategy-musashi-034: Polish your wisdom: learn public justice, distinguish between good and evil
+[ ] strategy-musashi-035: See to it that you temper yourself with one thousand days of practice
+[ ] strategy-musashi-036: Study strategy over the years and achieve the spirit of the warrior
+[ ] strategy-musashi-037: With your spirit settled, accumulate practice day by day, and hour by hour
+[ ] strategy-musashi-038: The way is the way in the arts
+[ ] strategy-musashi-039: There is timing in everything
+[ ] strategy-musashi-040: Step by step walk the thousand-mile road
+
+================================================================================
+CATEGORY: RELIGION (Islamic Wisdom - Quran & Hadith)
+Expected: 50 concepts
+Completed: 0
+================================================================================
+
+[ ] religion-islam-001: Actions are judged by intentions (Niyyah)
+[ ] religion-islam-002: Patience is half of faith (Sabr)
+[ ] religion-islam-003: In the remembrance of Allah do hearts find rest
+[ ] religion-islam-004: Verily, with hardship comes ease
+[ ] religion-islam-005: The strong person is not one who overcomes people by physical strength
+[ ] religion-islam-006: None of you truly believes until he loves for his brother what he loves for himself
+[ ] religion-islam-007: Speak good or remain silent
+[ ] religion-islam-008: The best of people are those who bring most benefit to others
+[ ] religion-islam-009: Take account of yourselves before you are taken to account
+[ ] religion-islam-010: Allah does not burden a soul beyond that it can bear
+[ ] religion-islam-011: Whoever believes in Allah and the Last Day, let him honor his neighbor
+[ ] religion-islam-012: The most beloved deed to Allah is the most regular and constant
+[ ] religion-islam-013: Part of perfecting your Islam is leaving that which does not concern you
+[ ] religion-islam-014: Beware of envy, for envy consumes good deeds
+[ ] religion-islam-015: Make things easy, do not make things difficult
+[ ] religion-islam-016: Do not belittle any good deed, even if it is meeting your brother with a cheerful face
+[ ] religion-islam-017: He who does not thank people, does not thank Allah
+[ ] religion-islam-018: Richness is not in having many possessions but in being content
+[ ] religion-islam-019: The entire world is provision, and the best provision is a righteous wife
+[ ] religion-islam-020: Seek knowledge from the cradle to the grave
+[ ] religion-islam-021: The best jihad is the word of justice before an oppressive ruler
+[ ] religion-islam-022: Truly Allah does not look at your appearance or wealth
+[ ] religion-islam-023: Paradise lies at the feet of mothers
+[ ] religion-islam-024: The believer is not bitten from the same hole twice
+[ ] religion-islam-025: Modesty is part of faith
+[ ] religion-islam-026: The world is a prison for the believer and paradise for the disbeliever
+[ ] religion-islam-027: Every soul shall taste death
+[ ] religion-islam-028: And He found you lost and guided you
+[ ] religion-islam-029: Indeed, Allah loves those who rely upon Him
+[ ] religion-islam-030: Say what is good, or keep silent
+[ ] religion-islam-031: Be in this world as if you were a stranger or a traveler
+[ ] religion-islam-032: The one who points to something good is like the one who does it
+[ ] religion-islam-033: Feed the hungry, visit the sick
+[ ] religion-islam-034: A person's true wealth is the good he does in the world
+[ ] religion-islam-035: Whoever has an atom's weight of pride in his heart will not enter Paradise
+[ ] religion-islam-036: Do not be people without minds of your own
+[ ] religion-islam-037: The believer is the mirror of the believer
+[ ] religion-islam-038: Trust in Allah, but tie your camel
+[ ] religion-islam-039: Knowledge is a treasure that follows its owner everywhere
+[ ] religion-islam-040: Forgiveness is the best form of charity
+[ ] religion-islam-041: A kind word is a form of charity
+[ ] religion-islam-042: Do not waste water even if you are at a running stream
+[ ] religion-islam-043: The best charity is giving water to drink
+[ ] religion-islam-044: Allah is beautiful and loves beauty
+[ ] religion-islam-045: Take advantage of five before five
+[ ] religion-islam-046: The most complete of believers in faith are those best in character
+[ ] religion-islam-047: Whoever travels a path in search of knowledge, Allah makes easy for him a path to Paradise
+[ ] religion-islam-048: Your body has a right over you
+[ ] religion-islam-049: Avoid suspicion, for suspicion is the greatest falsehood
+[ ] religion-islam-050: Be in this world as though you were a stranger
+
+================================================================================
+CATEGORY: SELF-GROWTH (The Subtle Art of Not Giving a F*ck - Mark Manson)
+Expected: 25 concepts
+Completed: 0
+================================================================================
+
+[ ] selfgrowth-manson-001: The feedback loop from hell
+[ ] selfgrowth-manson-002: Not giving a f*ck doesn't mean being indifferent
+[ ] selfgrowth-manson-003: You are choosing your problems
+[ ] selfgrowth-manson-004: Suffering is the path to growth
+[ ] selfgrowth-manson-005: You are always choosing what to give a f*ck about
+[ ] selfgrowth-manson-006: The desire for more positive experience is itself a negative experience
+[ ] selfgrowth-manson-007: Fault and responsibility are not the same thing
+[ ] selfgrowth-manson-008: True happiness occurs only when you find problems you enjoy solving
+[ ] selfgrowth-manson-009: What pain do you want in your life?
+[ ] selfgrowth-manson-010: You are not special
+[ ] selfgrowth-manson-011: Action isn't just the effect of motivation, it's also the cause of it
+[ ] selfgrowth-manson-012: If you're stuck on a problem, don't sit there and think about it; just start doing
+[ ] selfgrowth-manson-013: Certainty is the enemy of growth
+[ ] selfgrowth-manson-014: We are responsible for experiences that aren't our fault all the time
+[ ] selfgrowth-manson-015: The more uncomfortable the answer, the more likely it is to be true
+[ ] selfgrowth-manson-016: Real, serious, lifelong fulfillment comes from choosing values that are eternal
+[ ] selfgrowth-manson-017: The avoidance of suffering is a form of suffering
+[ ] selfgrowth-manson-018: Maturity comes when you learn to give a f*ck about only what's truly f*ckworthy
+[ ] selfgrowth-manson-019: Acts of love are only valid if performed without conditions or expectations
+[ ] selfgrowth-manson-020: Rejection makes your life better
+[ ] selfgrowth-manson-021: Freedom grants the opportunity for greater meaning
+[ ] selfgrowth-manson-022: The ticket to emotional health is the constant questioning of one's emotions
+[ ] selfgrowth-manson-023: Commitment gives you freedom because it hones your attention and focus
+[ ] selfgrowth-manson-024: Death is the light by which the shadow of life is measured
+[ ] selfgrowth-manson-025: The only way to be comfortable with death is to understand your values are more important
+
+================================================================================
+CATEGORY: SELF-GROWTH (Atomic Habits - James Clear)
+Expected: 30 concepts
+Completed: 0
+================================================================================
+
+[ ] selfgrowth-atomic-001: The 1% rule - tiny changes, remarkable results
+[ ] selfgrowth-atomic-002: You do not rise to the level of your goals, you fall to your systems
+[ ] selfgrowth-atomic-003: Habits are the compound interest of self-improvement
+[ ] selfgrowth-atomic-004: Identity-based habits - who you wish to become
+[ ] selfgrowth-atomic-005: The habit loop - cue, craving, response, reward
+[ ] selfgrowth-atomic-006: Make it obvious - the first law of behavior change
+[ ] selfgrowth-atomic-007: Make it attractive - the second law of behavior change
+[ ] selfgrowth-atomic-008: Make it easy - the third law of behavior change
+[ ] selfgrowth-atomic-009: Make it satisfying - the fourth law of behavior change
+[ ] selfgrowth-atomic-010: Environment design is more important than motivation
+[ ] selfgrowth-atomic-011: The two-minute rule - when starting a new habit, start small
+[ ] selfgrowth-atomic-012: Habit stacking - pair new habits with existing ones
+[ ] selfgrowth-atomic-013: Implementation intentions - I will [behavior] at [time] in [location]
+[ ] selfgrowth-atomic-014: The Goldilocks Rule - stay motivated at the edge of your ability
+[ ] selfgrowth-atomic-015: Motion vs action - planning is not doing
+[ ] selfgrowth-atomic-016: The plateau of latent potential - be patient with results
+[ ] selfgrowth-atomic-017: Prime your environment for success
+[ ] selfgrowth-atomic-018: Reduce friction for good habits, increase friction for bad habits
+[ ] selfgrowth-atomic-019: Never miss twice - get back on track quickly
+[ ] selfgrowth-atomic-020: The observer effect - tracking changes behavior
+[ ] selfgrowth-atomic-021: Find an accountability partner
+[ ] selfgrowth-atomic-022: The downside of creating good habits is that life gets predictable
+[ ] selfgrowth-atomic-023: Professionals stick to the schedule; amateurs let life get in the way
+[ ] selfgrowth-atomic-024: The costs of your good habits are in the present; the costs of bad habits are in the future
+[ ] selfgrowth-atomic-025: We imitate the habits of three groups: the close, the many, and the powerful
+[ ] selfgrowth-atomic-026: The most effective way to change your habits is to focus on who you wish to become
+[ ] selfgrowth-atomic-027: Every action is a vote for the type of person you wish to become
+[ ] selfgrowth-atomic-028: Decide the type of person you want to be, then prove it to yourself with small wins
+[ ] selfgrowth-atomic-029: Standardize before you optimize
+[ ] selfgrowth-atomic-030: Success is the product of daily habits, not once-in-a-lifetime transformations
+
+================================================================================
+CATEGORY: SELF-GROWTH (48 Laws of Power - Robert Greene)
+Expected: 48 concepts
+Completed: 0
+================================================================================
+
+[ ] selfgrowth-power-001: Never outshine the master
+[ ] selfgrowth-power-002: Never put too much trust in friends; learn how to use enemies
+[ ] selfgrowth-power-003: Conceal your intentions
+[ ] selfgrowth-power-004: Always say less than necessary
+[ ] selfgrowth-power-005: So much depends on reputation - guard it with your life
+[ ] selfgrowth-power-006: Court attention at all costs
+[ ] selfgrowth-power-007: Get others to do the work for you, but always take the credit
+[ ] selfgrowth-power-008: Make other people come to you - use bait if necessary
+[ ] selfgrowth-power-009: Win through your actions, never through argument
+[ ] selfgrowth-power-010: Infection: avoid the unhappy and unlucky
+[ ] selfgrowth-power-011: Learn to keep people dependent on you
+[ ] selfgrowth-power-012: Use selective honesty and generosity to disarm your victim
+[ ] selfgrowth-power-013: When asking for help, appeal to people's self-interest
+[ ] selfgrowth-power-014: Pose as a friend, work as a spy
+[ ] selfgrowth-power-015: Crush your enemy totally
+[ ] selfgrowth-power-016: Use absence to increase respect and honor
+[ ] selfgrowth-power-017: Keep others in suspended terror - cultivate unpredictability
+[ ] selfgrowth-power-018: Do not build fortresses to protect yourself - isolation is dangerous
+[ ] selfgrowth-power-019: Know who you're dealing with - do not offend the wrong person
+[ ] selfgrowth-power-020: Do not commit to anyone
+[ ] selfgrowth-power-021: Play a sucker to catch a sucker - seem dumber than your mark
+[ ] selfgrowth-power-022: Use the surrender tactic - transform weakness into power
+[ ] selfgrowth-power-023: Concentrate your forces
+[ ] selfgrowth-power-024: Play the perfect courtier
+[ ] selfgrowth-power-025: Re-create yourself
+[ ] selfgrowth-power-026: Keep your hands clean
+[ ] selfgrowth-power-027: Play on people's need to believe to create a cult-like following
+[ ] selfgrowth-power-028: Enter action with boldness
+[ ] selfgrowth-power-029: Plan all the way to the end
+[ ] selfgrowth-power-030: Make your accomplishments seem effortless
+[ ] selfgrowth-power-031: Control the options - get others to play with the cards you deal
+[ ] selfgrowth-power-032: Play to people's fantasies
+[ ] selfgrowth-power-033: Discover each man's thumbscrew
+[ ] selfgrowth-power-034: Be royal in your own fashion - act like a king
+[ ] selfgrowth-power-035: Master the art of timing
+[ ] selfgrowth-power-036: Disdain things you cannot have
+[ ] selfgrowth-power-037: Create compelling spectacles
+[ ] selfgrowth-power-038: Think as you like but behave like others
+[ ] selfgrowth-power-039: Stir up waters to catch fish
+[ ] selfgrowth-power-040: Despise the free lunch
+[ ] selfgrowth-power-041: Avoid stepping into a great man's shoes
+[ ] selfgrowth-power-042: Strike the shepherd and the sheep will scatter
+[ ] selfgrowth-power-043: Work on the hearts and minds of others
+[ ] selfgrowth-power-044: Disarm and infuriate with the mirror effect
+[ ] selfgrowth-power-045: Preach the need for change, but never reform too much at once
+[ ] selfgrowth-power-046: Never appear too perfect
+[ ] selfgrowth-power-047: Do not go past the mark you aimed for; in victory, know when to stop
+[ ] selfgrowth-power-048: Assume formlessness
+
+================================================================================
+CATEGORY: HISTORY (Historical Facts & Lessons)
+Expected: 50 concepts
+Completed: 0
+================================================================================
+
+[ ] history-001: The Library of Alexandria - humanity's lost knowledge
+[ ] history-002: The fall of Rome - lessons on complacency and decline
+[ ] history-003: The printing press revolution - information changes everything
+[ ] history-004: The Black Death - how catastrophe reshapes society
+[ ] history-005: The Renaissance - rebirth through rediscovery
+[ ] history-006: Genghis Khan's meritocracy - talent over birth
+[ ] history-007: The Silk Road - how trade spreads ideas
+[ ] history-008: The fall of Constantinople - the end of an era
+[ ] history-009: The Age of Exploration - curiosity drives discovery
+[ ] history-010: The French Revolution - when inequality reaches breaking point
+[ ] history-011: Napoleon's rise and fall - ambition's double edge
+[ ] history-012: The Industrial Revolution - technology transforms society
+[ ] history-013: The abolition of slavery - moral progress is possible
+[ ] history-014: World War I - how small actions cascade into catastrophe
+[ ] history-015: The Great Depression - economic lessons for all time
+[ ] history-016: World War II - the cost of appeasement
+[ ] history-017: The Manhattan Project - science as a moral question
+[ ] history-018: The fall of the Berlin Wall - ideas can topple empires
+[ ] history-019: The moon landing - what humanity can achieve united
+[ ] history-020: Ancient Egyptian civilization - 3000 years of stability
+[ ] history-021: The Greek city-states - democracy's birth
+[ ] history-022: Alexander the Great - the limits of conquest
+[ ] history-023: The Maurya Empire - Ashoka's transformation through remorse
+[ ] history-024: The Roman Republic - how democracies die
+[ ] history-025: The Tang Dynasty - China's golden age of openness
+[ ] history-026: The Islamic Golden Age - when Baghdad was the world's intellectual center
+[ ] history-027: The Mongol Empire - the largest contiguous empire in history
+[ ] history-028: The Ottoman Empire - 600 years of power
+[ ] history-029: The Spanish Inquisition - religion as a tool of power
+[ ] history-030: The Meiji Restoration - rapid modernization by choice
+[ ] history-031: The American Revolution - ideas that shaped the modern world
+[ ] history-032: The Russian Revolution - utopianism's dark side
+[ ] history-033: The Cold War - ideological conflict without direct war
+[ ] history-034: The Civil Rights Movement - nonviolent resistance works
+[ ] history-035: The fall of the Soviet Union - internal contradictions collapse empires
+[ ] history-036: The rise of the internet - a new printing press
+[ ] history-037: Ancient Mesopotamia - where civilization began
+[ ] history-038: The Phoenicians - inventors of the alphabet
+[ ] history-039: The Persian Empire - Cyrus and religious tolerance
+[ ] history-040: The Peloponnesian War - Athens vs Sparta, democracy vs oligarchy
+[ ] history-041: Julius Caesar - the man who ended the Republic
+[ ] history-042: Cleopatra - the last pharaoh
+[ ] history-043: The Viking Age - explorers, traders, and raiders
+[ ] history-044: The Crusades - religion and geopolitics collide
+[ ] history-045: The Aztec Empire - rise and fall in 200 years
+[ ] history-046: The Scientific Revolution - reason challenges tradition
+[ ] history-047: The American Civil War - a nation divided
+[ ] history-048: The Scramble for Africa - colonialism's legacy
+[ ] history-049: The Treaty of Versailles - sowing seeds of future conflict
+[ ] history-050: The invention of writing - how memory became permanent
+
+================================================================================
+CATEGORY: PRODUCTIVITY (General Principles)
+Expected: 30 concepts
+Completed: 0
+================================================================================
+
+[ ] productivity-001: The Pareto Principle - 80/20 rule
+[ ] productivity-002: Deep work vs shallow work
+[ ] productivity-003: The Eisenhower Matrix - urgent vs important
+[ ] productivity-004: Parkinson's Law - work expands to fill time
+[ ] productivity-005: The Pomodoro Technique - focused time blocks
+[ ] productivity-006: Time blocking - schedule everything
+[ ] productivity-007: Eat the frog - do the hardest thing first
+[ ] productivity-008: Batching similar tasks
+[ ] productivity-009: The power of saying no
+[ ] productivity-010: Single-tasking beats multitasking
+[ ] productivity-011: Energy management - not just time management
+[ ] productivity-012: The two-minute rule (GTD) - if it takes two minutes, do it now
+[ ] productivity-013: Weekly review - reflect and plan
+[ ] productivity-014: Inbox zero - control your inputs
+[ ] productivity-015: Decision fatigue - reduce trivial choices
+[ ] productivity-016: The power of routines and rituals
+[ ] productivity-017: Mind like water - clear mental space
+[ ] productivity-018: Next action thinking - always know your next step
+[ ] productivity-019: Context-based task management
+[ ] productivity-020: The 5-second rule - act before hesitation kicks in
+[ ] productivity-021: Time audit - track where your time actually goes
+[ ] productivity-022: The planning fallacy - we underestimate time needed
+[ ] productivity-023: Maker's schedule vs manager's schedule
+[ ] productivity-024: The importance of buffer time
+[ ] productivity-025: Productivity is about attention, not just time
+[ ] productivity-026: The myth of work-life balance
+[ ] productivity-027: Deadlines drive action - use them strategically
+[ ] productivity-028: Environment shapes behavior more than willpower
+[ ] productivity-029: The compound effect of daily consistency
+[ ] productivity-030: Rest is productive - the case for strategic breaks
+
+================================================================================
+CATEGORY: PHILOSOPHY (Other Philosophers)
+Expected: 22 concepts
+Completed: 0
+================================================================================
+
+[ ] philosophy-other-001: Socrates - The unexamined life is not worth living
+[ ] philosophy-other-002: Plato - The cave allegory
+[ ] philosophy-other-003: Aristotle - We are what we repeatedly do
+[ ] philosophy-other-004: Lao Tzu - The Tao that can be told is not the eternal Tao
+[ ] philosophy-other-005: Confucius - What you do not want done to yourself, do not do to others
+[ ] philosophy-other-006: Buddha - The mind is everything; what you think you become
+[ ] philosophy-other-007: Nietzsche - What doesn't kill you makes you stronger
+[ ] philosophy-other-008: Schopenhauer - Talent hits a target no one else can hit; genius hits a target no one else can see
+[ ] philosophy-other-009: Kant - Act only according to that maxim you would wish to be a universal law
+[ ] philosophy-other-010: Descartes - I think, therefore I am
+[ ] philosophy-other-011: Kierkegaard - Life can only be understood backwards, but must be lived forwards
+[ ] philosophy-other-012: Camus - The absurd hero
+[ ] philosophy-other-013: Sartre - Existence precedes essence
+[ ] philosophy-other-014: Voltaire - Judge a man by his questions rather than his answers
+[ ] philosophy-other-015: Pascal - All of humanity's problems stem from man's inability to sit quietly in a room alone
+[ ] philosophy-other-016: Montaigne - The greatest thing in the world is to know how to belong to oneself
+[ ] philosophy-other-017: Thoreau - The mass of men lead lives of quiet desperation
+[ ] philosophy-other-018: Emerson - Self-reliance
+[ ] philosophy-other-019: Heraclitus - No man ever steps in the same river twice
+[ ] philosophy-other-020: Zhuangzi - The butterfly dream
+[ ] philosophy-other-021: Spinoza - Peace is not the absence of war
+[ ] philosophy-other-022: Simone de Beauvoir - One is not born a woman, but becomes one
+
+================================================================================
+END OF TRACKER
+================================================================================
+
+Summary:
+- Stoicism (Marcus): 50 concepts
+- Stoicism (Seneca): 50 concepts  
+- Stoicism (Epictetus): 40 concepts
+- Philosophy (Diogenes): 35 concepts
+- Strategy (Sun Tzu): 50 concepts
+- Strategy (Musashi): 40 concepts
+- Religion (Islamic): 50 concepts
+- Self-Growth (Manson): 25 concepts
+- Self-Growth (Atomic Habits): 30 concepts
+- Self-Growth (48 Laws): 48 concepts
+- History: 50 concepts
+- Productivity: 30 concepts
+- Philosophy (Other): 22 concepts
+
+TOTAL: 520 concepts

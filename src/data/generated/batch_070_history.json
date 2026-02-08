@@ -1,0 +1,212 @@
+[
+    {
+        "id": "history-006",
+        "title": "Those Who Forget History",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Those Who Forget History",
+                "content": "Those who cannot remember the past are condemned to repeat it. History rhymes. The same mistakes happen again and again because people don't learn."
+            },
+            {
+                "type": "explanation",
+                "title": "The Repetition Trap",
+                "content": "Each generation thinks it's different. Technology changes; human nature doesn't. Bubbles inflate, wars start, tyrants rise - the patterns repeat.\n\nStudy history or become its victim."
+            },
+            {
+                "type": "example",
+                "title": "Financial Bubbles",
+                "content": "Tulips in 1637, South Sea in 1720, dotcom in 2000, housing in 2008. Same pattern: euphoria, mania, crash. Each generation thinks 'this time is different.'\n\nIt never is."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Study history to see patterns",
+                    "When you see familiar patterns, act on historical wisdom",
+                    "Don't assume your era is unique",
+                    "Learn from others' mistakes rather than making your own"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Those who forget history are condemned to repeat it.",
+                "quoteAuthor": "George Santayana"
+            }
+        ]
+    },
+    {
+        "id": "history-007",
+        "title": "Geography Is Destiny",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Geography Is Destiny",
+                "content": "Mountains, rivers, seas - they shape nations more than ideology or leadership. Russia will always fear invasion. Britain will always be maritime."
+            },
+            {
+                "type": "explanation",
+                "title": "The Constraints of Land",
+                "content": "Nations behave according to geographic imperatives, not just political will. The land dictates options. Understanding geography helps predict behavior.\n\nMaps explain more than manifestos."
+            },
+            {
+                "type": "example",
+                "title": "Russia's Paranoia",
+                "content": "Russia has been invaded repeatedly across its flat western border. This explains its desire for buffer states - not ideology, but geography.\n\nThe land shapes the policy."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Understand the constraints others operate under",
+                    "Geography doesn't just apply to nations - physical environment shapes all behavior",
+                    "Work with constraints rather than against them",
+                    "Know your landscape and its implications"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Geography shapes destiny. Know your landscape.",
+                "quoteAuthor": "Historical Wisdom"
+            }
+        ]
+    },
+    {
+        "id": "history-008",
+        "title": "Civilizations Die From Suicide",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Civilizations Die From Suicide",
+                "content": "Civilizations rarely die from external conquest alone. They weaken themselves first through internal decay, then fall to outsiders."
+            },
+            {
+                "type": "explanation",
+                "title": "Internal Rot",
+                "content": "Rome wasn't destroyed by barbarians - it had rotted from within. The barbarians just finished what Romans started. Internal coherence matters more than external defense.\n\nSuicide precedes murder."
+            },
+            {
+                "type": "example",
+                "title": "The Fall of Rome",
+                "content": "By the time Rome fell, Romans no longer believed in Rome. The army was mercenary. The elite exploited rather than served. The fall was formality.\n\nRome had already killed itself."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "External threats matter less than internal health",
+                    "Focus on maintaining integrity and coherence",
+                    "Don't let success breed the decay that destroys",
+                    "Organizations and civilizations die the same way"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Civilizations die from suicide, not murder.",
+                "quoteAuthor": "Arnold Toynbee"
+            }
+        ]
+    },
+    {
+        "id": "history-009",
+        "title": "Technology Changes Everything",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Technology Changes Everything",
+                "content": "The stirrup created feudalism. The printing press ended the church's monopoly on knowledge. The internet is reshaping power now. Technology is the great disruptor."
+            },
+            {
+                "type": "explanation",
+                "title": "The Tech Multiplier",
+                "content": "New technology doesn't just add capacity - it changes the rules. The old rulers often can't adapt. New powers rise around new technologies.\n\nControl the technology, shape the future."
+            },
+            {
+                "type": "example",
+                "title": "The Protestant Reformation",
+                "content": "Luther's ideas weren't new - others had similar thoughts. But Luther had the printing press. His ideas spread faster than the church could suppress them.\n\nThe technology changed the game."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Pay attention to emerging technologies",
+                    "Ask: how will this change the rules?",
+                    "Position yourself ahead of technological shifts",
+                    "Don't assume the current order will outlast the next technology"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "New technology rewrites the rules. Be on the right side.",
+                "quoteAuthor": "Historical Wisdom"
+            }
+        ]
+    },
+    {
+        "id": "history-010",
+        "title": "The Underdog Can Win",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Underdog Can Win",
+                "content": "David beats Goliath more often than we think. The Greeks beat Persia. Vietnam beat America. Size and resources aren't everything."
+            },
+            {
+                "type": "explanation",
+                "title": "The Asymmetric Advantage",
+                "content": "The underdog has advantages: necessity, flexibility, motivation. The giant has liabilities: complacency, rigidity, overconfidence.\n\nThe battle isn't always to the strong."
+            },
+            {
+                "type": "example",
+                "title": "The American Revolution",
+                "content": "The colonies against the world's greatest empire. They shouldn't have won. But fighting on home ground for survival against distant power - the underdog won.\n\nHistory remembers the improbable victors."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Don't be intimidated by opponents' size alone",
+                    "Find and exploit the advantages of being smaller",
+                    "Giants are often slower, complacent, and inflexible",
+                    "Fight asymmetrically when you're the underdog"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The underdog can win. Size isn't everything.",
+                "quoteAuthor": "Historical Wisdom"
+            }
+        ]
+    }
+]

@@ -1,0 +1,212 @@
+[
+    {
+        "id": "strategy-musashi-006",
+        "title": "Do Nothing Useless",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Do Nothing Useless",
+                "content": "Do nothing that is of no use. Every action must serve purpose. Eliminate waste in motion, thought, and effort."
+            },
+            {
+                "type": "explanation",
+                "title": "Economy of Action",
+                "content": "Useless action wastes energy and creates vulnerability. The efficient warrior moves once, decisively. No flourish, no excess, no wasted motion.\n\nThis applies to life: every action should have purpose."
+            },
+            {
+                "type": "example",
+                "title": "The Lean Method",
+                "content": "Lean manufacturing eliminates waste ruthlessly. Every motion in production must add value. The Toyota Production System is Musashi's principle in business form.\n\nDo nothing useless."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Audit your daily actions - which are truly useful?",
+                    "Eliminate busywork that gives the illusion of productivity",
+                    "Let every action serve a clear purpose",
+                    "Value efficiency over activity"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Do nothing that is of no use.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-007",
+        "title": "Become The Enemy",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Become The Enemy",
+                "content": "Think as your enemy thinks. To defeat them, you must understand them from inside. Enter their mind and see the battle through their eyes."
+            },
+            {
+                "type": "explanation",
+                "title": "Empathy as Weapon",
+                "content": "Most strategists only see from their own perspective. The master sees from the opponent's perspective too. This dual vision creates enormous advantage.\n\nUnderstanding your enemy's reasoning lets you predict their moves."
+            },
+            {
+                "type": "example",
+                "title": "The Competitive Analyst",
+                "content": "A great analyst doesn't just study competitors - they think AS the competitor. 'If I were them, with their resources and pressures, what would I do?'\n\nThis reveals moves that surface analysis misses."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Take your current challenge and mentally become the opponent",
+                    "See yourself from their perspective - what are your weaknesses?",
+                    "Predict their moves by understanding their reasoning",
+                    "Use this empathy to inform your strategy"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Think as your enemy thinks.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-008",
+        "title": "Strike When They Relax",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Strike When They Relax",
+                "content": "There is a moment in every opponent's movement when they relax - after attack, before defense. Strike in that moment."
+            },
+            {
+                "type": "explanation",
+                "title": "The Gap Between",
+                "content": "Between one action and the next is a gap. In that gap, defense is absent. The master senses this gap and exploits it.\n\nAttack not when they're ready, but when they're transitioning."
+            },
+            {
+                "type": "example",
+                "title": "The Counter-Punch",
+                "content": "In boxing, the best counters come when the opponent is finishing their punch. They're committed, extended, momentarily unable to defend.\n\nThe relaxation after action is the moment of vulnerability."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Observe opponents for moments of transition",
+                    "Wait for the relaxation between their actions",
+                    "Strike decisively in that gap",
+                    "Create gaps in opponents by forcing them to commit"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Strike in the moment when they relax.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-009",
+        "title": "The Crossing At a Ford",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Crossing At a Ford",
+                "content": "When crossing at a ford, you must find the shallow places. In life, there are fords - moments when difficult crossings become possible. Recognize them."
+            },
+            {
+                "type": "explanation",
+                "title": "Strategic Timing of Transition",
+                "content": "Some moments are easier for major transitions than others. The wise person waits for the ford - the shallow crossing point - rather than plunging into deep water.\n\nTiming transitions to the ford saves enormous effort."
+            },
+            {
+                "type": "example",
+                "title": "The Career Transition",
+                "content": "Changing careers is hard, but there are moments when it's easier: after a big success, when markets shift, when you have unique leverage.\n\nThose moments are fords. Cross when you find them."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For difficult transitions you're facing, look for the ford",
+                    "Don't force crossings - wait for the right moment",
+                    "When the ford appears, cross without hesitation",
+                    "Recognize that timing makes difficult things easier"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "At the ford, cross. Find the shallow places.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-010",
+        "title": "Know the Collapse",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Know the Collapse",
+                "content": "Everything can collapse. A house, an army, an enemy's spirit. Know what causes collapse, and you can trigger it."
+            },
+            {
+                "type": "explanation",
+                "title": "Triggering Defeat",
+                "content": "Victory often comes not from overwhelming force but from finding what triggers collapse. A small action at the right point topples the entire structure.\n\nStudy collapse. Learn to cause it."
+            },
+            {
+                "type": "example",
+                "title": "The Morale Break",
+                "content": "Armies often don't lose because everyone is killed. They lose when morale collapses - suddenly, often triggered by a key event.\n\nThe strategist who causes that event wins without total destruction."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Study your challenges - where is the collapse point?",
+                    "Look for small actions that could trigger larger failures (in opponents)",
+                    "Protect your own collapse points",
+                    "Victory is often about collapse, not attrition"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Everything can collapse. Know what causes it.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    }
+]

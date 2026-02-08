@@ -1,0 +1,212 @@
+[
+    {
+        "id": "wisdom-musashi-extra-001",
+        "title": "Polish Your Wisdom",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Polish Your Wisdom",
+                "content": "Polish your wisdom: learn public justice, distinguish between good and evil, study the Ways of different arts one by one."
+            },
+            {
+                "type": "explanation",
+                "title": "The Continuous Refinement",
+                "content": "Wisdom is never finished. It's polished through continuous study and practice. The master never stops being a student.\n\nPolish is the work of a lifetime."
+            },
+            {
+                "type": "example",
+                "title": "The Lifetime Learner",
+                "content": "The master at the end of their life is still learning, still refining. Their mastery came from never being satisfied with current understanding.\n\nThe polishing never stopped."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Never consider yourself finished learning",
+                    "Study diverse fields, not just your specialty",
+                    "Refine understanding continuously",
+                    "Polish wisdom like you would polish a blade"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Polish your wisdom all your life.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-musashi-extra-002",
+        "title": "Perceive What Cannot Be Seen",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Perceive What Cannot Be Seen",
+                "content": "Perception is strong and sight weak. In strategy, it is important to see distant things as if they were close and close things from a distance."
+            },
+            {
+                "type": "explanation",
+                "title": "Strategic Perception",
+                "content": "Sight sees what's visible; perception understands what's hidden. See the distant future clearly. See the immediate with detachment.\n\nPerception penetrates what sight misses."
+            },
+            {
+                "type": "example",
+                "title": "The Hidden Opportunity",
+                "content": "Eyes see a declining market. Perception sees the seeds of the next opportunity within it. The surface reality hid the deeper truth.\n\nPerception saw what sight missed."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Develop perception beyond surface sight",
+                    "See distant things as close (long-term thinking)",
+                    "See close things from a distance (detachment)",
+                    "Cultivate the vision that penetrates"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Perception is strong and sight weak.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-musashi-extra-003",
+        "title": "Keep Your Spirit Direct",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Keep Your Spirit Direct",
+                "content": "Keeping your spirit direct is a matter of straightening your body. There should be no cringing or bending."
+            },
+            {
+                "type": "explanation",
+                "title": "The Direct Spirit",
+                "content": "The body affects the mind. Stand straight, think straight. Cringing physically leads to cringing mentally. Form and spirit are one.\n\nStraighten the body to straighten the spirit."
+            },
+            {
+                "type": "example",
+                "title": "The Posture Shift",
+                "content": "Someone feeling defeated notices they're hunched. They straighten their posture. Their spirit shifts with the body.\n\nThe posture corrected the spirit."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Check your posture - it affects your spirit",
+                    "Stand and sit with directness",
+                    "Don't cringe or bend physically or mentally",
+                    "Straighten the body to straighten the mind"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Straighten the body; straighten the spirit.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-musashi-extra-004",
+        "title": "Do Not Waste Time",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Do Not Waste Time",
+                "content": "Do not waste time idling or thinking after you have set your goals. Attack and more attack after that."
+            },
+            {
+                "type": "explanation",
+                "title": "The Relentless Advance",
+                "content": "Deliberation has its place - before action. Once committed, don't revisit. Act and act again. Momentum is maintained through continuous action.\n\nAfter the decision: action, not contemplation."
+            },
+            {
+                "type": "example",
+                "title": "The Continuous Execution",
+                "content": "A startup decides on a strategy then relentlessly executes. No second-guessing while moving. The continuous action built momentum.\n\nThe relentlessness created progress."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Decide, then stop deciding",
+                    "Once committed, attack relentlessly",
+                    "Don't waste time in post-decision contemplation",
+                    "Action feeds action; attack and more attack"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Attack and more attack.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-musashi-extra-005",
+        "title": "Become One With Your Opponent",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Become One With Your Opponent",
+                "content": "In single combat, you can win by reading the enemy's intentions; you can see them thinking. Put yourself in their position."
+            },
+            {
+                "type": "explanation",
+                "title": "The Empathic Advantage",
+                "content": "Understanding the enemy means becoming them temporarily. See through their eyes. Think their thoughts. This knowledge gives advantage.\n\nKnow them by becoming them."
+            },
+            {
+                "type": "example",
+                "title": "The Competitor Analysis",
+                "content": "A company doesn't just study competitors externally - they think as the competitor would think. They predict moves by simulating the mind.\n\nBecoming the competitor revealed the strategy."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Put yourself in your opponent's position",
+                    "Think their thoughts; see their perspective",
+                    "Use empathy as a strategic tool",
+                    "Know them by becoming them mentally"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Know your opponent by becoming them.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    }
+]

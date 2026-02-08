@@ -1,0 +1,212 @@
+[
+    {
+        "id": "psych-manson-001",
+        "title": "The Subtle Art",
+        "category": "psychology",
+        "source": {
+            "book": "The Subtle Art of Not Giving a F*ck",
+            "author": "Mark Manson"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Subtle Art",
+                "content": "You can only care about so many things. Choose wisely what you give a f*ck about, because you have a limited supply."
+            },
+            {
+                "type": "explanation",
+                "title": "Selective Investment",
+                "content": "We're not supposed to not care at all. We're supposed to choose carefully what deserves our care. Most things don't.\n\nThe art is in the selection, not the suppression."
+            },
+            {
+                "type": "example",
+                "title": "The Social Media Outrage",
+                "content": "Someone sees 50 things worth being outraged about daily online. They care about all of them. Result: they're exhausted, bitter, and still ineffective.\n\nCaring about everything means caring about nothing effectively."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "List what you currently give f*cks about",
+                    "Ruthlessly cut what doesn't deserve your limited supply",
+                    "Choose 3-5 things worthy of real care",
+                    "Let the rest go - not from apathy but from wisdom"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "You have a limited supply of f*cks. Use them wisely.",
+                "quoteAuthor": "Mark Manson"
+            }
+        ]
+    },
+    {
+        "id": "psych-manson-002",
+        "title": "The Feedback Loop From Hell",
+        "category": "psychology",
+        "source": {
+            "book": "The Subtle Art of Not Giving a F*ck",
+            "author": "Mark Manson"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Feedback Loop From Hell",
+                "content": "You feel bad about feeling bad. Anxious about being anxious. Sad about being sad. The reaction to the problem becomes the problem."
+            },
+            {
+                "type": "explanation",
+                "title": "Meta-Suffering",
+                "content": "Original suffering is often bearable. But suffering about suffering multiplies it. 'Why am I anxious?' creates more anxiety.\n\nBreaking this loop is the first step to relief."
+            },
+            {
+                "type": "example",
+                "title": "The Anxiety Spiral",
+                "content": "I feel anxious. Why am I anxious? What's wrong with me? Now I'm anxious about being anxious. The original anxiety was manageable; the spiral isn't.\n\nThe feedback loop amplified everything."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "When feeling negative, stop the meta-reaction",
+                    "Say: 'I feel X' and don't add 'and that's bad that I feel X'",
+                    "Accept primary emotions without secondary judgment",
+                    "Break the feedback loop by not feeding it"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Stop feeling bad about feeling bad.",
+                "quoteAuthor": "Mark Manson"
+            }
+        ]
+    },
+    {
+        "id": "psych-manson-003",
+        "title": "Problems Never Stop",
+        "category": "psychology",
+        "source": {
+            "book": "The Subtle Art of Not Giving a F*ck",
+            "author": "Mark Manson"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Problems Never Stop",
+                "content": "Happiness comes from solving problems, not from having no problems. You will always have problems. Better problems, hopefully."
+            },
+            {
+                "type": "explanation",
+                "title": "Problem-Solving Happiness",
+                "content": "The fantasy of 'no problems' is just that - fantasy. Life is an endless series of problems. The goal is upgrading to better problems.\n\nA good life has good problems, not no problems."
+            },
+            {
+                "type": "example",
+                "title": "The Success Problem",
+                "content": "Poor, you have money problems. Rich, you have different money problems: taxes, investors, critics. The problems changed; they didn't disappear.\n\nWould you rather have the problems of success or failure?"
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Stop trying to eliminate all problems",
+                    "Ask: are these problems I want?",
+                    "Trade up: solve this problem, get a better problem",
+                    "View life as problem selection, not problem elimination"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Happiness is solving problems. Good life means good problems.",
+                "quoteAuthor": "Mark Manson"
+            }
+        ]
+    },
+    {
+        "id": "psych-manson-004",
+        "title": "You Are Not Special",
+        "category": "psychology",
+        "source": {
+            "book": "The Subtle Art of Not Giving a F*ck",
+            "author": "Mark Manson"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "You Are Not Special",
+                "content": "You're not special. Neither am I. This is liberating, not depressing. When you're not special, you don't need to prove anything."
+            },
+            {
+                "type": "explanation",
+                "title": "Freedom in Ordinariness",
+                "content": "The pressure to be special creates anxiety and disappointment. Most people are average, by definition. Accepting this is freedom.\n\nThe special obsession is a trap. Ordinariness is release."
+            },
+            {
+                "type": "example",
+                "title": "The Influencer Burden",
+                "content": "Influencers must constantly prove their specialness. It becomes exhausting performance. The person who accepts ordinariness has no such burden.\n\nWho is actually freer?"
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Accept that you're probably not exceptional in most things",
+                    "Let go of the need to prove specialness",
+                    "Find peace in ordinary contribution",
+                    "See 'just average' as freedom, not failure"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "You are not special. This is liberating, not depressing.",
+                "quoteAuthor": "Mark Manson"
+            }
+        ]
+    },
+    {
+        "id": "psych-manson-005",
+        "title": "Choose Your Struggle",
+        "category": "psychology",
+        "source": {
+            "book": "The Subtle Art of Not Giving a F*ck",
+            "author": "Mark Manson"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Choose Your Struggle",
+                "content": "What pain do you want in your life? What are you willing to struggle for? This determines your life more than what pleasures you want."
+            },
+            {
+                "type": "explanation",
+                "title": "The Pain of Success",
+                "content": "Everyone wants the reward; few want the struggle. The question isn't what you want - everyone wants success. The question is what struggle you're willing to accept.\n\nYour willingness to struggle defines what you'll achieve."
+            },
+            {
+                "type": "example",
+                "title": "The Aspiring Musician",
+                "content": "Many want rock star success. Few want 10 years of poverty, practice, rejection, and failure that precede it. Wanting the end isn't enough; wanting the struggle is.\n\nChoose your struggle."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For each goal, ask: what's the required struggle?",
+                    "Honestly assess: am I willing to struggle that way?",
+                    "Choose goals where the struggle itself is acceptable",
+                    "Align aspirations with pain tolerance"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "What pain do you want? What struggle are you willing to accept?",
+                "quoteAuthor": "Mark Manson"
+            }
+        ]
+    }
+]

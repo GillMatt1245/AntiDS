@@ -1,0 +1,212 @@
+[
+    {
+        "id": "wisdom-aurelius-extra-001",
+        "title": "The View From Above",
+        "category": "stoicism",
+        "source": {
+            "book": "Meditations",
+            "author": "Marcus Aurelius"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The View From Above",
+                "content": "Survey everything as if from a height. From above, human affairs look small and temporary. The cosmic perspective restores proportionality."
+            },
+            {
+                "type": "explanation",
+                "title": "The Cosmic Perspective",
+                "content": "From the earth's surface, our problems seem massive. From orbit, they become specks. This perspective shift is always available through imagination.\n\nZoom out to restore proportion."
+            },
+            {
+                "type": "example",
+                "title": "The Earth From Space",
+                "content": "Astronauts report a perspective shift seeing Earth from space. All human conflicts seem petty. The 'overview effect' changes priorities.\n\nThe view changed everything."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "When stressed, imagine seeing your situation from space",
+                    "Ask: in the cosmic scheme, how significant is this?",
+                    "Let the view from above restore proportionality",
+                    "Use perspective as a tool for peace"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "From above, human affairs look small and temporary.",
+                "quoteAuthor": "Marcus Aurelius"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-aurelius-extra-002",
+        "title": "Memento Mori",
+        "category": "stoicism",
+        "source": {
+            "book": "Meditations",
+            "author": "Marcus Aurelius"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Memento Mori",
+                "content": "Remember you must die. Keep death before your eyes every day. This isn't morbid; it's clarifying. Death awareness creates urgency and appreciation."
+            },
+            {
+                "type": "explanation",
+                "title": "The Death Meditation",
+                "content": "Knowing you will die makes life precious. The Stoics reflected on death daily not to depress but to motivate. Today gains weight because it's finite.\n\nDeath creates life's value."
+            },
+            {
+                "type": "example",
+                "title": "The Terminal Clarity",
+                "content": "Someone diagnosed terminally suddenly knows what matters. They waste no time on trivialities. Why wait for diagnosis? Act now.\n\nThe awareness clarified everything."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Reflect that you will die - perhaps sooner than expected",
+                    "Let death awareness clarify priorities",
+                    "Ask: if I die soon, is this how I want to spend today?",
+                    "Let mortality inform vitality"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Remember you must die. Let it clarify life.",
+                "quoteAuthor": "Marcus Aurelius"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-aurelius-extra-003",
+        "title": "The Obstacle Is The Way",
+        "category": "stoicism",
+        "source": {
+            "book": "Meditations",
+            "author": "Marcus Aurelius"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Obstacle Is The Way",
+                "content": "The impediment to action advances action. What stands in the way becomes the way. Obstacles are opportunities in disguise."
+            },
+            {
+                "type": "explanation",
+                "title": "Transformation of Obstacles",
+                "content": "Every obstacle offers an opportunity for a different kind of progress. The block to Plan A might enable Plan B, which is actually better.\n\nObstacles don't stop progress; they redirect it."
+            },
+            {
+                "type": "example",
+                "title": "The Failed Venture",
+                "content": "A business venture fails. The failure teaches lessons that make the next venture succeed. The obstacle became the way.\n\nThe failure was the education."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "When blocked, ask: what opportunity does this create?",
+                    "See obstacles as redirections, not dead ends",
+                    "The impediment to action advances action",
+                    "Work with resistance, not just against it"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The obstacle is the way.",
+                "quoteAuthor": "Marcus Aurelius"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-aurelius-extra-004",
+        "title": "No One Can Hurt You",
+        "category": "stoicism",
+        "source": {
+            "book": "Meditations",
+            "author": "Marcus Aurelius"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "No One Can Hurt You",
+                "content": "Choose not to be harmed, and you won't feel harmed. Don't feel harmed, and you haven't been. The harm is in the judgment, not the event."
+            },
+            {
+                "type": "explanation",
+                "title": "The Judgment Layer",
+                "content": "Between event and suffering is judgment. The event happens; the suffering is your reaction to your judgment about it. Control the judgment, control the suffering.\n\nThe pain is in the story, not the fact."
+            },
+            {
+                "type": "example",
+                "title": "The Insult Ignored",
+                "content": "Two people are insulted. One is devastated; one is unaffected. Same insult, different judgment, different outcome.\n\nThe judgment was the variable."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "When hurt, examine your judgment",
+                    "Ask: is it the event or my interpretation that hurts?",
+                    "Choose a different judgment, choose a different experience",
+                    "You control whether you feel harmed"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Choose not to be harmed, and you won't feel harmed.",
+                "quoteAuthor": "Marcus Aurelius"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-aurelius-extra-005",
+        "title": "It Is Not Death That Is To Be Feared",
+        "category": "stoicism",
+        "source": {
+            "book": "Meditations",
+            "author": "Marcus Aurelius"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Death Is Not To Be Feared",
+                "content": "It is not death that a man should fear, but he should fear never beginning to live. The unlived life is more tragic than death itself."
+            },
+            {
+                "type": "explanation",
+                "title": "The Unlived Life",
+                "content": "Death comes to all; the unlived life comes only to those who never risk, never try, never truly engage. The greater tragedy is not dying but not living.\n\nFear the unlived life more than death."
+            },
+            {
+                "type": "example",
+                "title": "The Safe Regret",
+                "content": "On deathbeds, people regret what they didn't try, not what they did. The safe unlived life became the tragedy. The risk-takers died fulfilled.\n\nThe safety was the danger."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Ask: am I truly living or just existing safely?",
+                    "Let the fear of the unlived life motivate risk",
+                    "Death is inevitable; the unlived life is optional",
+                    "Fear never beginning more than ending"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Fear never beginning to live more than death.",
+                "quoteAuthor": "Marcus Aurelius"
+            }
+        ]
+    }
+]

@@ -1,0 +1,212 @@
+[
+    {
+        "id": "strategy-musashi-001",
+        "title": "The Way of the Warrior",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Way of the Warrior",
+                "content": "The warrior's way is death. This doesn't mean seeking death, but accepting it fully so that fear no longer limits your action."
+            },
+            {
+                "type": "explanation",
+                "title": "Freedom Through Acceptance",
+                "content": "When you've accepted death, you fight without hesitation. Fear of death makes warriors pause at crucial moments. Acceptance removes that hesitation.\n\nThis is psychological training, not fatalism."
+            },
+            {
+                "type": "example",
+                "title": "The Entrepreneur's Risk",
+                "content": "The entrepreneur who has fully accepted the possibility of failure takes risks others won't. They're not reckless, but fear doesn't hold them back.\n\nAcceptance of worst-case creates freedom to act."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify the worst-case scenario you fear",
+                    "Accept it fully - really sit with it",
+                    "Notice how acceptance creates freedom of action",
+                    "Act without the weight of fear limiting you"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The warrior's way is death. Accept it, and you are free.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-002",
+        "title": "Study All Ways",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Study All Ways",
+                "content": "Study the way of all arts. Do not narrow yourself to one discipline. The master swordsman must also understand carpentry, painting, and tea ceremony."
+            },
+            {
+                "type": "explanation",
+                "title": "Cross-Disciplinary Mastery",
+                "content": "Each discipline contains principles that apply to all others. The carpenter's precision, the painter's timing, the tea master's presence - all enhance the warrior.\n\nNarrow expertise creates blind spots."
+            },
+            {
+                "type": "example",
+                "title": "The Renaissance Person",
+                "content": "Leonardo da Vinci studied everything: art, anatomy, engineering, warfare. His paintings were better because of his engineering insight. His machines better because of his artistry.\n\nDisciplines fertilize each other."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Explore a discipline completely unrelated to your expertise",
+                    "Look for principles that transfer to your main work",
+                    "Don't specialize so narrowly you lose perspective",
+                    "See all learning as connected"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Study the way of all arts.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-003",
+        "title": "Know the Rhythms",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Know the Rhythms",
+                "content": "There is timing in everything. In the rise and fall of all things, there is timing. Without mastering timing, you cannot master anything."
+            },
+            {
+                "type": "explanation",
+                "title": "The Pulse of Events",
+                "content": "Everything has rhythm: markets, relationships, conflicts, opportunities. The master senses these rhythms and acts in harmony with them.\n\nFighting against timing exhausts you. Flowing with it amplifies you."
+            },
+            {
+                "type": "example",
+                "title": "The Market Timer",
+                "content": "The best investors sense market rhythms. They know when sentiment is too euphoric, when despair has bottomed. They don't just analyze facts - they feel timing.\n\nThis sense can be developed."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Pay attention to rhythms in your environment",
+                    "Notice the timing of events, not just their content",
+                    "Develop sensitivity to when things are rising or falling",
+                    "Practice acting in harmony with timing"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Without mastering timing, you cannot master anything.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-004",
+        "title": "See Things as They Are",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "See Things as They Are",
+                "content": "Perceive that which cannot be seen with the eye. Look with your mind, not just your eyes. See reality, not just appearance."
+            },
+            {
+                "type": "explanation",
+                "title": "Perception Beyond Sight",
+                "content": "Eyes can deceive. An opponent feints; a situation appears one way but is another. The warrior must perceive what's actually happening, not what seems to be.\n\nThis requires mental development beyond visual development."
+            },
+            {
+                "type": "example",
+                "title": "The Body Language Reader",
+                "content": "A skilled negotiator reads beneath words: micro-expressions, body tension, voice pitch. They see what's not being said.\n\nThey perceive what others miss."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "In interactions, look beyond what's explicitly shown",
+                    "Ask: what's the reality beneath the appearance?",
+                    "Develop intuition through attention to subtle cues",
+                    "Trust perception, not just observation"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Perceive that which cannot be seen with the eye.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-005",
+        "title": "Fix Your Gaze",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Fix Your Gaze",
+                "content": "In strategy, fix your gaze far. See the big picture. Do not focus only on what is near. In battle, the near becomes clear from the far view."
+            },
+            {
+                "type": "explanation",
+                "title": "Strategic Perspective",
+                "content": "The warrior focused on the sword directly before them misses the larger context. The one with far gaze sees everything and responds appropriately.\n\nNear focus loses proportion. Far gaze maintains perspective."
+            },
+            {
+                "type": "example",
+                "title": "The Quarterly Trap",
+                "content": "Companies focused only on quarterly results lose long-term position. Those with far gaze sacrifice short-term for sustainable advantage.\n\nThe far gaze prevents the near-term trap."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Ask: am I focused only on what's immediately before me?",
+                    "Lift your gaze to the longer-term, bigger picture",
+                    "Let long-term perspective inform short-term action",
+                    "Don't sacrifice the far for the near"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Fix your gaze far. See the big picture.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    }
+]

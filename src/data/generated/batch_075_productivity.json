@@ -1,0 +1,212 @@
+[
+    {
+        "id": "productivity-001",
+        "title": "Eat The Frog First",
+        "category": "productivity",
+        "source": {
+            "book": "Eat That Frog",
+            "author": "Brian Tracy"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Eat The Frog First",
+                "content": "If the first thing you do each morning is eat a live frog, you'll have the satisfaction of knowing it's probably the worst thing that will happen all day."
+            },
+            {
+                "type": "explanation",
+                "title": "Worst First",
+                "content": "The frog is your most important, most dreaded task. Do it first. Everything after is easier. Procrastination on the frog ruins the whole day.\n\nMorning willpower is strongest - use it on the hardest thing."
+            },
+            {
+                "type": "example",
+                "title": "The Difficult Call",
+                "content": "You dread making a difficult phone call. You spend the morning avoiding it, stressed. Versus: you make it first thing. The rest of the day is liberated.\n\nThe frog was eaten; the day was freed."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify tomorrow's frog tonight",
+                    "Do it first thing, before email, before anything else",
+                    "Don't negotiate with yourself - just eat it",
+                    "Notice how the rest of the day feels easier"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Eat the frog first. Everything else gets easier.",
+                "quoteAuthor": "Brian Tracy"
+            }
+        ]
+    },
+    {
+        "id": "productivity-002",
+        "title": "The Pareto Principle",
+        "category": "productivity",
+        "source": {
+            "book": "The 80/20 Principle",
+            "author": "Richard Koch"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Pareto Principle",
+                "content": "80% of results come from 20% of efforts. Identify the vital few activities that produce most results. Do more of those; eliminate the trivial many."
+            },
+            {
+                "type": "explanation",
+                "title": "Unequal Distribution",
+                "content": "Not all efforts are equal. A small number of activities produce most results. The key is identifying which - then ruthlessly prioritizing them.\n\nDo less better rather than more worse."
+            },
+            {
+                "type": "example",
+                "title": "The Client Analysis",
+                "content": "A business finds 20% of clients generate 80% of profits. Focusing on those clients while reducing effort on unprofitable ones transforms the business.\n\nFocus created leverage."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Analyze: which 20% of your activities produce 80% of results?",
+                    "Double down on those",
+                    "Reduce or eliminate the 80% that produces 20%",
+                    "Apply 80/20 thinking to all areas"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "80% of results from 20% of efforts. Find your 20%.",
+                "quoteAuthor": "Richard Koch"
+            }
+        ]
+    },
+    {
+        "id": "productivity-003",
+        "title": "Deep Work",
+        "category": "productivity",
+        "source": {
+            "book": "Deep Work",
+            "author": "Cal Newport"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Deep Work",
+                "content": "Deep work is focused, uninterrupted work on cognitively demanding tasks. It's rare and valuable. Shallow work is easy and common. Deep work produces breakthrough."
+            },
+            {
+                "type": "explanation",
+                "title": "The Focus Premium",
+                "content": "In a distracted world, the ability to focus deeply is increasingly rare and increasingly valuable. Deep work produces quality that shallow work never can.\n\nProtect your deep work time ruthlessly."
+            },
+            {
+                "type": "example",
+                "title": "The Distracted Writer",
+                "content": "One writer checks email constantly while writing. Another works in focused blocks with no interruption. Same hours, vastly different output quality.\n\nDepth beat duration."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Schedule blocks for deep work - phone off, email closed",
+                    "Protect deep work time from all interruption",
+                    "Train your focus like a muscle",
+                    "Treat attention as your most valuable resource"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Deep work is rare and valuable. Protect it ruthlessly.",
+                "quoteAuthor": "Cal Newport"
+            }
+        ]
+    },
+    {
+        "id": "productivity-004",
+        "title": "Essentialism",
+        "category": "productivity",
+        "source": {
+            "book": "Essentialism",
+            "author": "Greg McKeown"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Essentialism",
+                "content": "The disciplined pursuit of less. Not just doing less, but doing less better. If you don't prioritize your life, someone else will."
+            },
+            {
+                "type": "explanation",
+                "title": "The Trade-Off Reality",
+                "content": "You can't do everything. Pretending you can dilutes your impact everywhere. The essentialist chooses carefully and executes with excellence.\n\nLess but better is the motto."
+            },
+            {
+                "type": "example",
+                "title": "The Focused Executive",
+                "content": "One executive says yes to everything and accomplishes little of significance. Another says no to almost everything and delivers massive impact on the few things they choose.\n\nEssentialism produced excellence."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Apply stricter criteria to what you commit to",
+                    "Say no more often",
+                    "Choose only the essential few",
+                    "Execute on the few rather than dabble in the many"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Less but better. The disciplined pursuit of less.",
+                "quoteAuthor": "Greg McKeown"
+            }
+        ]
+    },
+    {
+        "id": "productivity-005",
+        "title": "Time Blocking",
+        "category": "productivity",
+        "source": {
+            "book": "Productivity Methods",
+            "author": "Various"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Time Blocking",
+                "content": "Don't work from a to-do list. Block time on your calendar for specific tasks. A time block is a commitment. A to-do item is a hope."
+            },
+            {
+                "type": "explanation",
+                "title": "Commitment vs. Intention",
+                "content": "To-do lists are infinite; calendars aren't. When you put something on the calendar, you're making a real commitment with finite time.\n\nIf it's not scheduled, it's not real."
+            },
+            {
+                "type": "example",
+                "title": "The Scheduled Project",
+                "content": "A project on a to-do list stays there for months. The same project scheduled as blocked time gets done on schedule.\n\nThe block made it real."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Take your most important tasks and schedule them as time blocks",
+                    "Protect those blocks like meetings with others",
+                    "Don't work reactively from a to-do list",
+                    "Let your calendar show your priorities"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "If it's not on the calendar, it's not real.",
+                "quoteAuthor": "Various Productivity Experts"
+            }
+        ]
+    }
+]

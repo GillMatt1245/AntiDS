@@ -1,0 +1,212 @@
+[
+    {
+        "id": "history-011",
+        "title": "Trade Creates Peace",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Trade Creates Peace",
+                "content": "Nations that trade extensively rarely fight each other. Commerce creates interdependence. The cost of war becomes too high when trade links exist."
+            },
+            {
+                "type": "explanation",
+                "title": "The Merchant's Peace",
+                "content": "Warriors conquer; merchants connect. Trade makes enemies into partners. Economic integration is a kind of peace treaty written in ledger books.\n\nMutual profit prevents mutual destruction."
+            },
+            {
+                "type": "example",
+                "title": "European Integration",
+                "content": "After two world wars, Europe integrated economically. France and Germany, historical enemies, became too economically entwined to fight.\n\nThe coal and steel community prevented the next war."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Create mutual dependencies with potential adversaries",
+                    "Make cooperation more profitable than conflict",
+                    "Build bridges through shared interests",
+                    "Economic ties are peace treaties in disguise"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Those who trade rarely fight.",
+                "quoteAuthor": "Historical Wisdom"
+            }
+        ]
+    },
+    {
+        "id": "history-012",
+        "title": "Institutions Outlast Individuals",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Institutions Outlast Individuals",
+                "content": "Individuals die; institutions persist. The Roman Senate outlasted Caesar. Oxford survived every professor. Build institutions if you want lasting impact."
+            },
+            {
+                "type": "explanation",
+                "title": "The Institutional Legacy",
+                "content": "Personal charisma burns brightly but briefly. Institutions compound over centuries. The wise leader builds institutions, not just personal power.\n\nInstitutionalize your impact to make it permanent."
+            },
+            {
+                "type": "example",
+                "title": "The Catholic Church",
+                "content": "No single pope made the church - it's an institution spanning two millennia. The institution outlasted every individual leader. It's still here.\n\nThe institution is the lasting thing."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Think beyond personal impact to institutional impact",
+                    "Build structures that outlast you",
+                    "Invest in organizations and systems, not just charisma",
+                    "Institutions compound what individuals cannot"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Build institutions. They outlast you.",
+                "quoteAuthor": "Historical Wisdom"
+            }
+        ]
+    },
+    {
+        "id": "history-013",
+        "title": "Demographics Are Destiny",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Demographics Are Destiny",
+                "content": "Birth rates and population movements determine the future more than policies. Young populations are dynamic; aging ones stagnate. Demographics predict."
+            },
+            {
+                "type": "explanation",
+                "title": "The Population Equation",
+                "content": "A society with many young people has energy and ambition. One with few young people has stability but less dynamism. These realities constrain policy.\n\nYou can't legislate against demographics."
+            },
+            {
+                "type": "example",
+                "title": "Japan's Decline",
+                "content": "Japan's aging, shrinking population constrains its future more than any economic policy. Fewer workers, more retirees - demographics drive destiny.\n\nThe birth rate predicted the trajectory."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Pay attention to demographic trends when predicting futures",
+                    "Societies with young populations are rising powers",
+                    "Plan for the demographic realities you face",
+                    "Demographics constrain what's possible"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Demographics predict the future. Pay attention.",
+                "quoteAuthor": "Historical Wisdom"
+            }
+        ]
+    },
+    {
+        "id": "history-014",
+        "title": "Unintended Consequences",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Unintended Consequences",
+                "content": "Actions have unintended consequences. WWI came from a single assassination. The printing press was invented to print Bibles - it created the Protestant Reformation."
+            },
+            {
+                "type": "explanation",
+                "title": "The Ripple Effect",
+                "content": "History is full of unintended effects. The bigger the change, the more unpredictable the ripples. Humility is wise; certainty is foolish.\n\nPlans never survive contact with reality."
+            },
+            {
+                "type": "example",
+                "title": "The Cobra Effect",
+                "content": "British India offered bounty for cobras to reduce snakes. People bred cobras for the bounty. The program ended; bred cobras were released. More snakes than before.\n\nGood intentions, terrible outcome."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Consider second and third order effects of actions",
+                    "Be humble about predicting consequences",
+                    "Watch for perverse incentives in any plan",
+                    "Reality will surprise you; plan for that"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Actions have unintended consequences. Plan humbly.",
+                "quoteAuthor": "Historical Wisdom"
+            }
+        ]
+    },
+    {
+        "id": "history-015",
+        "title": "Victory Can Destroy",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Victory Can Destroy",
+                "content": "Victory often destroys the victor. Spain's gold from America led to inflation and decline. The Treaty of Versailles created World War II. Success can be poison."
+            },
+            {
+                "type": "explanation",
+                "title": "The Victory Trap",
+                "content": "Victory breeds overconfidence, overreach, and makes enemies. The skills that won may not work in peace. Many victors are destroyed by their victories.\n\nWin carefully; victory is dangerous."
+            },
+            {
+                "type": "example",
+                "title": "Spanish Gold",
+                "content": "Spain found more gold than any empire in history. It should have made them dominant forever. Instead, the gold created inflation, destroyed industry, and hollowed the nation.\n\nThe victory was the destruction."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Be careful what you wish for - you might get it",
+                    "Consider how success could become failure",
+                    "Stay grounded in victory; don't let it corrupt",
+                    "The biggest successes often carry the biggest risks"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Victory can destroy. Win carefully.",
+                "quoteAuthor": "Historical Wisdom"
+            }
+        ]
+    }
+]

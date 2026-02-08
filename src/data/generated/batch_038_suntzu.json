@@ -1,0 +1,212 @@
+[
+    {
+        "id": "strategy-suntzu-026",
+        "title": "Energy and Force",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Energy and Force",
+                "content": "The quality of decision is like the well-timed swoop of a falcon, which enables it to strike and destroy its victim. This is the force of proper timing."
+            },
+            {
+                "type": "explanation",
+                "title": "Concentrated Impact",
+                "content": "A falcon doesn't gradually push its prey down - it strikes in one decisive moment with all force concentrated. Strategic action should be similar.\n\nDispersed effort accomplishes little. Concentrated impact transforms."
+            },
+            {
+                "type": "example",
+                "title": "The Product Hunt Launch",
+                "content": "A startup coordinates all efforts to launch on the same day: PR, social, influencers, discounts. The concentrated impact creates momentum that scattered efforts never could.\n\nThe falcon swoop, not the gradual push."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify where concentrated force could be decisive",
+                    "Don't dissipate energy across too many fronts",
+                    "Time strikes for maximum impact",
+                    "Hit hard and decisively when you hit"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The quality of decision is like the well-timed swoop of a falcon.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-027",
+        "title": "Strategic Assessment",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Strategic Assessment",
+                "content": "The general who wins makes many calculations before the battle is fought. The general who loses makes few calculations. How much more no calculation at all!"
+            },
+            {
+                "type": "explanation",
+                "title": "Planning Rigor",
+                "content": "Victory correlates with preparation depth. More calculation means more scenarios considered, resources marshaled, contingencies prepared.\n\nNo calculation is gambling. Many calculations is strategy."
+            },
+            {
+                "type": "example",
+                "title": "The Due Diligence",
+                "content": "Acquisitions succeeds or fails based on due diligence. Companies that calculate extensively before buying integrate successfully. Those that don't often regret."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Before major decisions, calculate extensively",
+                    "Consider multiple scenarios and responses",
+                    "Don't mistake urgency for an excuse to skip calculation",
+                    "The more important the battle, the more calculation required"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The general who wins makes many calculations before the battle.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-028",
+        "title": "The Wise Warrior",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Wise Warrior",
+                "content": "The wise warrior avoids the battle. The clever warrior wins without fighting. The foolish warrior fights to prove his bravery."
+            },
+            {
+                "type": "explanation",
+                "title": "Hierarchy of Wisdom",
+                "content": "The wisest sees that conflict itself is often avoidable. The clever wins conflicts without violence. The foolish needs to fight to prove something to themselves.\n\nAscend this hierarchy as you advance in wisdom."
+            },
+            {
+                "type": "example",
+                "title": "The Diplomatic Solution",
+                "content": "Nations that resolve disputes diplomatically preserve resources and goodwill. Those that prove points through force often win battles but create lasting enemies.\n\nThe wise warrior chose the diplomatic path."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Ask if the conflict is truly necessary",
+                    "If conflict is necessary, seek victory without fighting",
+                    "Never fight just to prove yourself",
+                    "Measure success by outcomes, not battle count"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The wise warrior avoids the battle.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-029",
+        "title": "Understand Your Forces",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Understand Your Forces",
+                "content": "If you know neither the enemy nor yourself, you will succumb in every battle. Self-knowledge is the first strategic requirement."
+            },
+            {
+                "type": "explanation",
+                "title": "The Mirror Before the Battlefield",
+                "content": "Many fail because they don't know their own capabilities and limitations. They commit to battles they can't win, using strengths they don't have.\n\nSelf-delusion is fatal in strategy."
+            },
+            {
+                "type": "example",
+                "title": "The Skill Mismatch",
+                "content": "A company bids for a contract beyond its capabilities. They win it, then fail to deliver. They didn't know themselves.\n\nThe honest self-assessment would have saved them."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Conduct an honest audit of your capabilities",
+                    "Note limitations as clearly as strengths",
+                    "Don't commit to what you can't deliver",
+                    "Know yourself first, then study the enemy"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "If you know neither enemy nor yourself, you will succumb in every battle.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-030",
+        "title": "Victory Conditions",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Victory Conditions",
+                "content": "Those skilled in war cultivate the moral law, preserve the laws of heaven, and so are able to devise victorious policies."
+            },
+            {
+                "type": "explanation",
+                "title": "Sustainable Victory",
+                "content": "Short-term victory through immoral means creates long-term defeat. Sustainable victory aligns with moral law and natural principles.\n\nThe greatest victories are those that leave you stronger, not just the opponent weaker."
+            },
+            {
+                "type": "example",
+                "title": "The Pyrrhic Victory",
+                "content": "King Pyrrhus won battles so costly he said: 'One more such victory and I am lost.' He destroyed his enemy and himself.\n\nVictory conditions must include what remains afterward."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Define what victory truly means - not just winning, but the condition after winning",
+                    "Ensure victory is sustainable, not pyrrhic",
+                    "Align strategy with morality for lasting success",
+                    "Consider the peace, not just the war"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Those skilled in war cultivate the moral law.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    }
+]

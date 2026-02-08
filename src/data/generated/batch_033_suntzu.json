@@ -1,0 +1,212 @@
+[
+    {
+        "id": "strategy-suntzu-001",
+        "title": "Know Yourself and Your Enemy",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Know Yourself and Your Enemy",
+                "content": "If you know the enemy and know yourself, you need not fear the result of a hundred battles. Knowledge is the foundation of victory."
+            },
+            {
+                "type": "explanation",
+                "title": "The Two Knowledges",
+                "content": "Most failures come from ignorance of self or opponent. We overestimate our strengths, underestimate our weaknesses, and misread the competition.\n\nWith accurate knowledge of both sides, strategy becomes clear."
+            },
+            {
+                "type": "example",
+                "title": "The Failed Startup",
+                "content": "A startup fails because founders didn't know their weakness (no sales experience) and didn't know their enemy (incumbents with deep pockets and loyalty).\n\nWith better knowledge, they'd have chosen a different battle."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "List your genuine strengths and honest weaknesses",
+                    "Study your competition or challenges as thoroughly as yourself",
+                    "Ask others for candid feedback on both",
+                    "Never enter a conflict without this dual knowledge"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-002",
+        "title": "Supreme Excellence",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Supreme Excellence",
+                "content": "The supreme art of war is to subdue the enemy without fighting. Victory achieved without battle is the highest skill."
+            },
+            {
+                "type": "explanation",
+                "title": "Winning Without Conflict",
+                "content": "Fighting is expensive, risky, and uncertain. The master wins by maneuvering, positioning, and psychologically defeating the opponent before any blow is struck.\n\nTrue strategy makes conflict unnecessary."
+            },
+            {
+                "type": "example",
+                "title": "The Tech Acquisition",
+                "content": "A large company acquires its competitor rather than fighting for market share. No battle, no casualties, complete victory.\n\nThis is Sun Tzu's strategy: win without fighting."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Before any conflict, ask: 'Can I win without fighting?'",
+                    "Look for positions that make your opponent's fight pointless",
+                    "Make yourself so strong that challenge seems foolish",
+                    "Value peaceful victory over dramatic battle"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The supreme art of war is to subdue the enemy without fighting.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-003",
+        "title": "All Warfare Is Deception",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "All Warfare Is Deception",
+                "content": "All warfare is based on deception. When able, appear unable. When active, appear inactive. Make the enemy believe what serves you."
+            },
+            {
+                "type": "explanation",
+                "title": "Strategic Misdirection",
+                "content": "Never reveal your true position, capabilities, or intentions. Let opponents believe what benefits you.\n\nThis isn't dishonesty for its own sake - it's strategic concealment in competitive contexts."
+            },
+            {
+                "type": "example",
+                "title": "The Poker Face",
+                "content": "In poker, you hide your hand. In negotiation, you hide your bottom line. In competition, you hide your next move.\n\nOpens information sharing has its place, but not in adversarial situations."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "In competitive situations, don't telegraph your moves",
+                    "Assess what information benefits opponents if they know it",
+                    "Control what you reveal and when you reveal it",
+                    "Practice maintaining strategic mystery"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "All warfare is based on deception.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-004",
+        "title": "Victorious Warriors Win First",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Victorious Warriors Win First",
+                "content": "Victorious warriors win first and then go to war, while defeated warriors go to war first and then seek to win."
+            },
+            {
+                "type": "explanation",
+                "title": "Preparation Precedes Battle",
+                "content": "The outcome is often determined before battle begins. The well-prepared enter conflict having already won through superior positioning, resources, and strategy.\n\nThe desperate scramble to win during battle means inadequate preparation."
+            },
+            {
+                "type": "example",
+                "title": "The Job Interview",
+                "content": "The candidate who wins the interview prepared for months: researching, networking, practicing. The unprepared candidate hopes to win during the interview itself.\n\nThe winner was determined before anyone sat down."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For upcoming challenges, ask: 'Have I already won?'",
+                    "If not, postpone or prepare more",
+                    "Enter conflicts only when victory is already likely",
+                    "Invest in preparation, not improvisation"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Victorious warriors win first and then go to war.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-005",
+        "title": "Speed Is the Essence",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Speed Is the Essence",
+                "content": "In war, speed is the essence of victory. Take advantage of the enemy's unpreparedness, travel unexpected routes, strike where they have not taken precautions."
+            },
+            {
+                "type": "explanation",
+                "title": "Velocity as Advantage",
+                "content": "Speed creates surprise. Before opponents can react, you've already moved. Slow movement allows countermeasures.\n\nThis applies to business, negotiations, and personal changes. Move while others deliberate."
+            },
+            {
+                "type": "example",
+                "title": "The First-Mover Advantage",
+                "content": "Amazon moved fast in online retail while bookstores deliberated whether the internet was real. Speed created an insurmountable lead.\n\nBy the time competitors acted, the war was over."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify where speed could create advantage",
+                    "Move decisively once decision is made",
+                    "Don't telegraph plans - execute before opponents react",
+                    "Value velocity in competitive situations"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Speed is the essence of war. Take advantage of the enemy's unpreparedness.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    }
+]

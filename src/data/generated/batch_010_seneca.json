@@ -1,0 +1,212 @@
+[
+    {
+        "id": "stoic-seneca-011",
+        "title": "Religion and the Masses",
+        "category": "stoicism",
+        "source": {
+            "book": "Letters from a Stoic",
+            "author": "Seneca"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Question What You're Told",
+                "content": "Religion is regarded as true by the common people, useful by the politicians, and false by the philosophers. Examine beliefs before accepting them."
+            },
+            {
+                "type": "explanation",
+                "title": "Independent Thinking",
+                "content": "Seneca observed that the same institution serves different purposes for different people. The common people seek truth. Politicians see utility. Philosophers question everything.\n\nThe point isn't about religion specifically - it's about examining why you believe what you believe. Not all accepted truths are actually true."
+            },
+            {
+                "type": "example",
+                "title": "The Prosperity Gospel",
+                "content": "Consider modern prosperity gospel: 'God wants you to be rich.' For some it's genuine belief. For preachers it's profitable. For skeptics it's obviously false.\n\nThe same teaching, received differently by each group. What matters is whether you've examined it yourself or simply absorbed it from your environment."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify one belief you hold because everyone around you holds it",
+                    "Ask: 'Would I still believe this if I'd been raised elsewhere?'",
+                    "Examine who benefits from you holding this belief",
+                    "Practice thinking independently, even about popular ideas"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Examine beliefs before accepting them.",
+                "quoteAuthor": "Seneca (paraphrased)"
+            }
+        ]
+    },
+    {
+        "id": "stoic-seneca-012",
+        "title": "Keep Your Youthful Enthusiasm",
+        "category": "stoicism",
+        "source": {
+            "book": "Letters from a Stoic",
+            "author": "Seneca"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Keep Your Youthful Enthusiasm",
+                "content": "Hang on to your youthful enthusiasms - you'll be able to use them better when you're older. Don't let age or experience extinguish your fire."
+            },
+            {
+                "type": "explanation",
+                "title": "Enthusiasm Plus Experience",
+                "content": "Youth has energy and enthusiasm but lacks wisdom. Age has wisdom but often loses enthusiasm. The ideal is combining both: youthful fire directed by mature judgment.\n\nSeneca warns against premature cynicism - the 'been there, done that' attitude that kills curiosity and passion. Stay hungry; stay foolish."
+            },
+            {
+                "type": "example",
+                "title": "Warren Buffett's Love",
+                "content": "Warren Buffett at 90+ still tap-dances to work. His 60+ years of experience could easily justify boredom or retirement. Instead, he maintains the enthusiasm of a beginner.\n\nHe combines seven decades of wisdom with the curiosity of a newcomer. That combination is unstoppable."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify an enthusiasm you've let fade - reignite it",
+                    "Notice when you feel cynical or 'too experienced' for something - resist",
+                    "Combine your wisdom with beginner's enthusiasm in one area",
+                    "Stay curious even about things you think you know"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Hang on to your youthful enthusiasms.",
+                "quoteAuthor": "Seneca"
+            }
+        ]
+    },
+    {
+        "id": "stoic-seneca-013",
+        "title": "Every New Beginning",
+        "category": "stoicism",
+        "source": {
+            "book": "Letters from a Stoic",
+            "author": "Seneca"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Every New Beginning",
+                "content": "Every new beginning comes from some other beginning's end. Nothing starts fresh - everything emerges from what came before. Honor endings as birthplaces of beginnings."
+            },
+            {
+                "type": "explanation",
+                "title": "The Circle of Transitions",
+                "content": "We mourn endings without seeing that they're also beginnings. The job that ends opens the door to the next career. The relationship that ends creates space for growth.\n\nSeneca saw the universe as constant transformation. Nothing is truly destroyed; everything becomes something else. Endings are not stops but transitions."
+            },
+            {
+                "type": "example",
+                "title": "The Butterfly's Death",
+                "content": "The caterpillar must 'die' for the butterfly to emerge. From the caterpillar's perspective, it's terrifying dissolution. From the butterfly's perspective, it's liberation.\n\nMany of your greatest beginnings required painful endings. The old you had to end for the new you to begin."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify an ending you're dreading - ask what beginning it might enable",
+                    "Honor past endings that led to important beginnings in your life",
+                    "Practice saying 'This is ending, making room for...'",
+                    "Trust the process of transformation, even when it feels like loss"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Every new beginning comes from some other beginning's end.",
+                "quoteAuthor": "Seneca"
+            }
+        ]
+    },
+    {
+        "id": "stoic-seneca-014",
+        "title": "A Tool Is Neutral",
+        "category": "stoicism",
+        "source": {
+            "book": "Letters from a Stoic",
+            "author": "Seneca"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "A Tool Is Neutral",
+                "content": "A sword never kills anybody; it is a tool in the killer's hand. Don't blame instruments for how they're used. Responsibility belongs to the user."
+            },
+            {
+                "type": "explanation",
+                "title": "Human Choice, Not Tools",
+                "content": "It's tempting to blame our tools for outcomes: social media causes depression, money causes greed, power causes corruption. But tools are neutral.\n\nThe same social media can connect or isolate. The same money can philanthropize or exploit. The same power can liberate or oppress. The variable is human choice."
+            },
+            {
+                "type": "example",
+                "title": "Nuclear Power",
+                "content": "Nuclear technology can create clean energy for millions or weapons that destroy millions. The technology doesn't decide - humans do.\n\nBlaming the tool is a way of avoiding responsibility. It's easier to ban things than to address why humans misuse them."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify a tool you've blamed for negative outcomes - social media, money, etc.",
+                    "Ask: 'How am I using this? Could I use it differently?'",
+                    "Take responsibility for how you use your tools",
+                    "Stop defaulting to 'X is bad' when 'I use X badly' is more accurate"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "A sword never kills anybody; it is a tool in the killer's hand.",
+                "quoteAuthor": "Seneca"
+            }
+        ]
+    },
+    {
+        "id": "stoic-seneca-015",
+        "title": "True Power Is Self-Mastery",
+        "category": "stoicism",
+        "source": {
+            "book": "Letters from a Stoic",
+            "author": "Seneca"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "True Power Is Self-Mastery",
+                "content": "Most powerful is he who has himself in his own power. External power over others means nothing if you cannot control yourself."
+            },
+            {
+                "type": "explanation",
+                "title": "The Highest Form of Power",
+                "content": "Alexander conquered the world but couldn't conquer his temper. Millionaires control empires but can't control their impulses. Politicians govern nations but not their vices.\n\nTrue power isn't the ability to dominate others - it's the ability to dominate yourself. Your urges, fears, reactions, habits - mastering these is the real conquest."
+            },
+            {
+                "type": "example",
+                "title": "The Roman Emperors",
+                "content": "Seneca tutored Nero, who ruled the Roman Empire. Nero had power over life and death of millions. Yet he was a slave to his fears, his ego, his cruelty.\n\nMarcus Aurelius, by contrast, ruled himself. He controlled his temper, his appetites, his judgments. His power over himself made him a better emperor. Nero's lack of self-mastery made him a monster."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify one area where you lack self-control - that's where your power is weakest",
+                    "Practice one small act of self-mastery today",
+                    "Notice when you're trying to control others but can't control yourself",
+                    "Remember: mastering yourself is harder and more valuable than mastering others"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Most powerful is he who has himself in his own power.",
+                "quoteAuthor": "Seneca"
+            }
+        ]
+    }
+]

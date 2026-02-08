@@ -1,0 +1,212 @@
+[
+    {
+        "id": "philosophy-aristotle-001",
+        "title": "The Golden Mean",
+        "category": "philosophy",
+        "source": {
+            "book": "Nicomachean Ethics",
+            "author": "Aristotle"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Golden Mean",
+                "content": "Virtue lies between two extremes. Courage is the mean between cowardice and recklessness. Generosity between stinginess and wastefulness. Find the balance."
+            },
+            {
+                "type": "explanation",
+                "title": "The Virtuous Middle",
+                "content": "Every virtue is a balance. Too little is vice in one direction; too much is vice in the other. Wisdom is finding the appropriate middle.\n\nExtremes are vices; the mean is virtue."
+            },
+            {
+                "type": "example",
+                "title": "The Confident Leader",
+                "content": "Too little confidence is cowardice. Too much is arrogance. The virtuous leader hits the mean: appropriate confidence, neither timid nor reckless.\n\nThe mean is the virtue."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For any virtue, identify the two extremes",
+                    "Where are you on the spectrum?",
+                    "Adjust toward the mean",
+                    "Virtue is the balance point, not the extreme"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Virtue is the golden mean between extremes.",
+                "quoteAuthor": "Aristotle"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-aristotle-002",
+        "title": "We Are What We Repeatedly Do",
+        "category": "philosophy",
+        "source": {
+            "book": "Nicomachean Ethics",
+            "author": "Aristotle"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "We Are What We Repeatedly Do",
+                "content": "Excellence is not an act but a habit. We are what we repeatedly do. Character is the sum of our actions, not our intentions."
+            },
+            {
+                "type": "explanation",
+                "title": "Habitual Virtue",
+                "content": "You don't become virtuous by thinking virtuous thoughts. You become virtuous by doing virtuous deeds repeatedly until they're habitual.\n\nAction creates character."
+            },
+            {
+                "type": "example",
+                "title": "The Practiced Courage",
+                "content": "A soldier becomes brave not by deciding to be brave, but by repeatedly acting bravely until it becomes natural. The habit creates the virtue.\n\nRepetition built the character."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Look at your habits - they're becoming your character",
+                    "To develop a virtue, practice it repeatedly",
+                    "Don't just intend excellence; act it repeatedly",
+                    "You become what you do"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "We are what we repeatedly do.",
+                "quoteAuthor": "Aristotle (via Will Durant)"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-socrates-001",
+        "title": "Know Thyself",
+        "category": "philosophy",
+        "source": {
+            "book": "Dialogues",
+            "author": "Socrates"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Know Thyself",
+                "content": "The unexamined life is not worth living. Know yourself - your nature, your biases, your limits. Self-knowledge is the beginning of wisdom."
+            },
+            {
+                "type": "explanation",
+                "title": "The Foundation of Wisdom",
+                "content": "How can you improve what you don't know? Self-knowledge reveals where you're weak, where you're strong, what you truly want. Everything starts there.\n\nExamine yourself first."
+            },
+            {
+                "type": "example",
+                "title": "The Examined Failure",
+                "content": "After failure, one person blames circumstances. Another examines themselves: what did I miss? What bias led me astray? The self-examiner improves; the other repeats.\n\nSelf-knowledge enabled growth."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Make self-examination a regular practice",
+                    "Ask: what are my biases, blind spots, weaknesses?",
+                    "Know your limits and your nature",
+                    "The examined life is the foundation of wisdom"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The unexamined life is not worth living.",
+                "quoteAuthor": "Socrates"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-plato-001",
+        "title": "The Cave Allegory",
+        "category": "philosophy",
+        "source": {
+            "book": "The Republic",
+            "author": "Plato"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Cave Allegory",
+                "content": "Most people are like prisoners in a cave, watching shadows on a wall and mistaking them for reality. The philosopher breaks free and sees the sun."
+            },
+            {
+                "type": "explanation",
+                "title": "Shadows and Reality",
+                "content": "We take our limited perceptions for complete reality. The philosopher questions, struggles free, and sees that the shadows were mere reflections of something more real.\n\nMost never leave the cave."
+            },
+            {
+                "type": "example",
+                "title": "The Conventional Mind",
+                "content": "Someone who accepts all conventions as truth is in the cave. When they begin questioning - seeing the shadows as shadows - they begin the escape.\n\nQuestioning is the beginning of freedom."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Question what you accept as reality",
+                    "Ask: is this shadow or substance?",
+                    "Be willing to turn around and leave the cave",
+                    "The light outside is painful at first but revealing"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Most see shadows and mistake them for reality.",
+                "quoteAuthor": "Plato"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-pascal-001",
+        "title": "All Problems Come From Silence",
+        "category": "philosophy",
+        "source": {
+            "book": "Pensées",
+            "author": "Blaise Pascal"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "All Problems Come From Silence",
+                "content": "All of humanity's problems stem from man's inability to sit quietly in a room alone. We cannot be still. This restlessness drives our troubles."
+            },
+            {
+                "type": "explanation",
+                "title": "The Stillness Problem",
+                "content": "We constantly seek distraction to avoid ourselves. The phone, the noise, the activity - all to avoid the quiet discomfort of being alone with our thoughts.\n\nLearning stillness is liberation."
+            },
+            {
+                "type": "example",
+                "title": "The Quiet Room",
+                "content": "Put yourself in a quiet room alone with no distractions. Watch how quickly discomfort arises, how strong the urge to do something, anything.\n\nThis is the restlessness Pascal describes."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Practice sitting in silence without distraction",
+                    "Notice the urge to escape stillness",
+                    "Build tolerance for quiet solitude",
+                    "Master stillness; master yourself"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "All problems stem from inability to sit quietly alone.",
+                "quoteAuthor": "Blaise Pascal"
+            }
+        ]
+    }
+]

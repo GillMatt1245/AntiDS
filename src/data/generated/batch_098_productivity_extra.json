@@ -1,0 +1,212 @@
+[
+    {
+        "id": "wisdom-productivity-extra-001",
+        "title": "The Compound Effect",
+        "category": "productivity",
+        "source": {
+            "book": "The Compound Effect",
+            "author": "Darren Hardy"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Compound Effect",
+                "content": "Small, smart choices + consistency + time = radical difference. The compound effect is the principle of reaping huge rewards from small, seemingly insignificant actions."
+            },
+            {
+                "type": "explanation",
+                "title": "The Tiny Increments",
+                "content": "Massive success doesn't require massive action. It requires small, consistent action over time. The compound effect makes tiny choices powerful.\n\nSmall becomes huge with consistency."
+            },
+            {
+                "type": "example",
+                "title": "The 1% Improvement",
+                "content": "Improving 1% per day seems insignificant. But 1% better each day for a year is 37 times better by the end. The compound effect is exponential.\n\nTiny daily, massive yearly."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Focus on small, sustainable improvements",
+                    "Prioritize consistency over intensity",
+                    "Let time do its work",
+                    "Small choices compound into massive results"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Small + consistent + time = radical difference.",
+                "quoteAuthor": "Darren Hardy"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-productivity-extra-002",
+        "title": "Maker vs Manager Schedule",
+        "category": "productivity",
+        "source": {
+            "book": "Maker's Schedule",
+            "author": "Paul Graham"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Maker vs Manager Schedule",
+                "content": "Managers work in hourly blocks. Makers (creators) need half-day or full-day blocks. A single meeting can blow a whole day of creative work."
+            },
+            {
+                "type": "explanation",
+                "title": "The Creative Block",
+                "content": "Creative work requires immersion. Interruptions reset the mental state. A meeting in the middle of the day fragments what needs to be whole.\n\nProtect creative time in large blocks."
+            },
+            {
+                "type": "example",
+                "title": "The Protected Morning",
+                "content": "A writer takes no meetings before 2pm. The morning is sacred creative time. Meetings are batched in the afternoon.\n\nThe schedule protected the creative work."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify if your work is maker or manager work",
+                    "If maker, protect large blocks for creative work",
+                    "Batch meetings instead of scattering them",
+                    "One meeting can kill a creative day"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Makers need large blocks. A single meeting can blow a day.",
+                "quoteAuthor": "Paul Graham"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-productivity-extra-003",
+        "title": "Parkinson's Law",
+        "category": "productivity",
+        "source": {
+            "book": "Parkinson's Law",
+            "author": "Cyril Parkinson"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Parkinson's Law",
+                "content": "Work expands to fill the time available for its completion. Give yourself a week, it takes a week. Give yourself two hours, it takes two hours."
+            },
+            {
+                "type": "explanation",
+                "title": "The Time Expansion",
+                "content": "Without deadlines, work bloats. With tight deadlines, focus sharpens. The time available dictates the time used, not the actual requirements.\n\nConstraint creates efficiency."
+            },
+            {
+                "type": "example",
+                "title": "The Deadline Miracle",
+                "content": "A project drifts for months. A real deadline appears and it's done in a week. The time available was the variable.\n\nThe constraint created the completion."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Set tighter deadlines than you think you need",
+                    "Artificial urgency creates real efficiency",
+                    "Don't give yourself excess time",
+                    "Constraint is the friend of completion"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Work expands to fill time. Constrain the time.",
+                "quoteAuthor": "Cyril Parkinson"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-productivity-extra-004",
+        "title": "Multitasking Is A Myth",
+        "category": "productivity",
+        "source": {
+            "book": "Productivity Science",
+            "author": "Various"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Multitasking Is A Myth",
+                "content": "Multitasking is actually rapid task-switching. Each switch has a mental cost. What feels productive is actually inefficient."
+            },
+            {
+                "type": "explanation",
+                "title": "The Switching Cost",
+                "content": "The brain cannot do two cognitive tasks at once. It switches rapidly between them. Each switch costs time and mental energy.\n\nSingle-tasking is actually faster."
+            },
+            {
+                "type": "example",
+                "title": "The Focused Session",
+                "content": "Someone 'multitasks' for 4 hours and achieves little. Another focuses on one task for 2 hours and finishes it. Less time, more output.\n\nSingle-tasking won."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Stop multitasking - it's an illusion",
+                    "Single-task: one thing at a time, fully",
+                    "Close everything else when working on something",
+                    "Focused time beats scattered time"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Multitasking is a myth. Single-task.",
+                "quoteAuthor": "Productivity Science"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-productivity-extra-005",
+        "title": "Begin With The End In Mind",
+        "category": "productivity",
+        "source": {
+            "book": "7 Habits of Highly Effective People",
+            "author": "Stephen Covey"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Begin With The End In Mind",
+                "content": "Start with a clear vision of the destination. All activities should be oriented toward that end. Without direction, action is just motion."
+            },
+            {
+                "type": "explanation",
+                "title": "The Direction Principle",
+                "content": "Busy people aren't necessarily effective. Effective people know where they're going. The end determines which activities matter.\n\nDirection before action."
+            },
+            {
+                "type": "example",
+                "title": "The Goal-Oriented Life",
+                "content": "Someone works hard but randomly. Another works less but toward clear goals. The second accomplishes more because effort was directed.\n\nThe direction multiplied the effort."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For any project, define the end state clearly first",
+                    "Let the end determine today's activities",
+                    "Don't just be busy - be directed",
+                    "Begin with the end in mind"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Begin with the end in mind.",
+                "quoteAuthor": "Stephen Covey"
+            }
+        ]
+    }
+]

@@ -1,0 +1,212 @@
+[
+    {
+        "id": "wisdom-covey-001",
+        "title": "The Circle of Concern vs Influence",
+        "category": "psychology",
+        "source": {
+            "book": "7 Habits of Highly Effective People",
+            "author": "Stephen Covey"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Circle of Concern vs Influence",
+                "content": "Focus on your Circle of Influence, not your Circle of Concern. You can't change everything you worry about. Work on what you can actually affect."
+            },
+            {
+                "type": "explanation",
+                "title": "The Focus Principle",
+                "content": "The Circle of Concern is everything you care about. The Circle of Influence is what you can actually affect. Focus on influence; concern wastes energy.\n\nControl expands through focus."
+            },
+            {
+                "type": "example",
+                "title": "The Political Worrier",
+                "content": "Someone worries constantly about politics they can't influence. Another focuses on their local community where they have power. The second actually changes things.\n\nThe focus determined the impact."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Distinguish between what you can and can't control",
+                    "Focus time and energy on your Circle of Influence",
+                    "Let go of what you can't affect",
+                    "Your Circle of Influence grows through use"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Focus on influence, not concern.",
+                "quoteAuthor": "Stephen Covey"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-covey-002",
+        "title": "Put First Things First",
+        "category": "productivity",
+        "source": {
+            "book": "7 Habits of Highly Effective People",
+            "author": "Stephen Covey"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Put First Things First",
+                "content": "Put first things first: prioritize what's important, not just what's urgent. The important but not urgent is where real progress happens."
+            },
+            {
+                "type": "explanation",
+                "title": "The Priority Matrix",
+                "content": "Urgent things scream for attention. Important things matter. The quadrant of important but not urgent determines life's trajectory.\n\nFirst things first."
+            },
+            {
+                "type": "example",
+                "title": "The Strategic Investment",
+                "content": "Exercise is important but never urgent. Relationships are important but not urgent. Those who invest in the non-urgent build the lives they want.\n\nFirst things created the life."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify what's important but not urgent",
+                    "Schedule time for those things before urgencies fill the calendar",
+                    "Don't let urgent crowd out important",
+                    "Put first things first"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Important but not urgent is where life is built.",
+                "quoteAuthor": "Stephen Covey"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-covey-003",
+        "title": "Seek First To Understand",
+        "category": "psychology",
+        "source": {
+            "book": "7 Habits of Highly Effective People",
+            "author": "Stephen Covey"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Seek First To Understand",
+                "content": "Seek first to understand, then to be understood. Most people listen to reply, not to understand. Reverse this and communication transforms."
+            },
+            {
+                "type": "explanation",
+                "title": "The Listening Priority",
+                "content": "We want to be understood so badly that we don't understand others. But understanding first creates the opening for being understood.\n\nUnderstand first; speak second."
+            },
+            {
+                "type": "example",
+                "title": "The Heard Person",
+                "content": "In a conflict, one person truly listens first. The other feels understood and opens up. The understanding created the resolution.\n\nUnderstanding first enabled connection."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "In your next conversation, focus on understanding, not responding",
+                    "Reflect back what you hear before adding your view",
+                    "Make the other person feel genuinely understood",
+                    "Then, and only then, share your perspective"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Seek first to understand, then to be understood.",
+                "quoteAuthor": "Stephen Covey"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-covey-004",
+        "title": "Think Win-Win",
+        "category": "strategy",
+        "source": {
+            "book": "7 Habits of Highly Effective People",
+            "author": "Stephen Covey"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Think Win-Win",
+                "content": "Think win-win: seek solutions where all parties benefit. If win-win isn't possible, no deal is better than win-lose. Mutual benefit or walk away."
+            },
+            {
+                "type": "explanation",
+                "title": "The Abundance Mindset",
+                "content": "Win-lose creates enemies and resentment. Win-win creates allies and opportunities. There's enough for everyone if you look for solutions.\n\nMutual benefit is sustainable."
+            },
+            {
+                "type": "example",
+                "title": "The Partnership Deal",
+                "content": "A negotiation finds a structure where both parties are genuinely better off. The deal lasts because both want it to work.\n\nWin-win created durability."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "In every interaction, look for mutual benefit",
+                    "If win-win isn't possible, consider no deal",
+                    "Don't win at someone else's expense unless absolutely necessary",
+                    "Think win-win"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Think win-win or no deal.",
+                "quoteAuthor": "Stephen Covey"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-covey-005",
+        "title": "Sharpen The Saw",
+        "category": "productivity",
+        "source": {
+            "book": "7 Habits of Highly Effective People",
+            "author": "Stephen Covey"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Sharpen The Saw",
+                "content": "Sharpen the saw: preserve and enhance your greatest asset - yourself. Renewal in physical, mental, emotional, and spiritual dimensions."
+            },
+            {
+                "type": "explanation",
+                "title": "The Renewal Imperative",
+                "content": "You are the instrument. Without maintenance, the instrument degrades. Regular renewal isn't optional - it's essential to sustained effectiveness.\n\nSharpen the saw regularly."
+            },
+            {
+                "type": "example",
+                "title": "The Burned Out Achiever",
+                "content": "Someone works without rest and burns out. Another takes regular renewal time and sustains productivity for decades.\n\nThe renewal was the advantage."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Schedule regular renewal: physical, mental, emotional, spiritual",
+                    "Don't sacrifice yourself for productivity",
+                    "The saw must be sharpened to cut effectively",
+                    "Invest in yourself as your primary asset"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Sharpen the saw. You are your primary asset.",
+                "quoteAuthor": "Stephen Covey"
+            }
+        ]
+    }
+]

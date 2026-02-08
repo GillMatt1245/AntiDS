@@ -1,0 +1,212 @@
+[
+    {
+        "id": "productivity-006",
+        "title": "The Eisenhower Matrix",
+        "category": "productivity",
+        "source": {
+            "book": "Productivity Methods",
+            "author": "Dwight Eisenhower"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Eisenhower Matrix",
+                "content": "Urgent and important: do first. Important not urgent: schedule. Urgent not important: delegate. Neither: eliminate. This matrix clarifies priority."
+            },
+            {
+                "type": "explanation",
+                "title": "The Priority Grid",
+                "content": "Most people live in urgency - important or not. The productive focus on importance - urgent or not. The matrix reveals where your time actually goes.\n\nImportant beats urgent."
+            },
+            {
+                "type": "example",
+                "title": "The Email Trap",
+                "content": "Email feels urgent but is often unimportant. Strategic thinking is important but never urgent. Without the matrix, email wins and strategy loses.\n\nThe matrix reveals the trap."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "List today's tasks and categorize them in the matrix",
+                    "Focus time on Important quadrants",
+                    "Delegate or batch the Urgent/Not Important",
+                    "Eliminate tasks that are neither important nor urgent"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Important beats urgent. Use the matrix.",
+                "quoteAuthor": "Dwight Eisenhower"
+            }
+        ]
+    },
+    {
+        "id": "productivity-007",
+        "title": "Batching Similar Tasks",
+        "category": "productivity",
+        "source": {
+            "book": "Productivity Methods",
+            "author": "Various"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Batching Similar Tasks",
+                "content": "Context switching is expensive. Batch similar tasks together: all emails at once, all calls in one block. Reduce the friction of mental gear changes."
+            },
+            {
+                "type": "explanation",
+                "title": "The Switching Cost",
+                "content": "Every time you switch tasks, there's a mental setup cost. Batching eliminates repeated setup. What takes 3 hours in fragments takes 1 hour batched.\n\nBatching compounds efficiency."
+            },
+            {
+                "type": "example",
+                "title": "The Email Batches",
+                "content": "Checking email 50 times has 50 setup costs. Checking twice - once at 11, once at 4 - has two. Same emails, fraction of the mental overhead.\n\nBatching freed hours."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify tasks you do fragmented throughout the day",
+                    "Batch them: calls together, emails together, admin together",
+                    "Protect batches from interruption",
+                    "Notice the efficiency gain from reduced switching"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Batch similar tasks. Reduce switching costs.",
+                "quoteAuthor": "Productivity Wisdom"
+            }
+        ]
+    },
+    {
+        "id": "productivity-008",
+        "title": "The Weekly Review",
+        "category": "productivity",
+        "source": {
+            "book": "Getting Things Done",
+            "author": "David Allen"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Weekly Review",
+                "content": "Once a week, review everything: projects, commitments, calendar, goals. Get current. Clear the decks. Plan the next week with full awareness."
+            },
+            {
+                "type": "explanation",
+                "title": "The Mind Sweep",
+                "content": "Without regular review, things slip through cracks and accumulate in the mind. The weekly review empties the mental cache and rebuilds clarity.\n\nReview is maintenance for productivity."
+            },
+            {
+                "type": "example",
+                "title": "The Sunday Session",
+                "content": "Every Sunday: review the past week, clear inboxes, plan the coming week. Monday starts with clarity instead of chaos.\n\nThe review made the week manageable."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Schedule a weekly review - same time each week",
+                    "Review: what's on your plate, what's slipping, what's next",
+                    "Clear inboxes and loose ends",
+                    "Enter the next week with clarity"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The weekly review is the secret to maintaining control.",
+                "quoteAuthor": "David Allen"
+            }
+        ]
+    },
+    {
+        "id": "productivity-009",
+        "title": "The Power of No",
+        "category": "productivity",
+        "source": {
+            "book": "Productivity Wisdom",
+            "author": "Various"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Power of No",
+                "content": "Every yes is a no to something else. Learn to say no. The productive are not people who do more; they're people who say no to more."
+            },
+            {
+                "type": "explanation",
+                "title": "The Finite Reality",
+                "content": "Time is zero-sum. Yes to one thing means no to another. The powerful no creates space for the powerful yes.\n\nNo is protection of priorities."
+            },
+            {
+                "type": "example",
+                "title": "The Selective Celebrity",
+                "content": "Successful people say no to almost everything. They're not rude; they're selective. Their scarcity of yes creates value.\n\nNo created space for the essential yes."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Before saying yes, ask: what am I saying no to?",
+                    "Practice saying no gracefully but firmly",
+                    "Protect your time as you would protect money",
+                    "Every yes costs something; be aware of the cost"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Every yes is a no to something else. Say no.",
+                "quoteAuthor": "Productivity Wisdom"
+            }
+        ]
+    },
+    {
+        "id": "productivity-010",
+        "title": "Capture Everything",
+        "category": "productivity",
+        "source": {
+            "book": "Getting Things Done",
+            "author": "David Allen"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Capture Everything",
+                "content": "Your mind is for having ideas, not holding them. Capture every commitment, thought, and task in a trusted system outside your head. Free your mind."
+            },
+            {
+                "type": "explanation",
+                "title": "The External Brain",
+                "content": "Trying to remember things uses mental energy and creates anxiety. Writing everything down in a trusted system frees the mind for creative work.\n\nCapture liberates cognitive capacity."
+            },
+            {
+                "type": "example",
+                "title": "The Capture Habit",
+                "content": "Someone writes down every commitment immediately. Their mind is clear; nothing falls through cracks. Another tries to remember and is constantly stressed.\n\nThe capture habit created peace."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Create a trusted capture system (app, notebook, etc.)",
+                    "Write down EVERYTHING - don't rely on memory",
+                    "Review captures regularly and process them",
+                    "Free your mind from the burden of holding things"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Your mind is for having ideas, not holding them.",
+                "quoteAuthor": "David Allen"
+            }
+        ]
+    }
+]

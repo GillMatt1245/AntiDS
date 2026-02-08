@@ -1,0 +1,212 @@
+[
+    {
+        "id": "wisdom-psychology-001",
+        "title": "Loss Aversion",
+        "category": "psychology",
+        "source": {
+            "book": "Thinking, Fast and Slow",
+            "author": "Daniel Kahneman"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Loss Aversion",
+                "content": "Losses loom larger than gains. We feel the pain of losing $100 more than the pleasure of gaining $100. This bias affects all decisions."
+            },
+            {
+                "type": "explanation",
+                "title": "The Asymmetric Response",
+                "content": "We're not rational calculators. Losing hurts more than gaining pleases. This asymmetry means we often avoid risks that are actually good bets.\n\nBeware the excessive fear of loss."
+            },
+            {
+                "type": "example",
+                "title": "The Held Investment",
+                "content": "Someone holds a losing investment too long, hoping to avoid realizing the loss. The fear of locking in loss keeps them from cutting and moving on.\n\nLoss aversion trapped them."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Recognize your own loss aversion",
+                    "Ask: am I avoiding a good decision because I fear loss?",
+                    "Consider gains and losses independently",
+                    "Don't let fear of loss prevent good decisions"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Losses loom larger than gains. Beware the bias.",
+                "quoteAuthor": "Daniel Kahneman"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-psychology-002",
+        "title": "Confirmation Bias",
+        "category": "psychology",
+        "source": {
+            "book": "Thinking, Fast and Slow",
+            "author": "Daniel Kahneman"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Confirmation Bias",
+                "content": "We seek and interpret information that confirms what we already believe. We avoid and discount what challenges our beliefs."
+            },
+            {
+                "type": "explanation",
+                "title": "The Self-Reinforcing Circle",
+                "content": "Our beliefs filter what we see. We find evidence for what we believe and miss evidence against it. This creates false confidence.\n\nActively seek what contradicts you."
+            },
+            {
+                "type": "example",
+                "title": "The Certain Investor",
+                "content": "An investor is bullish on a stock. They read only confirming analysis, discount warnings. When the stock crashes, they're surprised. Others saw it coming.\n\nConfirmation bias hid the truth."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Actively seek information that challenges your beliefs",
+                    "Steel-man the opposing view",
+                    "Ask: what would change my mind?",
+                    "Treat confirmation as suspect, not as proof"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Seek what contradicts you. That's where truth hides.",
+                "quoteAuthor": "Daniel Kahneman"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-psychology-003",
+        "title": "The Availability Heuristic",
+        "category": "psychology",
+        "source": {
+            "book": "Thinking, Fast and Slow",
+            "author": "Daniel Kahneman"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Availability Heuristic",
+                "content": "We judge probability by how easily examples come to mind. Shark attacks are rare but memorable, so we overestimate the risk. Availability distorts probability."
+            },
+            {
+                "type": "explanation",
+                "title": "The Memorable Distortion",
+                "content": "Media coverage, personal experience, and vividness make things memorable. But memorable doesn't mean common. Easy to recall means overestimated.\n\nWhat's vivid isn't necessarily likely."
+            },
+            {
+                "type": "example",
+                "title": "The Feared Flight",
+                "content": "After a plane crash is in the news, people fear flying more. The probability hasn't changed, but availability of the crash memory has. Fear follows memory, not statistics.\n\nThe availability changed the fear."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Notice when you're estimating probability",
+                    "Check if you're using availability as a proxy",
+                    "Look up actual statistics before acting on 'gut' probability",
+                    "Memorable doesn't mean common"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "What's easy to recall feels more likely than it is.",
+                "quoteAuthor": "Daniel Kahneman"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-psychology-004",
+        "title": "The Planning Fallacy",
+        "category": "psychology",
+        "source": {
+            "book": "Thinking, Fast and Slow",
+            "author": "Daniel Kahneman"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Planning Fallacy",
+                "content": "We systematically underestimate how long things will take. Every project, every plan, every goal takes longer than expected. Build in buffers."
+            },
+            {
+                "type": "explanation",
+                "title": "The Optimistic Plan",
+                "content": "When planning, we imagine best-case scenarios. When executing, we encounter reality. The gap is predictable and should be built in.\n\nDouble your estimates. Seriously."
+            },
+            {
+                "type": "example",
+                "title": "The Construction Project",
+                "content": "Every construction project goes over time and budget. This is so consistent it's almost a law. Yet every new estimate ignores this history.\n\nThe fallacy repeats infinitely."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Recognize your estimates are probably too optimistic",
+                    "Look at similar past projects - what did they actually take?",
+                    "Build in significant buffers",
+                    "Use the outside view, not just the inside view"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Everything takes longer than you think. Plan for that.",
+                "quoteAuthor": "Daniel Kahneman"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-psychology-005",
+        "title": "System 1 and System 2",
+        "category": "psychology",
+        "source": {
+            "book": "Thinking, Fast and Slow",
+            "author": "Daniel Kahneman"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "System 1 and System 2",
+                "content": "You have two thinking systems: fast and intuitive (System 1), slow and deliberate (System 2). System 1 is often wrong but feels right. System 2 is tired."
+            },
+            {
+                "type": "explanation",
+                "title": "The Two Systems",
+                "content": "System 1 jumps to conclusions quickly. System 2 can check but is lazy. Most errors come from System 1 acting without System 2 review.\n\nEngage System 2 for important decisions."
+            },
+            {
+                "type": "example",
+                "title": "The Quick Answer",
+                "content": "A question is asked. System 1 provides an immediate answer that feels right. System 2, if engaged, finds the answer is wrong.\n\nThe fast answer was wrong."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Notice when you're using System 1 (quick, intuitive)",
+                    "For important decisions, engage System 2 (slow, deliberate)",
+                    "Be suspicious of answers that come too quickly",
+                    "Slow down for things that matter"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Your quick answer is often wrong. Slow down.",
+                "quoteAuthor": "Daniel Kahneman"
+            }
+        ]
+    }
+]

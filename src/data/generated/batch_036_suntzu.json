@@ -1,0 +1,212 @@
+[
+    {
+        "id": "strategy-suntzu-016",
+        "title": "The Five Essentials",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Five Essentials",
+                "content": "Victors know five things: when to fight and when not; how to handle both superior and inferior forces; whose army is animated by the same spirit; who is prepared against the unprepared; who has capable commanders."
+            },
+            {
+                "type": "explanation",
+                "title": "The Victory Checklist",
+                "content": "These five elements predict victory. Missing any creates vulnerability. Before any conflict, audit yourself against this checklist.\n\nWinners have most of these; losers lack them."
+            },
+            {
+                "type": "example",
+                "title": "The Acquisition Target",
+                "content": "Due diligence before an acquisition checks: timing (when to fight), resource matching (forces), culture (spirit), preparation, and leadership.\n\nThe five essentials predict merger success."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Print the five essentials and check each before major moves",
+                    "Improve your weakest essential",
+                    "Don't enter conflict missing multiple essentials",
+                    "Use this as a strategic assessment framework"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "He will win who knows when to fight and when not to fight.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-017",
+        "title": "Maneuver to Advantage",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Maneuver to Advantage",
+                "content": "Make the enemy's road long and tortuous, while making your own direct. Win by maneuvering into advantageous position, not by fighting hard."
+            },
+            {
+                "type": "explanation",
+                "title": "Positional Warfare",
+                "content": "Fighting from advantage requires less effort than fighting evenly. Before battle, maneuver until you have the better position.\n\nWarfare should be 90% positioning, 10% fighting."
+            },
+            {
+                "type": "example",
+                "title": "The Patent Moat",
+                "content": "A company patents key technology before competitors even try. Now competitors face a tortuous road - licensing or inventing around.\n\nThe position was won through maneuver, not battle."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Before engaging, ask: 'Am I in an advantageous position?'",
+                    "If not, maneuver first before fighting",
+                    "Make your path direct while complicating opponents'",
+                    "Value positioning over head-to-head conflict"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Make the enemy's road long while your own is direct.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-018",
+        "title": "Attack What Is Weak",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Attack What Is Weak",
+                "content": "Attack their weak points and avoid what is strong. Do not fight the battle your enemy wants; fight the battle you want."
+            },
+            {
+                "type": "explanation",
+                "title": "Asymmetric Engagement",
+                "content": "Why attack strength? It's the hardest, costliest path. Attack weakness instead. Find where the opponent is unprepared, understaffed, overconfident.\n\nEvery fortress has gaps. Find them."
+            },
+            {
+                "type": "example",
+                "title": "The Netflix Strategy",
+                "content": "Netflix didn't attack Blockbuster's strength (stores, selection, brand). They attacked weaknesses: late fees, inconvenience, limited personalization.\n\nBlockbuster was strong where Netflix didn't fight."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Map your opponent's strengths and weaknesses",
+                    "Avoid confronting strengths directly",
+                    "Focus all force on identified weaknesses",
+                    "Choose your battleground, don't accept theirs"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Attack their weak points and avoid what is strong.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-019",
+        "title": "Treat Your Soldiers Well",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Treat Your Soldiers Well",
+                "content": "Regard your soldiers as your children, and they will follow you into the deepest valleys. Care for them as beloved sons, and they will stand by you unto death."
+            },
+            {
+                "type": "explanation",
+                "title": "Loyalty Through Care",
+                "content": "Troops who feel valued fight harder than those treated as expendable. Investment in your people returns exponentially in performance and loyalty.\n\nThe cheapest army is not the best army."
+            },
+            {
+                "type": "example",
+                "title": "The Google Perks",
+                "content": "Google famously invested in employee welfare: meals, gyms, childcare. This wasn't charity - it was strategic. They got extraordinary performance and loyalty in return.\n\nTreating soldiers well is good strategy."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Invest genuinely in those who work with you",
+                    "View team welfare as strategic, not just nice",
+                    "Build loyalty through demonstrated care",
+                    "Remember: people fight hardest for those who care for them"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Regard your soldiers as your children, and they will follow you anywhere.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-020",
+        "title": "Ground Types",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Ground Types",
+                "content": "On scattered ground, do not fight. On facile ground, do not halt. On contentious ground, do not attack. Different terrains demand different tactics."
+            },
+            {
+                "type": "explanation",
+                "title": "Context-Dependent Strategy",
+                "content": "Sun Tzu identified nine types of terrain, each requiring different tactics. The wise strategist recognizes which ground they're on and adjusts accordingly.\n\nOne strategy doesn't fit all situations."
+            },
+            {
+                "type": "example",
+                "title": "The Market Phase",
+                "content": "Early-stage markets favor different strategies than mature ones. Growth stage is different from decline. Companies that don't adapt to their 'ground' fail.\n\nRecognize your terrain."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Assess what type of terrain your current challenge represents",
+                    "Research appropriate tactics for that terrain",
+                    "Don't apply one-size-fits-all strategies",
+                    "Adjust tactics as terrain changes"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Different terrains demand different tactics.",
+                "quoteAuthor": "Sun Tzu (paraphrased)"
+            }
+        ]
+    }
+]

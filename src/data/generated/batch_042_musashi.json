@@ -1,0 +1,212 @@
+[
+    {
+        "id": "strategy-musashi-016",
+        "title": "Become One with Nature",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Become One with Nature",
+                "content": "The warrior must understand the five elements: earth, water, fire, wind, and void. Each element teaches something essential about strategy."
+            },
+            {
+                "type": "explanation",
+                "title": "Elemental Wisdom",
+                "content": "Earth is stability; water is adaptability; fire is aggression; wind is tradition; void is the formless. The master embodies all elements as needed.\n\nNature is the ultimate teacher of strategy."
+            },
+            {
+                "type": "example",
+                "title": "The Adaptive Fighter",
+                "content": "Great fighters adapt their style: solid like earth when needed, fluid like water, fierce like fire. They don't have one style - they have all styles.\n\nThe situation determines the element."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Assess which element your current situation requires",
+                    "Are you being too rigid (earth) when you need fluidity (water)?",
+                    "Develop capability in all elemental modes",
+                    "Learn from nature's examples"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Understand the five elements. Each teaches something essential.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-017",
+        "title": "Renew Your Spirit",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Renew Your Spirit",
+                "content": "When you feel stuck, change your spirit. If the battle stagnates, shift to a new approach entirely. Renewal breaks deadlock."
+            },
+            {
+                "type": "explanation",
+                "title": "Breaking Stalemate",
+                "content": "Deadlocks occur when both sides have adapted to each other's pattern. The renewal spirit breaks the pattern entirely, creating new dynamics.\n\nWhen stuck, don't try harder in the same way. Try differently."
+            },
+            {
+                "type": "example",
+                "title": "The Pivot",
+                "content": "Startups pivot when their approach stagnates. Instead of pushing harder at a failing strategy, they renew their spirit entirely with a new direction.\n\nRenewal, not persistence, is sometimes the answer."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify where you're stuck in stalemate",
+                    "Instead of pushing harder, consider renewing entirely",
+                    "Shift approach, spirit, or perspective",
+                    "Break deadlocks through renewal, not force"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "When stuck, renew your spirit. Don't push harder - shift entirely.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-018",
+        "title": "The Way of Walking",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Way of Walking",
+                "content": "Walk with resolution. In walking, there is the spirit of the Way. Do not walk in a slovenly manner, nor with timidity, nor with arrogance."
+            },
+            {
+                "type": "explanation",
+                "title": "Presence in Movement",
+                "content": "How you move reveals your spirit. Timid walking signals timid spirit. Arrogant walking signals insecurity. Resolved walking signals mastery.\n\nThe body expresses what the mind holds."
+            },
+            {
+                "type": "example",
+                "title": "The Power Stance",
+                "content": "Research shows that confident body posture actually creates confidence. The warrior walking with resolution feels resolution.\n\nThe body can lead the mind."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Notice how you walk - timid, arrogant, or resolved?",
+                    "Practice walking with purpose and presence",
+                    "Let your movement express the spirit you want to embody",
+                    "Use physical posture to shape mental state"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Walk with resolution. How you walk expresses your spirit.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-019",
+        "title": "The Void",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Void",
+                "content": "In the void is virtue, and no evil. Wisdom has existence, principle has existence, the Way has existence, spirit is nothingness."
+            },
+            {
+                "type": "explanation",
+                "title": "Emptiness as Fullness",
+                "content": "The void is not absence but potential - the space from which everything arises. The master returns to the void to access unlimited possibility.\n\nFormlessness allows any form to emerge."
+            },
+            {
+                "type": "example",
+                "title": "The Beginner's Mind",
+                "content": "Experts get stuck in their expertise. Beginners, minds empty, are open to anything. Musashi's void is this openness - the empty cup that can be filled.\n\nReturn to the void to learn anew."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Practice emptying your mind of assumptions",
+                    "Return to beginner's mind before difficult problems",
+                    "See void/emptiness as potential, not absence",
+                    "Let go of form to access the formless"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "In the void is virtue. Spirit is nothingness.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-020",
+        "title": "Cut Like a Single Strike",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Cut Like a Single Strike",
+                "content": "When you strike at an opponent, let your spirit enter them like a single cut. Commit completely. Half-strikes are worse than no strikes."
+            },
+            {
+                "type": "explanation",
+                "title": "Complete Commitment",
+                "content": "A tentative attack fails and exhausts you. A fully committed strike, even if not perfect, has power. Total intention amplifies action.\n\nHalf-in is often worse than not-in."
+            },
+            {
+                "type": "example",
+                "title": "The Full Launch",
+                "content": "A product launched with half commitment - moderate marketing, tentative pricing, weak support - usually fails. Full commitment often succeeds even with imperfect products.\n\nCommit like a single strike."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify where you're half-committed",
+                    "Either fully commit or don't do it at all",
+                    "Put complete spirit behind your actions",
+                    "Avoid the wasteland of half-measures"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Let your spirit enter like a single cut. Commit completely.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    }
+]

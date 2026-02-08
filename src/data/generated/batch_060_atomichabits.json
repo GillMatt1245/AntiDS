@@ -1,0 +1,212 @@
+[
+    {
+        "id": "habits-atomic-016",
+        "title": "Habit Tracking",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Habit Tracking",
+                "content": "Don't break the chain. Track your habits visually. The streak itself becomes motivation. 'Don't break the chain' is powerful psychology."
+            },
+            {
+                "type": "explanation",
+                "title": "The Visual Streak",
+                "content": "When you see a row of checkmarks, you become reluctant to break it. The chain has value. Tracking provides evidence and motivation simultaneously.\n\nWhat gets measured gets done."
+            },
+            {
+                "type": "example",
+                "title": "The Calendar Chain",
+                "content": "Jerry Seinfeld wrote jokes daily and marked an X on his calendar. 'After a few days, you'll have a chain. Just don't break it.' The chain motivated the habit.\n\nThe visual record built momentum."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Choose one habit to track visibly",
+                    "Use a calendar, app, or simple tally",
+                    "Mark completion each day - build the chain",
+                    "Let the chain's length become motivation to continue"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Don't break the chain.",
+                "quoteAuthor": "Jerry Seinfeld (via James Clear)"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-017",
+        "title": "Never Miss Twice",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Never Miss Twice",
+                "content": "Missing once is an accident. Missing twice is starting a new habit. If you break the chain, get back on immediately. Never miss twice."
+            },
+            {
+                "type": "explanation",
+                "title": "The Recovery Rule",
+                "content": "Perfection isn't possible. What matters is how quickly you recover. One miss is fine; two misses is a pattern.\n\nThe second miss is the dangerous one."
+            },
+            {
+                "type": "example",
+                "title": "The Diet Recovery",
+                "content": "You eat pizza on Friday. Saturday, two options: 'I already broke it, might as well continue' or 'Never miss twice - back on Saturday.' The second path saves the habit.\n\nRecovery speed determines long-term success."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Accept that you'll miss sometimes",
+                    "Make it a rule: never miss twice",
+                    "After any break, immediately resume",
+                    "Speed of recovery > perfection of streak"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Missing once is accident. Missing twice is a new habit.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-018",
+        "title": "The Goldilocks Rule",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Goldilocks Rule",
+                "content": "Humans experience peak motivation when working on tasks right at the edge of their abilities. Not too hard, not too easy - just right."
+            },
+            {
+                "type": "explanation",
+                "title": "The Flow Zone",
+                "content": "Too easy is boring. Too hard is frustrating. The sweet spot - about 4% beyond current ability - creates flow and sustained motivation.\n\nChallenging but achievable maintains interest."
+            },
+            {
+                "type": "example",
+                "title": "The Tennis Match",
+                "content": "Playing someone much worse than you is boring. Much better is demoralizing. Someone slightly better keeps you engaged and improving.\n\nThe right difficulty sustains the effort."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Assess if your challenges are too easy or too hard",
+                    "Adjust difficulty to just beyond current ability",
+                    "Make progress feel achievable but not trivial",
+                    "Stay in the Goldilocks zone for sustained motivation"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Peak motivation: just beyond current ability.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-019",
+        "title": "The Downside of Good Habits",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Downside of Good Habits",
+                "content": "When habits become automatic, you can stop paying attention. The very automation that helps can become the enemy of improvement. Stay deliberate."
+            },
+            {
+                "type": "explanation",
+                "title": "Automatic Plateau",
+                "content": "Habits run on autopilot. This is efficient but means you stop thinking. Peak performers maintain deliberate practice even after mastery.\n\nAutomatic is good; automatic and unconscious is limiting."
+            },
+            {
+                "type": "example",
+                "title": "The Expert's Stagnation",
+                "content": "A musician plays the same way for decades. They have habits but haven't improved in years. They automated, then stopped developing.\n\nAutomation became stagnation."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For established habits, periodically review with fresh eyes",
+                    "Are you improving or just maintaining?",
+                    "Add deliberate practice to established routines",
+                    "Don't let automation become stagnation"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Habits + deliberate practice = mastery.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-020",
+        "title": "Decisive Moments",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Decisive Moments",
+                "content": "Each day has a few decisive moments that determine the rest. Choose well at these forks, and the day falls into place."
+            },
+            {
+                "type": "explanation",
+                "title": "The Fork in the Road",
+                "content": "The moment you decide to check your phone or start work. The moment you turn toward the gym or the couch. These moments are disproportionately important.\n\nWin the decisive moments; win the day."
+            },
+            {
+                "type": "example",
+                "title": "The After-Work Decision",
+                "content": "Arriving home from work: turn left to couch, turn right to gym. That moment decides the evening. The day's trajectory pivots on seconds of choice.\n\nOne moment, hours of consequence."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify your day's decisive moments",
+                    "Prepare for them in advance",
+                    "Make the right choice at the fork easier",
+                    "Win these moments to win the day"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Win the decisive moments; win the day.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    }
+]

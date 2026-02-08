@@ -1,0 +1,213 @@
+[
+    {
+        "id": "productivity-011",
+        "title": "The Morning Routine",
+        "category": "productivity",
+        "source": {
+            "book": "Morning Routines",
+            "author": "Various"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Morning Routine",
+                "content": "Win the morning, win the day. The first hour sets the tone. Protect it from others' agendas. Use it for your most important priorities."
+            },
+            {
+                "type": "explanation",
+                "title": "The Foundation Hour",
+                "content": "Willpower is highest in the morning. Distractions haven't started. The morning routine uses this prime time for priorities, not urgencies.\n\nThe morning is yours - if you claim it."
+            },
+            {
+                "type": "example",
+                "title": "The Executive's Morning",
+                "content": "Before anyone else wakes, the CEO exercises, meditates, and works on strategy. By the time the office opens, the most important work is done.\n\nThe morning won the day."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Wake earlier than you need to",
+                    "Do NOT check email or phone first thing",
+                    "Use the first hour for your priorities",
+                    "Win the morning before the world claims your time"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Win the morning, win the day.",
+                "quoteAuthor": "Productivity Wisdom"
+            }
+        ]
+    },
+    {
+        "id": "productivity-012",
+        "title": "The Power of Saying No",
+        "category": "productivity",
+        "source": {
+            "book": "Essentialism",
+            "author": "Greg McKeown"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Power of Saying No",
+                "content": "If it isn't a clear yes, it's a clear no. The essentialist only says yes to what absolutely matters. Everything else gets a no."
+            },
+            {
+                "type": "explanation",
+                "title": "The High Bar",
+                "content": "Most people say yes to anything that's not a clear no. The productive invert this: unless it's a clear yes, it's a no.\n\nRaise your bar for yes."
+            },
+            {
+                "type": "example",
+                "title": "The Investment Filter",
+                "content": "Warren Buffett gets endless investment opportunities. His filter: if it's not a '10/10 yes,' it's a no. Most proposals are good - and still rejected.\n\nThe high bar created focus."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Raise your criteria for saying yes",
+                    "If it's not a clear yes, say no",
+                    "Protect your time and energy for what truly matters",
+                    "A mediocre yes steals from a potential great yes"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "If it isn't a clear yes, it's a clear no.",
+                "quoteAuthor": "Greg McKeown"
+            }
+        ]
+    },
+    {
+        "id": "productivity-013",
+        "title": "Energy Management",
+        "category": "productivity",
+        "source": {
+            "book": "The Power of Full Engagement",
+            "author": "Jim Loehr"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Energy Management",
+                "content": "Manage energy, not just time. Time without energy is useless. The fully engaged have not just time for top priorities, but full energy for them."
+            },
+            {
+                "type": "explanation",
+                "title": "The Energy Dimension",
+                "content": "You can have hours available but be depleted. Energy comes from physical, emotional, mental, and spiritual renewal. Manage all dimensions.\n\nEnergy is the currency of high performance."
+            },
+            {
+                "type": "example",
+                "title": "The Depleted High-Performer",
+                "content": "A worker puts in long hours but quality degrades. Another works less but with full engagement. The engaged one outperforms the exhausted one.\n\nEnergy beat time."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Track not just time but energy throughout the day",
+                    "Schedule demanding work for high-energy periods",
+                    "Build renewal rituals into your day",
+                    "Manage energy as you manage time"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Manage energy, not just time.",
+                "quoteAuthor": "Jim Loehr"
+            }
+        ]
+    },
+    {
+        "id": "productivity-014",
+        "title": "The Focus Funnel",
+        "category": "productivity",
+        "source": {
+            "book": "Procrastinate on Purpose",
+            "author": "Rory Vaden"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Focus Funnel",
+                "content": "Before doing a task, ask: Can I eliminate it? Can I automate it? Can I delegate it? Only what survives these filters should you do yourself."
+            },
+            {
+                "type": "explanation",
+                "title": "The Multiplication Effect",
+                "content": "Doing things that free up future time creates multiplication. Eliminate, automate, delegate - these multiply time. Just doing uses time once.\n\nMultiply your time, don't just spend it."
+            },
+            {
+                "type": "example",
+                "title": "The Automated Report",
+                "content": "Someone spends an hour each week creating a report. Spending time to automate it means losing time once but saving time forever.\n\nThe automation multiplied time."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For every recurring task, run it through the focus funnel",
+                    "Can it be eliminated entirely?",
+                    "Can it be automated once?",
+                    "Can it be delegated?",
+                    "Only if no - do it yourself"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Multiply time, don't just spend it.",
+                "quoteAuthor": "Rory Vaden"
+            }
+        ]
+    },
+    {
+        "id": "productivity-015",
+        "title": "The Two-List Strategy",
+        "category": "productivity",
+        "source": {
+            "book": "Various",
+            "author": "Warren Buffett"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Two-List Strategy",
+                "content": "Write down your top 25 goals. Circle the top 5. Everything not circled is the 'avoid at all costs' list. The mediocre is the enemy of the great."
+            },
+            {
+                "type": "explanation",
+                "title": "The Avoid List",
+                "content": "Most people treat non-priority items as 'when I have time.' Buffett says they're dangerous distractions. Avoid them like toxins.\n\nThe 20 unchosen are more dangerous than no goals at all."
+            },
+            {
+                "type": "example",
+                "title": "The Focused Billionaire",
+                "content": "Buffett famously focuses on a very few things. His success isn't from doing many things well; it's from doing few things extraordinarily.\n\nFocus created the results."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "List your top 25 priorities/goals",
+                    "Circle only the top 5",
+                    "The other 20 become your 'avoid at all costs' list",
+                    "Protect focus brutally from the seductive mediocre"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The mediocre 20 are more dangerous than having no goals.",
+                "quoteAuthor": "Warren Buffett"
+            }
+        ]
+    }
+]

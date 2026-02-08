@@ -1,0 +1,212 @@
+[
+    {
+        "id": "wisdom-peterson-001",
+        "title": "Clean Your Room",
+        "category": "psychology",
+        "source": {
+            "book": "12 Rules for Life",
+            "author": "Jordan Peterson"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Clean Your Room",
+                "content": "Set your house in perfect order before you criticize the world. Start with what you can control. Clean your room before you try to save the world."
+            },
+            {
+                "type": "explanation",
+                "title": "The Order Principle",
+                "content": "Many want to fix the world while their own life is chaotic. Start with your domain. Master the small before attempting the large.\n\nOrder the small; then the large becomes possible."
+            },
+            {
+                "type": "example",
+                "title": "The Morning Bed",
+                "content": "Making your bed is a small act of order. It starts the day with completion. From there, larger order becomes possible.\n\nThe small order enabled the larger."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Look at your immediate environment - is it ordered?",
+                    "Start with the room, the desk, the small things",
+                    "Create order in what you control",
+                    "From personal order, larger order becomes achievable"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Clean your room before you try to save the world.",
+                "quoteAuthor": "Jordan Peterson"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-peterson-002",
+        "title": "Compare To Who You Were Yesterday",
+        "category": "psychology",
+        "source": {
+            "book": "12 Rules for Life",
+            "author": "Jordan Peterson"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Compare To Who You Were Yesterday",
+                "content": "Compare yourself to who you were yesterday, not to who someone else is today. The only meaningful comparison is with your own past self."
+            },
+            {
+                "type": "explanation",
+                "title": "The Personal Trajectory",
+                "content": "Comparing to others is unfair and demoralizing. Someone else has different circumstances. Compare only to yourself - are you improving?\n\nThe trajectory matters, not the position."
+            },
+            {
+                "type": "example",
+                "title": "The Progress Metric",
+                "content": "Someone early in their career compares to established experts and despairs. Another same person compares to themselves six months ago and is encouraged.\n\nThe comparison changed the experience."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Stop comparing yourself to others",
+                    "Ask: am I better than yesterday?",
+                    "Track your own progress, not your position relative to others",
+                    "The trajectory is what you control"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Compare yourself to who you were yesterday.",
+                "quoteAuthor": "Jordan Peterson"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-peterson-003",
+        "title": "Tell the Truth",
+        "category": "psychology",
+        "source": {
+            "book": "12 Rules for Life",
+            "author": "Jordan Peterson"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Tell the Truth",
+                "content": "Tell the truth, or at least don't lie. Lies corrupt. Each lie adds to the edifice of deception you must maintain. Truth is simpler."
+            },
+            {
+                "type": "explanation",
+                "title": "The Truthful Path",
+                "content": "Lies require maintenance - you must remember what you said, to whom, and build more lies to support them. Truth is clean and costs nothing to maintain.\n\nTruthfulness is practically simpler."
+            },
+            {
+                "type": "example",
+                "title": "The Clean Conscience",
+                "content": "The truthful person sleeps well. They don't fear discovery. The liar lives in anxious maintenance of their deceptions.\n\nTruth created peace."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "When tempted to lie, remember the maintenance cost",
+                    "Tell the truth even when hard",
+                    "At minimum, don't actively lie",
+                    "Truth simplifies life; lies complicate it"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Tell the truth, or at least don't lie.",
+                "quoteAuthor": "Jordan Peterson"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-peterson-004",
+        "title": "Pursue Meaning, Not Happiness",
+        "category": "psychology",
+        "source": {
+            "book": "12 Rules for Life",
+            "author": "Jordan Peterson"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Pursue Meaning, Not Happiness",
+                "content": "Pursue what is meaningful, not what is expedient. Happiness is fleeting; meaning sustains. The meaningful path is often harder but more fulfilling."
+            },
+            {
+                "type": "explanation",
+                "title": "The Meaning Priority",
+                "content": "Happiness comes and goes. Meaning carries you through suffering. The expedient path is easy now but costly later. The meaningful path is costly now but rewarding later.\n\nMeaning is the deeper goal."
+            },
+            {
+                "type": "example",
+                "title": "The Meaningful Career",
+                "content": "An easy job is expedient; a meaningful vocation may be harder but fulfilling. The meaningful choice sustains where the expedient eventually empties.\n\nMeaning provided what happiness couldn't."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify what is meaningful versus what is merely expedient",
+                    "Choose meaning even when harder",
+                    "Let meaning carry you through suffering",
+                    "Meaning sustains; pleasure fades"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Pursue what is meaningful, not what is expedient.",
+                "quoteAuthor": "Jordan Peterson"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-peterson-005",
+        "title": "Pet a Cat When You Encounter One",
+        "category": "psychology",
+        "source": {
+            "book": "12 Rules for Life",
+            "author": "Jordan Peterson"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Pet a Cat When You Encounter One",
+                "content": "In the midst of suffering and chaos, find small moments of beauty and grace. Pet a cat when you encounter one. The small pleasures matter."
+            },
+            {
+                "type": "explanation",
+                "title": "The Small Grace",
+                "content": "Life includes suffering. But it also includes small moments of beauty. Notice them. Let them provide reprieve. Don't let suffering blind you to grace.\n\nThe small moments redeem the hard ones."
+            },
+            {
+                "type": "example",
+                "title": "The Sunset Pause",
+                "content": "In a hard day, someone pauses to notice a beautiful sunset. That moment of beauty doesn't solve problems but provides grace to continue.\n\nThe pause provided renewal."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "In difficult times, notice small beauties",
+                    "Don't be so focused on problems you miss grace",
+                    "Pet the cat, notice the flower, pause for beauty",
+                    "Small moments of grace redeem the difficulty"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Pet a cat when you encounter one.",
+                "quoteAuthor": "Jordan Peterson"
+            }
+        ]
+    }
+]

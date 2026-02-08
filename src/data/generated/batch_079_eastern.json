@@ -1,0 +1,212 @@
+[
+    {
+        "id": "philosophy-buddha-001",
+        "title": "The Middle Way",
+        "category": "philosophy",
+        "source": {
+            "book": "Buddhist Teachings",
+            "author": "Siddhartha Gautama (Buddha)"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Middle Way",
+                "content": "Avoid both extremes: asceticism and indulgence. The path is through the middle. Neither self-torture nor self-indulgence leads to liberation."
+            },
+            {
+                "type": "explanation",
+                "title": "Balance as Path",
+                "content": "The Buddha tried both extremes - luxury as a prince, then severe asceticism. Neither worked. The Middle Way emerged: balanced effort without extreme.\n\nExtremism in any direction fails."
+            },
+            {
+                "type": "example",
+                "title": "The Broken String",
+                "content": "A sitar string too tight snaps. Too loose, it won't play. The right tension - the middle - creates music.\n\nBalance creates harmony."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify where you're at extremes",
+                    "Seek the balanced middle path",
+                    "Neither indulge nor deprive excessively",
+                    "Find the right tension, not extremes"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The Middle Way: neither extreme.",
+                "quoteAuthor": "The Buddha"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-buddha-002",
+        "title": "Attachment Is Suffering",
+        "category": "philosophy",
+        "source": {
+            "book": "Buddhist Teachings",
+            "author": "Siddhartha Gautama (Buddha)"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Attachment Is Suffering",
+                "content": "The root of suffering is attachment. We suffer because we cling to what changes. Release attachment and release suffering."
+            },
+            {
+                "type": "explanation",
+                "title": "The Clinging Mind",
+                "content": "We want pleasure to last. We want pain to end. This wanting creates suffering. When we accept change without clinging, peace emerges.\n\nLet go to be free."
+            },
+            {
+                "type": "example",
+                "title": "The Grasped Happiness",
+                "content": "Someone is happy but then fears losing happiness. The fear creates suffering. Another enjoys happiness without grasping and is at peace when it passes.\n\nThe grasping was the suffering."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Notice where you're clinging",
+                    "Practice enjoying without grasping",
+                    "Accept that all things change",
+                    "Release attachment; release suffering"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Attachment is suffering. Let go.",
+                "quoteAuthor": "The Buddha"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-lao-tzu-001",
+        "title": "The Tao",
+        "category": "philosophy",
+        "source": {
+            "book": "Tao Te Ching",
+            "author": "Lao Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Tao",
+                "content": "The Tao that can be spoken is not the eternal Tao. The way that can be named is not the true way. Ultimate truth is beyond words."
+            },
+            {
+                "type": "explanation",
+                "title": "Beyond Language",
+                "content": "Reality exceeds what language can capture. The map is not the territory. Words point toward truth but cannot contain it.\n\nSeek the wordless understanding."
+            },
+            {
+                "type": "example",
+                "title": "The Unspeakable Experience",
+                "content": "Some experiences - love, beauty, insight - escape language. You know them directly but cannot describe them fully. This is the domain of the Tao.\n\nWords fail where experience succeeds."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Don't mistake descriptions for reality",
+                    "Seek direct experience beyond concepts",
+                    "Hold ideas lightly - they're fingers pointing at the moon",
+                    "The ultimate truth is beyond what can be said"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The Tao that can be spoken is not the eternal Tao.",
+                "quoteAuthor": "Lao Tzu"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-lao-tzu-002",
+        "title": "Wu Wei",
+        "category": "philosophy",
+        "source": {
+            "book": "Tao Te Ching",
+            "author": "Lao Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Wu Wei",
+                "content": "Action through non-action. The sage does nothing, yet nothing is left undone. Go with the flow rather than against it. Effortless action."
+            },
+            {
+                "type": "explanation",
+                "title": "Flowing with Nature",
+                "content": "Forced action creates resistance. Wu wei is acting in accord with natural patterns rather than against them. It's the water flowing around rocks, not the rock trying to move.\n\nEffort without strain."
+            },
+            {
+                "type": "example",
+                "title": "The Martial Artist",
+                "content": "The master doesn't force - they redirect the opponent's energy. Minimal effort, maximum effect. They don't fight the flow; they use it.\n\nWu wei in action."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Notice where you're forcing against resistance",
+                    "Find the path of least resistance",
+                    "Work with natural patterns, not against them",
+                    "Achieve through flow, not force"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Do nothing, yet nothing is left undone.",
+                "quoteAuthor": "Lao Tzu"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-confucius-001",
+        "title": "The Superior Person",
+        "category": "philosophy",
+        "source": {
+            "book": "The Analects",
+            "author": "Confucius"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Superior Person",
+                "content": "The superior person seeks what is right; the small person seeks what is profitable. Character is destiny. Cultivate virtue, and external success follows."
+            },
+            {
+                "type": "explanation",
+                "title": "Virtue First",
+                "content": "Confucius taught that moral cultivation is the foundation. The person of virtue succeeds in life because their character attracts success.\n\nBe good first; do well follows."
+            },
+            {
+                "type": "example",
+                "title": "The Trusted Leader",
+                "content": "A leader of high character attracts capable followers. Their virtue becomes a magnet. The one who seeks only profit can't build lasting relationships.\n\nCharacter created success."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Focus on being a person of virtue",
+                    "Seek what is right, not just what is profitable",
+                    "Cultivate character; external success follows",
+                    "Be the superior person in motive, not just outcome"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Seek what is right, not just what is profitable.",
+                "quoteAuthor": "Confucius"
+            }
+        ]
+    }
+]

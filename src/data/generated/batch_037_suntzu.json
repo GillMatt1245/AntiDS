@@ -1,0 +1,212 @@
+[
+    {
+        "id": "strategy-suntzu-021",
+        "title": "Use Local Guides",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Use Local Guides",
+                "content": "Without local guides, you cannot know the advantages of the ground. In unfamiliar territory, rely on those who know it."
+            },
+            {
+                "type": "explanation",
+                "title": "Knowledge of Terrain",
+                "content": "You can't know what locals know. Their knowledge was earned through years of experience. Leverage it rather than trying to learn everything yourself.\n\nPride makes generals march without guides. Wisdom makes them hire them."
+            },
+            {
+                "type": "example",
+                "title": "The Market Entry",
+                "content": "Companies entering new markets hire local consultants or acquire local firms. They're buying knowledge of the terrain that would take years to develop.\n\nThis is the local guide principle in business."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "In new territories, find those who know the terrain",
+                    "Value local knowledge over your general expertise",
+                    "Hire guides before marching into unknown ground",
+                    "Be humble about what you don't know"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Without local guides, you cannot know the advantages of the ground.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-022",
+        "title": "Secret Operations",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Secret Operations",
+                "content": "Knowledge of the enemy's dispositions can only be obtained from other men. Invest heavily in intelligence; it saves enormously in blood."
+            },
+            {
+                "type": "explanation",
+                "title": "The Value of Intelligence",
+                "content": "One spy can be worth a thousand soldiers. Information about enemy plans, weaknesses, and movements allows decisive victory with minimal cost.\n\nIntelligence investment has the highest ROI in strategy."
+            },
+            {
+                "type": "example",
+                "title": "The Competitive Intelligence",
+                "content": "Companies invest in market research, competitive analysis, customer surveys. This intelligence shapes strategy more effectively than brute-force marketing.\n\nKnowledge is cheaper than trial and error."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Invest in understanding before acting",
+                    "Gather intelligence on challenges before engaging them",
+                    "Use networks to learn what you can't observe directly",
+                    "Value information gathering as strategic spending"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Knowledge of the enemy can only be obtained from other men.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-023",
+        "title": "Discipline and Punishment",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Discipline and Punishment",
+                "content": "If soldiers are punished before they have grown attached to you, they will not obey. But if they are attached and discipline is not enforced, they cannot be employed."
+            },
+            {
+                "type": "explanation",
+                "title": "The Discipline Sequence",
+                "content": "First build relationship, then enforce standards. Punishment without relationship breeds resentment. Relationship without standards breeds chaos.\n\nThe sequence matters: care, then standards, then enforcement."
+            },
+            {
+                "type": "example",
+                "title": "The New Manager",
+                "content": "A new manager who immediately cracks down creates enemies. One who builds trust first, then raises standards, creates a high-performing team.\n\nThe same standards, different sequence, opposite outcomes."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "In new relationships, build connection before demanding standards",
+                    "Once trust is established, enforce discipline fairly",
+                    "Don't skip the relationship step",
+                    "Balance care with accountability"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "First build attachment, then enforce discipline.",
+                "quoteAuthor": "Sun Tzu (paraphrased)"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-024",
+        "title": "Moral Law",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Moral Law",
+                "content": "The Moral Law causes people to be in complete accord with their ruler, so that they will follow him regardless of their lives and undismayed by danger."
+            },
+            {
+                "type": "explanation",
+                "title": "Shared Purpose",
+                "content": "When people believe in the cause, they fight with their hearts. When they're just following orders, they fight only with their hands.\n\nThe cause must be just and understood for full commitment."
+            },
+            {
+                "type": "example",
+                "title": "The Mission-Driven Company",
+                "content": "Employees at mission-driven companies often outperform those at soulless ones, even for less pay. The moral law - the shared purpose - creates extraordinary commitment.\n\nPurpose multiplies effort."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Articulate a cause worth fighting for, not just tasks to complete",
+                    "Ensure everyone understands and believes in the purpose",
+                    "Connect daily work to meaningful outcomes",
+                    "Build moral alignment, not just operational compliance"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The Moral Law causes people to be in complete accord with their ruler.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-025",
+        "title": "Movement and Rest",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Movement and Rest",
+                "content": "Let your rapidity be that of the wind, and your compactness that of the forest. In raiding, be like fire; in stillness, like a mountain."
+            },
+            {
+                "type": "explanation",
+                "title": "Strategic Tempo",
+                "content": "The master strategist controls tempo. Fast when speed serves, still when stillness serves. Never on autopilot - always choosing the appropriate rhythm.\n\nThe elements provide the model: sometimes wind, sometimes mountain."
+            },
+            {
+                "type": "example",
+                "title": "The Product Launch",
+                "content": "Prepare slowly and thoroughly (mountain). Launch fast and decisively (wind). Capture market (fire). Then consolidate and stabilize (forest).\n\nDifferent phases require different tempos."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Assess what tempo the current situation demands",
+                    "When rapid action is needed, move like wind",
+                    "When patience is needed, be immovable like a mountain",
+                    "Master the transitions between tempos"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Be swift as the wind, still as the mountain.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    }
+]

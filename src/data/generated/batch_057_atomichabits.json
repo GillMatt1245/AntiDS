@@ -1,0 +1,213 @@
+[
+    {
+        "id": "habits-atomic-001",
+        "title": "Atomic Habits",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Atomic Habits",
+                "content": "Habits are the compound interest of self-improvement. Small improvements compound over time into remarkable results. 1% better each day is 37x better in a year."
+            },
+            {
+                "type": "explanation",
+                "title": "The Power of Tiny Gains",
+                "content": "Big changes come from tiny improvements that compound. The 1% that seems insignificant today becomes enormous over time. This is the mathematics of habits.\n\nMost people overestimate what they can do in a day and underestimate what they can achieve in a year."
+            },
+            {
+                "type": "example",
+                "title": "The British Cycling Team",
+                "content": "British Cycling went from mediocrity to dominance by improving everything by 1%: seat comfort, tire grip, hand washing to reduce illness. Each marginal gain added up to Olympic gold.\n\nAtomic improvements, atomic results."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify one area where you can improve by 1%",
+                    "Implement that tiny improvement consistently",
+                    "Trust the compound effect over time",
+                    "Focus on trajectory, not position"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Habits are the compound interest of self-improvement.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-002",
+        "title": "Systems Beat Goals",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Systems Beat Goals",
+                "content": "You don't rise to the level of your goals; you fall to the level of your systems. Goals are about results; systems are about processes that create results."
+            },
+            {
+                "type": "explanation",
+                "title": "The System Focus",
+                "content": "Winners and losers often have the same goals. The difference is their systems. Goals tell you where to go; systems actually get you there.\n\nBuild better systems, not just bigger goals."
+            },
+            {
+                "type": "example",
+                "title": "The Writer's System",
+                "content": "A goal: 'Write a book.' A system: 'Write 500 words every morning before email.' The goal without the system is a wish. The system without the goal still produces a book."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Take your main goal and identify the system needed to achieve it",
+                    "Focus primarily on the system, not the goal",
+                    "Build the process that creates the result",
+                    "Trust: if the system is good, results will come"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "You don't rise to goals; you fall to systems.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-003",
+        "title": "Identity-Based Habits",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Identity-Based Habits",
+                "content": "The most effective way to change behavior is to change identity. Don't aim to read more - become a reader. Don't aim to run - become a runner."
+            },
+            {
+                "type": "explanation",
+                "title": "Being Over Doing",
+                "content": "Behavior change that contradicts identity won't stick. But when identity changes, behavior follows naturally. 'I'm a reader' reads. 'I'm trying to read more' struggles.\n\nChange who you are, not just what you do."
+            },
+            {
+                "type": "example",
+                "title": "The Quitter vs The Non-Smoker",
+                "content": "'I'm trying to quit' keeps the smoker identity. 'I'm not a smoker' is an identity change. The first struggles daily. The second doesn't smoke because smokers smoke and they're not one."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For habits you want, ask: who is the person who does this?",
+                    "Adopt that identity: 'I am a [person who...]'",
+                    "Let the identity drive behaviors naturally",
+                    "Vote for your new identity with small actions daily"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Become the type of person who does the thing.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-004",
+        "title": "The Four Laws of Behavior Change",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Four Laws",
+                "content": "Every habit follows four steps: cue, craving, response, reward. To build good habits: make it obvious, attractive, easy, and satisfying."
+            },
+            {
+                "type": "explanation",
+                "title": "The Habit Loop",
+                "content": "Cue triggers craving triggers response triggers reward. Miss any step and the habit breaks. The four laws align each step for success.\n\nEngineer your environment to make the loop work for you."
+            },
+            {
+                "type": "example",
+                "title": "The Vitamin Habit",
+                "content": "Cue: vitamins next to coffee maker (obvious). Attractive: paired with morning coffee ritual. Easy: lid already off. Satisfying: checkmark on habit tracker.\n\nThe habit is engineered to succeed."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For a desired habit, apply each law:",
+                    "Make it OBVIOUS: put it in your path",
+                    "Make it ATTRACTIVE: pair with something you like",
+                    "Make it EASY: reduce friction to 2 minutes or less",
+                    "Make it SATISFYING: immediate reward after completion"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Make it obvious, attractive, easy, and satisfying.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-005",
+        "title": "Make It Obvious",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Make It Obvious",
+                "content": "The first law: make the cues for good habits visible. If you don't see it, you won't do it. Environment design beats willpower."
+            },
+            {
+                "type": "explanation",
+                "title": "Visual Cues",
+                "content": "We're triggered by what we see. Making cues obvious means putting them in your environment where you can't miss them.\n\nYou don't need more motivation; you need better cues."
+            },
+            {
+                "type": "example",
+                "title": "The Guitar in the Living Room",
+                "content": "A guitar in the closet never gets played. A guitar on a stand in the living room gets picked up daily. Same guitar, different visibility.\n\nThe cue created the behavior."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Place cues for desired habits in obvious locations",
+                    "For bad habits, hide the cues",
+                    "Design your environment for the behaviors you want",
+                    "Let visibility do the work of motivation"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Environment is the invisible hand shaping behavior.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    }
+]

@@ -1,0 +1,212 @@
+[
+    {
+        "id": "wisdom-tzu-extra-001",
+        "title": "Know Your Enemy",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Know Your Enemy",
+                "content": "If you know the enemy and know yourself, you need not fear the result of a hundred battles. Knowledge eliminates fear."
+            },
+            {
+                "type": "explanation",
+                "title": "The Knowledge Advantage",
+                "content": "Fear comes from uncertainty. Know yourself fully; know your opposition fully. With complete knowledge, outcomes become predictable.\n\nKnowledge is victory before the battle."
+            },
+            {
+                "type": "example",
+                "title": "The Prepared Competitor",
+                "content": "A company studies its competitor thoroughly: strengths, weaknesses, patterns. In competition, they know exactly what to expect and how to respond.\n\nThe knowledge decided the outcome."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Study your opposition thoroughly",
+                    "Know your own strengths and weaknesses equally well",
+                    "Let knowledge replace fear",
+                    "Information is advantage"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Know your enemy and know yourself.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-tzu-extra-002",
+        "title": "Strategy Without Tactics",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Strategy Without Tactics",
+                "content": "Strategy without tactics is the slowest route to victory. Tactics without strategy is the noise before defeat."
+            },
+            {
+                "type": "explanation",
+                "title": "The Strategy-Tactics Balance",
+                "content": "Strategy without tactics is just dreams. Tactics without strategy is just busyness. You need both: the vision and the execution.\n\nBalance thinking and doing."
+            },
+            {
+                "type": "example",
+                "title": "The Busy Failure",
+                "content": "A company is busy with tactics - marketing campaigns, product tweaks - but has no strategy. Lots of activity, no progress. Noise before defeat.\n\nThe tactics without strategy failed."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Ensure your tactics serve a strategy",
+                    "Ensure your strategy has tactical execution",
+                    "Balance thinking and doing",
+                    "Neither alone is sufficient"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Strategy without tactics is slowest; tactics without strategy is noise.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-tzu-extra-003",
+        "title": "Move Like Water",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Move Like Water",
+                "content": "Water shapes its course according to the ground over which it flows. The soldier works out his victory in relation to the foe whom he is facing."
+            },
+            {
+                "type": "explanation",
+                "title": "Adaptive Strategy",
+                "content": "Water doesn't force its way; it finds the way. The best strategy adapts to circumstances rather than forcing a predetermined plan.\n\nBe formless, adaptable, responsive."
+            },
+            {
+                "type": "example",
+                "title": "The Adaptive Competitor",
+                "content": "A boxer doesn't have one plan. They adapt each moment to the opponent's movements. The rigid fighter is predictable; the water-like fighter wins.\n\nThe adaptation was the advantage."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Don't be rigidly attached to plans",
+                    "Adapt to circumstances as they emerge",
+                    "Find the path of least resistance",
+                    "Be water, not stone"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Be formless like water.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-tzu-extra-004",
+        "title": "Victory Is Reserved For The Prepared",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Victory Is Reserved For The Prepared",
+                "content": "Victory is reserved for those who are willing to pay its price. The battle is won before it's fought."
+            },
+            {
+                "type": "explanation",
+                "title": "The Preparation Dividend",
+                "content": "Victory has a price: preparation, discipline, sacrifice. Those unwilling to pay the price lose the right to victory.\n\nPay the price in advance."
+            },
+            {
+                "type": "example",
+                "title": "The Olympic Champion",
+                "content": "The gold medal goes to someone who paid for years in advance: hours of training, sacrifice, discipline. The medal was earned before the race.\n\nThe preparation preceded the prize."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify the price of your desired victory",
+                    "Be willing to pay it in full",
+                    "Prepare before the moment of truth",
+                    "Win the battle before it's fought"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Pay the price of victory in advance.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-tzu-extra-005",
+        "title": "Speed Is The Essence",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Speed Is The Essence",
+                "content": "Speed is the essence of war. Take advantage of the enemy's unpreparedness; travel by unexpected routes."
+            },
+            {
+                "type": "explanation",
+                "title": "The Speed Advantage",
+                "content": "Speed is itself a force multiplier. The fast can defeat the strong. Swift action catches others unprepared and creates initiative.\n\nMove fast; be first."
+            },
+            {
+                "type": "example",
+                "title": "The Fast Follower",
+                "content": "A startup moves faster than established competitors. While the giant debates, the startup executes. Speed won against resources.\n\nThe speed was the advantage."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Move faster than your competition",
+                    "Don't let perfection slow execution",
+                    "Speed creates its own advantages",
+                    "Be first, not just better"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Speed is the essence of war.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    }
+]

@@ -1,0 +1,212 @@
+[
+    {
+        "id": "philosophy-nietzsche-001",
+        "title": "What Doesn't Kill You",
+        "category": "philosophy",
+        "source": {
+            "book": "Twilight of the Idols",
+            "author": "Friedrich Nietzsche"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "What Doesn't Kill You",
+                "content": "That which does not kill us makes us stronger. Difficulty is the pathway to strength. Avoiding challenge means avoiding growth."
+            },
+            {
+                "type": "explanation",
+                "title": "Antifragility of the Human Spirit",
+                "content": "Muscles grow through stress. Character grows through challenge. The person who has suffered and survived has capacities the sheltered cannot develop.\n\nSeek the right difficulties."
+            },
+            {
+                "type": "example",
+                "title": "The Rebuilt Athlete",
+                "content": "An athlete suffers a career-threatening injury. Through rehabilitation, they develop strength and technique they never had before. The near-death made them better.\n\nThe wound was the gift."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "See difficulties as training, not punishment",
+                    "Ask: how is this challenge growing me?",
+                    "Don't avoid all difficulty - seek productive difficulty",
+                    "Emerge from trials stronger, not just survived"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "What does not kill us makes us stronger.",
+                "quoteAuthor": "Friedrich Nietzsche"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-nietzsche-002",
+        "title": "Amor Fati",
+        "category": "philosophy",
+        "source": {
+            "book": "Ecce Homo",
+            "author": "Friedrich Nietzsche"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Amor Fati",
+                "content": "Love your fate. Not just accept it, but love it - every bit of it, including the suffering. This is the highest state: wanting nothing to be different."
+            },
+            {
+                "type": "explanation",
+                "title": "Beyond Acceptance",
+                "content": "Acceptance is passive; amor fati is active love. You don't just tolerate your life; you affirm it completely. Even the painful parts are desired.\n\nThis is the ultimate affirmation."
+            },
+            {
+                "type": "example",
+                "title": "The Transformed Suffering",
+                "content": "Someone who loved a partner who died. Would they erase that love to avoid the grief? Amor fati says no - love the whole thing, including the pain.\n\nThe pain was part of the love."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Move beyond mere acceptance to active embrace",
+                    "Ask: can I love this, including its difficulty?",
+                    "See your fate - all of it - as chosen",
+                    "Want your life to be exactly as it is"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Amor fati: love your fate.",
+                "quoteAuthor": "Friedrich Nietzsche"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-nietzsche-003",
+        "title": "The Will to Power",
+        "category": "philosophy",
+        "source": {
+            "book": "Thus Spoke Zarathustra",
+            "author": "Friedrich Nietzsche"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Will to Power",
+                "content": "Life is essentially will to power - not power over others, but self-overcoming, self-creation, and the expansion of one's capacities."
+            },
+            {
+                "type": "explanation",
+                "title": "Self-Mastery",
+                "content": "The will to power is primarily the drive to master oneself and expand one's own capabilities. It's about becoming, not dominating.\n\nOvercome yourself before you try to overcome others."
+            },
+            {
+                "type": "example",
+                "title": "The Artist's Drive",
+                "content": "The artist who creates not for money or fame but from inner necessity - the need to express, to create, to overcome their own limitations. This is will to power.\n\nThe power was over self, not others."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Channel the will to power into self-improvement",
+                    "Seek to overcome your own limitations",
+                    "Create and expand your capacities",
+                    "Mastery of self is the highest power"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The will to power is self-overcoming.",
+                "quoteAuthor": "Friedrich Nietzsche"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-nietzsche-004",
+        "title": "Become Who You Are",
+        "category": "philosophy",
+        "source": {
+            "book": "The Gay Science",
+            "author": "Friedrich Nietzsche"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Become Who You Are",
+                "content": "You have a unique nature that only you can fulfill. Most people die with their music still in them. Become who you are - fulfill your particular potential."
+            },
+            {
+                "type": "explanation",
+                "title": "Individual Destiny",
+                "content": "There's something only you can be and do. Following others' paths leads nowhere. Your task is to discover and enact your own character.\n\nThis is the meaning of individuality."
+            },
+            {
+                "type": "example",
+                "title": "The Late Bloomer",
+                "content": "Someone spends years trying to be what others expected. At 40, they finally pursue what they were always meant to do. They became who they always were.\n\nThe becoming was a return."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Stop trying to be who others want you to be",
+                    "Discover and enact your own nature",
+                    "Follow your own path even when it diverges from the crowd",
+                    "Become who you are - your unique self"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Become who you are.",
+                "quoteAuthor": "Friedrich Nietzsche"
+            }
+        ]
+    },
+    {
+        "id": "philosophy-nietzsche-005",
+        "title": "The Eternal Recurrence",
+        "category": "philosophy",
+        "source": {
+            "book": "The Gay Science",
+            "author": "Friedrich Nietzsche"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Eternal Recurrence",
+                "content": "What if you had to live your life, exactly as it is, over and over for eternity? Would you despair or celebrate? This test reveals how you really feel about your life."
+            },
+            {
+                "type": "explanation",
+                "title": "The Ultimate Test",
+                "content": "Eternal recurrence is a thought experiment. If the idea horrifies you, your life needs change. If you could embrace it, you're truly affirming your existence.\n\nLive so you could repeat it eternally."
+            },
+            {
+                "type": "example",
+                "title": "The Recurrence Test",
+                "content": "About to make a decision? Ask: would I want to make this decision, and live with its consequences, infinitely many times?\n\nThe question clarifies values."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Apply the test to your current life: would you repeat it eternally?",
+                    "Where you couldn't, that's where change is needed",
+                    "Live so that eternal recurrence would be welcome",
+                    "Make choices worthy of eternity"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Live so you could repeat it eternally.",
+                "quoteAuthor": "Friedrich Nietzsche"
+            }
+        ]
+    }
+]

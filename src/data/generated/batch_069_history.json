@@ -1,0 +1,212 @@
+[
+    {
+        "id": "history-001",
+        "title": "The Rise and Fall of Empires",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Rise and Fall of Empires",
+                "content": "Every empire in history has risen and fallen. Rome, Persia, Britain. The pattern is consistent: rise through vigor, consolidation of power, decay through corruption and overreach."
+            },
+            {
+                "type": "explanation",
+                "title": "The Empire Cycle",
+                "content": "Empires rise through determination and coherence. They grow through conquest and assimilation. They decay through corruption, complacency, and overextension.\n\nNo empire has escaped this cycle. None ever will."
+            },
+            {
+                "type": "example",
+                "title": "Rome's Arc",
+                "content": "Rome rose through discipline and civic virtue. At its peak, it controlled the Mediterranean world. It fell through political corruption, economic overstretch, and dependence on mercenaries.\n\nThe pattern repeated countless times."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Recognize that success breeds the seeds of decay",
+                    "Guard against the complacency that follows victory",
+                    "Stay hungry during abundance",
+                    "Learn humility from history's repeating patterns"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Every empire falls. Learn from the pattern.",
+                "quoteAuthor": "Historical Wisdom"
+            }
+        ]
+    },
+    {
+        "id": "history-002",
+        "title": "Great Leaders Emerge In Crisis",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Great Leaders Emerge In Crisis",
+                "content": "Crisis reveals character. Churchill was irrelevant before the war. Lincoln was a minor politician until the Union fractured. Crisis calls forth the leaders it needs."
+            },
+            {
+                "type": "explanation",
+                "title": "The Crucible Effect",
+                "content": "Easy times hide capabilities. Crisis separates the capable from the pretenders. The person who thrives in chaos may be invisible in peace.\n\nCrisis is the great revealer."
+            },
+            {
+                "type": "example",
+                "title": "Churchill's Emergence",
+                "content": "Before 1940, Churchill was politically irrelevant. Britain's crisis called him forth. His gifts matched the moment. Without the crisis, he'd be a footnote.\n\nThe moment found the man."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Don't fear crisis - it's where you may shine",
+                    "Develop capabilities that emerge in difficulty",
+                    "Sometimes you need the fire to show what you're made of",
+                    "Your moment may be waiting in the next crisis"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Crisis reveals character. Your moment may be waiting.",
+                "quoteAuthor": "Historical Wisdom"
+            }
+        ]
+    },
+    {
+        "id": "history-003",
+        "title": "Power Corrupts",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Power Corrupts",
+                "content": "Power tends to corrupt, and absolute power corrupts absolutely. History shows no exceptions. Even well-intentioned leaders become tyrants when unchecked."
+            },
+            {
+                "type": "explanation",
+                "title": "The Corruption Mechanism",
+                "content": "Power isolates, flatters, and removes consequences. The powerful stop hearing truth. They begin to believe their own myth. Corruption follows inevitably.\n\nThis is why checks and balances matter."
+            },
+            {
+                "type": "example",
+                "title": "The Revolutionary Tyrant",
+                "content": "Revolutionary leaders often become the tyrants they overthrew. Castro, Mao, countless others - they started liberating and ended oppressing.\n\nPower did what power does."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Watch your own power carefully for signs of corruption",
+                    "Maintain accountability structures even when you could remove them",
+                    "Seek truth-tellers, not flatterers",
+                    "Remember: you're not immune to power's effects"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Power corrupts. You are not the exception.",
+                "quoteAuthor": "Lord Acton"
+            }
+        ]
+    },
+    {
+        "id": "history-004",
+        "title": "The Pendulum Swings",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Pendulum Swings",
+                "content": "History swings between extremes. Revolutions overthrow tyranny and install new tyranny. Conservative eras follow radical eras. The pendulum never stops."
+            },
+            {
+                "type": "explanation",
+                "title": "Action and Reaction",
+                "content": "Every movement creates counter-movement. The harder the swing one way, the harder it swings back. Extremism generates its opposite.\n\nSeek the center or be whipped by the swing."
+            },
+            {
+                "type": "example",
+                "title": "The French Revolution",
+                "content": "Absolute monarchy led to revolutionary terror. Terror led to Napoleon's authoritarianism. The monarchy returned, then fell again. Each extreme bred its opposite.\n\nThe pendulum kept swinging."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "When times swing to extremes, know they will swing back",
+                    "Position yourself to survive the swing",
+                    "Avoid being the extremist the pendulum destroys",
+                    "The center survives; the extremes are crushed"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The pendulum always swings back. Position accordingly.",
+                "quoteAuthor": "Historical Wisdom"
+            }
+        ]
+    },
+    {
+        "id": "history-005",
+        "title": "Ideas Have Consequences",
+        "category": "history",
+        "source": {
+            "book": "Lessons from History",
+            "author": "Historical Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Ideas Have Consequences",
+                "content": "Ideas matter more than armies. Christianity outlasted Rome. Marxism shaped the 20th century. The printing press changed the world more than any king."
+            },
+            {
+                "type": "explanation",
+                "title": "The Power of Ideas",
+                "content": "Empires fall but ideas persist. The pen outlasts the sword. The thinker who is laughed at today may reshape tomorrow.\n\nNever underestimate the power of an idea whose time has come."
+            },
+            {
+                "type": "example",
+                "title": "The Enlightenment",
+                "content": "A few philosophers writing about liberty and reason. Within a century, revolutions across the world. Kings fell because ideas changed.\n\nThe books preceded the bullets."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Pay attention to emerging ideas - they shape the future",
+                    "Invest in developing and spreading good ideas",
+                    "Don't confuse temporary power with lasting influence",
+                    "The idea that takes hold will outlast resistance"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Ideas outlast empires. Invest in ideas.",
+                "quoteAuthor": "Historical Wisdom"
+            }
+        ]
+    }
+]

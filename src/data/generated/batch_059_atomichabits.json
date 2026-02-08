@@ -1,0 +1,213 @@
+[
+    {
+        "id": "habits-atomic-011",
+        "title": "Environment Design",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Environment Design",
+                "content": "Every habit is initiated by a cue, and we are more likely to notice cues that stand out. Design your environment to make good cues obvious and bad cues invisible."
+            },
+            {
+                "type": "explanation",
+                "title": "Context Is Everything",
+                "content": "Discipline is not about willpower grinding against environment. It's about designing environment so willpower isn't needed.\n\nThe person with the 'best' willpower often just has the best environment."
+            },
+            {
+                "type": "example",
+                "title": "The Phone-Free Bedroom",
+                "content": "Someone can't stop scrolling in bed. Solution: charge phone in another room. The cue is removed; the behavior stops. Same person, different environment.\n\nThe environment did the work."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Audit your environment for cues triggering bad habits",
+                    "Remove or hide those cues",
+                    "Add cues for good habits in their place",
+                    "Let the space push you toward desired behaviors"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The best way to change behavior is to change the environment.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-012",
+        "title": "The Plateau of Latent Potential",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Plateau of Latent Potential",
+                "content": "Progress is often invisible until a breakthrough point. You work and work and see nothing, then suddenly everything shifts. Trust the process through the plateau."
+            },
+            {
+                "type": "explanation",
+                "title": "The Ice Cube Effect",
+                "content": "Heat an ice cube from 25°F to 31°F - nothing happens. One more degree and suddenly it melts. The energy wasn't wasted at 30°; it was storing up.\n\nHabits store potential until breakthrough."
+            },
+            {
+                "type": "example",
+                "title": "The Language Learner",
+                "content": "Months of study with no visible progress. Then suddenly, comprehension unlocks. The plateau wasn't failure - it was foundation.\n\nThe breakthrough was built on invisible work."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "When progress seems stalled, remember the plateau",
+                    "Trust that work is accumulating even when invisible",
+                    "Don't quit right before the breakthrough",
+                    "The lack of visible progress doesn't mean lack of real progress"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Work is storing up until breakthrough. Don't quit on the plateau.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-013",
+        "title": "Habits Shape Identity",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Habits Shape Identity",
+                "content": "Every action is a vote for the type of person you wish to become. Each habit is a small vote for or against your desired identity."
+            },
+            {
+                "type": "explanation",
+                "title": "Voting for Identity",
+                "content": "You don't become a runner by running once. You become a runner by voting for 'runner' repeatedly through many runs. Each run is a vote.\n\nHabits are identity votes cast daily."
+            },
+            {
+                "type": "example",
+                "title": "The Writing Identity",
+                "content": "Write once - you're someone who wrote. Write daily - votes accumulate - you become a writer. The identity is earned through repeated votes.\n\nThe votes elect the identity."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify who you want to become",
+                    "Find the small votes (habits) that elect that identity",
+                    "Cast a vote for that identity today",
+                    "Accumulate enough votes to make the identity stick"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Every action is a vote for the person you wish to become.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-014",
+        "title": "Breaking Bad Habits",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Breaking Bad Habits",
+                "content": "Invert the four laws: make bad habits invisible, unattractive, difficult, and unsatisfying. The same laws work in reverse."
+            },
+            {
+                "type": "explanation",
+                "title": "The Inversion",
+                "content": "To break bad habits: hide cues (invisible), reframe benefits as costs (unattractive), add friction (difficult), and attach negative consequences (unsatisfying).\n\nSame framework, opposite application."
+            },
+            {
+                "type": "example",
+                "title": "The Social Media Break",
+                "content": "Delete apps (invisible), remind yourself of time waste (unattractive), require logging in each time (difficult), tell a friend if you use it (unsatisfying).\n\nThe habit now has uphill friction everywhere."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For a bad habit, apply inverse laws:",
+                    "Make it INVISIBLE: hide cues, remove temptations",
+                    "Make it UNATTRACTIVE: highlight the costs",
+                    "Make it DIFFICULT: add friction, increase steps",
+                    "Make it UNSATISFYING: create accountability, consequences"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Invisible, unattractive, difficult, unsatisfying.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-015",
+        "title": "Prime Your Environment",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Prime Your Environment",
+                "content": "Reset your space after using it to prepare for the next use. Prime tomorrow's environment today. Future success starts with present preparation."
+            },
+            {
+                "type": "explanation",
+                "title": "Tomorrow's Preparation",
+                "content": "When you leave a room, set it up for what you want to do next time. Future-you becomes present-you with everything ready.\n\nYou're essentially gifting your future self."
+            },
+            {
+                "type": "example",
+                "title": "The Night Reset",
+                "content": "Before bed: gym clothes laid out, coffee prepped, work bag by door. Morning-you has a primed environment. Success is already set up.\n\nNight-you did the work; morning-you gets the benefit."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Before leaving any space, prime it for next use",
+                    "Lay out items for tomorrow tonight",
+                    "Make future habits have zero start-up friction",
+                    "Treat environment preparation as part of the habit"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Prime your environment for your future self.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    }
+]

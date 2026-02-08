@@ -1,0 +1,212 @@
+[
+    {
+        "id": "habits-atomic-026",
+        "title": "Genes and Habits",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Genes and Habits",
+                "content": "Genes do not determine your destiny; they determine your areas of opportunity. Work with your nature, not against it. Find habits that suit you."
+            },
+            {
+                "type": "explanation",
+                "title": "Natural Fit",
+                "content": "Some habits come easier to certain people. Rather than forcing misfit habits, find versions that work with your disposition.\n\nChoose the game where the odds favor you."
+            },
+            {
+                "type": "example",
+                "title": "The Exercise Match",
+                "content": "Someone hates the gym but loves hiking. Instead of forcing gym habits, they build a hiking habit. Same outcome (fitness), different path that suits their nature.\n\nThe habit matched the person."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Notice which habits come easier to you",
+                    "For desired outcomes, explore different habit paths",
+                    "Choose versions that work with your nature",
+                    "Don't force mismatch; find fit"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Find the habit version that fits your nature.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-027",
+        "title": "The Law of Least Effort",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Law of Least Effort",
+                "content": "Behavior follows the path of least resistance. Design your life so the path of least resistance leads to good habits, not bad ones."
+            },
+            {
+                "type": "explanation",
+                "title": "Effortless Architecture",
+                "content": "We're wired to conserve energy. We'll take the easier path. So make good habits the easier path and bad habits the harder path.\n\nWork with human nature, not against it."
+            },
+            {
+                "type": "example",
+                "title": "The Snack Placement",
+                "content": "Healthy snacks on the counter, junk food in a high cabinet. The easier reach is also the healthier choice now. The architecture does the work.\n\nEase determined the choice."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify paths of least resistance in your life",
+                    "Do they lead to good or bad behaviors?",
+                    "Rearrange so the easy path is the good path",
+                    "Let laziness work for you, not against you"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Make good habits the path of least resistance.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-028",
+        "title": "Boredom Is the Greatest Threat",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Boredom Is the Greatest Threat",
+                "content": "The greatest threat to success is not failure but boredom. Habits become boring after a while. The champions show up anyway."
+            },
+            {
+                "type": "explanation",
+                "title": "Falling in Love with Boredom",
+                "content": "Early habits are exciting. Later, they're routine. The professional does the work when it's boring. The amateur only shows up when motivated.\n\nMaster the ability to work when it's not fun."
+            },
+            {
+                "type": "example",
+                "title": "The Gym Regular",
+                "content": "The person who exercises for decades isn't always motivated. They show up when bored, tired, unmotivated. That consistency is what builds results.\n\nThey fell in love with boring."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Expect boredom - it's normal, not a sign something's wrong",
+                    "Show up especially on boring days - that's when it counts most",
+                    "Professional = showing up regardless of feeling",
+                    "Find meaning in consistency, not just excitement"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Professionals show up when it's boring. That's what separates them.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-029",
+        "title": "Reflection and Review",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Reflection and Review",
+                "content": "Without reflection, we go through life executing but not learning. Regular review is how you improve, not just maintain."
+            },
+            {
+                "type": "explanation",
+                "title": "The Feedback Loop",
+                "content": "Action without reflection is just repetition. Reflection asks: what worked? What didn't? How can I improve? This creates true learning.\n\nReview turns experience into improvement."
+            },
+            {
+                "type": "example",
+                "title": "The Annual Review",
+                "content": "Each year, review: what went well? What didn't? What will I do differently? This single practice has compounding effects over years.\n\nReview creates course correction."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Schedule regular reflection: daily, weekly, monthly, annually",
+                    "Ask: what worked? What didn't? What will I change?",
+                    "Write it down - reflection without writing is thinking",
+                    "Use reflection to continuously improve, not just continue"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Reflection converts experience into improvement.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-030",
+        "title": "Small Changes, Remarkable Results",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Small Changes, Remarkable Results",
+                "content": "You don't need remarkable improvement. You need small improvements that compound. Tiny changes lead to remarkable results over time."
+            },
+            {
+                "type": "explanation",
+                "title": "The Aggregation of Marginal Gains",
+                "content": "1% improvements seem trivial. But 1% improvement daily for a year = 37x better. Small, sustainable changes beat dramatic unsustainable ones.\n\nThink small, compound big."
+            },
+            {
+                "type": "example",
+                "title": "The Reading Habit",
+                "content": "Read 20 pages per day = 30 books a year. Seems small on any given day. Over 10 years = 300 books. The small habit became a remarkable result.\n\nAtomic became extraordinary."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Lower ambition for daily change",
+                    "Raise ambition for long-term consistency",
+                    "Make the change small enough to do every day",
+                    "Trust: small + time = remarkable"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Small changes → remarkable results. That's the atomic habit.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    }
+]

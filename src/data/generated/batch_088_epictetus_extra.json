@@ -1,0 +1,212 @@
+[
+    {
+        "id": "wisdom-epictetus-extra-001",
+        "title": "Wealth Consists Not In Having Great Possessions",
+        "category": "stoicism",
+        "source": {
+            "book": "Discourses",
+            "author": "Epictetus"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Wealth Consists Not In Having",
+                "content": "Wealth consists not in having great possessions, but in having few wants. The rich are those who want little, not those who have much."
+            },
+            {
+                "type": "explanation",
+                "title": "The Desire Economy",
+                "content": "More possessions create more wants. The billionaire still wants more. True wealth is achieved by reducing desires below means.\n\nWealth is the gap between having and wanting."
+            },
+            {
+                "type": "example",
+                "title": "The Content Simple Life",
+                "content": "Someone with little is content. Another with millions is anxious for more. Who is wealthier? Contentment, not assets, determines wealth.\n\nThe contentment was the wealth."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Rather than increasing assets, try decreasing desires",
+                    "Ask: do I really need this, or just want it?",
+                    "Wealth is a ratio of having to wanting",
+                    "Reduce the denominator, not just the numerator"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Wealth consists in having few wants.",
+                "quoteAuthor": "Epictetus"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-epictetus-extra-002",
+        "title": "Freedom Is The Only Worthy Goal",
+        "category": "stoicism",
+        "source": {
+            "book": "Discourses",
+            "author": "Epictetus"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Freedom Is The Only Worthy Goal",
+                "content": "Freedom is the only worthy goal in life. It is won by disregarding things that lie beyond our control."
+            },
+            {
+                "type": "explanation",
+                "title": "The Path to Freedom",
+                "content": "External things can always be taken. Internal things cannot. Freedom from external dependence is the only freedom that can't be revoked.\n\nWant nothing outside your control."
+            },
+            {
+                "type": "example",
+                "title": "The Uncontrollable Loss",
+                "content": "Someone loses external things - money, status, possessions. Their inner freedom remains. They weren't enslaved to what could be taken.\n\nThe freedom survived the loss."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify where you're enslaved to externals",
+                    "Work to disregard things outside your control",
+                    "Build inner freedom that can't be taken",
+                    "External loss shouldn't mean inner loss"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Freedom is won by disregarding what's beyond control.",
+                "quoteAuthor": "Epictetus"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-epictetus-extra-003",
+        "title": "Circumstances Don't Make The Man",
+        "category": "stoicism",
+        "source": {
+            "book": "Discourses",
+            "author": "Epictetus"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Circumstances Don't Make The Man",
+                "content": "Circumstances don't make the man; they merely reveal him to himself. Crisis shows what was always there. Character precedes circumstance."
+            },
+            {
+                "type": "explanation",
+                "title": "The Revelation",
+                "content": "You don't become someone different in crisis - you reveal who you always were. Character is exposed, not created, by difficulty.\n\nCrisis is a mirror, not a maker."
+            },
+            {
+                "type": "example",
+                "title": "The Tested Character",
+                "content": "In crisis, some people rise, others fall. The crisis didn't create these differences - it revealed them. The character was there before.\n\nThe crisis showed what was."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Build character before crisis reveals it",
+                    "Don't blame circumstances for revealing your character",
+                    "Use difficulty as a mirror to see yourself",
+                    "Crisis reveals; prepare what it will reveal"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Circumstances reveal the man to himself.",
+                "quoteAuthor": "Epictetus"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-epictetus-extra-004",
+        "title": "First Learn The Meaning Of What You Say",
+        "category": "stoicism",
+        "source": {
+            "book": "Discourses",
+            "author": "Epictetus"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "First Learn The Meaning",
+                "content": "First say to yourself what you would be; and then do what you have to do. The vision must precede the action."
+            },
+            {
+                "type": "explanation",
+                "title": "Identity Then Action",
+                "content": "Know who you want to be first. Then the actions become clear. Without a vision of identity, action has no direction.\n\nBe before you do."
+            },
+            {
+                "type": "example",
+                "title": "The Clear Identity",
+                "content": "Someone decides to be a writer. Now the actions are clear: write daily, develop skills, submit work. The identity organized the actions.\n\nThe identity created the direction."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Decide who you want to be",
+                    "Let that identity guide your actions",
+                    "Don't act randomly - act from identity",
+                    "First be, then do"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "First say what you would be; then do.",
+                "quoteAuthor": "Epictetus"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-epictetus-extra-005",
+        "title": "Demand Not That Events Go As You Wish",
+        "category": "stoicism",
+        "source": {
+            "book": "Enchiridion",
+            "author": "Epictetus"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Demand Not That Events Go As You Wish",
+                "content": "Demand not that events should happen as you wish; but wish them to happen as they do happen, and you will go on well."
+            },
+            {
+                "type": "explanation",
+                "title": "The Acceptance Formula",
+                "content": "We suffer when reality doesn't match expectation. Adjust expectation, not reality. Wish for what is, and conflict disappears.\n\nAlign with reality, don't fight it."
+            },
+            {
+                "type": "example",
+                "title": "The Weather Acceptance",
+                "content": "It rains on the outdoor event. Fight this and suffer. Accept and adapt, and continue well. The acceptance determined the experience.\n\nThe wish aligned with reality."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Notice where you're fighting reality",
+                    "Instead of demanding change, adjust your wishes",
+                    "Wish for what is happening",
+                    "Acceptance greases the wheels of well-being"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Wish events to happen as they do happen.",
+                "quoteAuthor": "Epictetus"
+            }
+        ]
+    }
+]

@@ -1,0 +1,212 @@
+[
+    {
+        "id": "wisdom-final-001",
+        "title": "This Too Shall Pass",
+        "category": "philosophy",
+        "source": {
+            "book": "Ancient Wisdom",
+            "author": "Persian Proverb"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "This Too Shall Pass",
+                "content": "This too shall pass. Whether good or bad, all states are temporary. This is wisdom for both suffering and success."
+            },
+            {
+                "type": "explanation",
+                "title": "The Impermanence Wisdom",
+                "content": "In suffering: this will end. In joy: treasure it, for this will end too. Impermanence is the constant. This wisdom suits all circumstances.\n\nNothing lasts - act accordingly."
+            },
+            {
+                "type": "example",
+                "title": "The Storm That Passed",
+                "content": "In the worst moment, someone remembers: this too shall pass. It provides relief. In the best moment, they remember: this too shall pass. It inspires gratitude.\n\nThe wisdom fit every moment."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "In difficulty, remember: this too shall pass",
+                    "In joy, remember: this too shall pass - treasure it",
+                    "Let impermanence be comfort and motivation",
+                    "Nothing lasts - act accordingly"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "This too shall pass.",
+                "quoteAuthor": "Persian Proverb"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-final-002",
+        "title": "Actions Speak Louder",
+        "category": "philosophy",
+        "source": {
+            "book": "Ancient Wisdom",
+            "author": "Proverb"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Actions Speak Louder",
+                "content": "Actions speak louder than words. What you do reveals who you are. Words can deceive; actions cannot."
+            },
+            {
+                "type": "explanation",
+                "title": "The Behavioral Truth",
+                "content": "Intentions are invisible. Words can be false. Actions are visible and reveal truth. Judge yourself and others by actions, not claims.\n\nAction is the honest test."
+            },
+            {
+                "type": "example",
+                "title": "The Revealed Character",
+                "content": "Someone claims one thing but does another. The action is the truth; the claim was noise. Their character was revealed in what they did.\n\nActions told the truth."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Align your actions with your stated values",
+                    "Judge yourself by what you do, not what you intend",
+                    "Watch what people do, not what they say",
+                    "Make actions speak your truth"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Actions speak louder than words.",
+                "quoteAuthor": "Proverb"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-final-003",
+        "title": "If You Want Something Done",
+        "category": "productivity",
+        "source": {
+            "book": "Proverbs",
+            "author": "Various"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "If You Want Something Done",
+                "content": "If you want something done right, do it yourself. Or: delegate, but inspect. Either way, responsibility for standards is yours."
+            },
+            {
+                "type": "explanation",
+                "title": "The Ownership Reality",
+                "content": "Delegation is necessary but doesn't transfer responsibility. Either do it yourself or ensure standards through oversight. You're responsible either way.\n\nOwnership cannot be delegated."
+            },
+            {
+                "type": "example",
+                "title": "The Quality Control",
+                "content": "Someone delegates and assumes it's handled. It's not. Another delegates and inspects. The second gets what they want.\n\nThe oversight maintained the standard."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For what truly matters, do it yourself or inspect carefully",
+                    "Delegation doesn't mean abdication",
+                    "Trust but verify on important matters",
+                    "Responsibility for standards stays with you"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "If you want something done right: do it or verify it.",
+                "quoteAuthor": "Proverb"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-final-004",
+        "title": "The Best Time Was Yesterday",
+        "category": "philosophy",
+        "source": {
+            "book": "Chinese Proverb",
+            "author": "Ancient Wisdom"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Best Time Was Yesterday",
+                "content": "The best time to plant a tree was 20 years ago. The second best time is now. Don't let regret about the past prevent action in the present."
+            },
+            {
+                "type": "explanation",
+                "title": "The Now Imperative",
+                "content": "Yes, you should have started earlier. But you didn't. The only time you have is now. Regret about the past is just another delay.\n\nStart now."
+            },
+            {
+                "type": "example",
+                "title": "The Late Start",
+                "content": "Someone wishes they'd started a career change years ago. But they didn't. They can either keep wishing or start now. Starting now is the only real option.\n\nThe second best time was taken."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Stop mourning the time you should have started",
+                    "The second best time is now",
+                    "Don't add delay to delay",
+                    "Plant the tree today"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The second best time to start is now.",
+                "quoteAuthor": "Chinese Proverb"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-final-005",
+        "title": "Be The Change",
+        "category": "philosophy",
+        "source": {
+            "book": "Gandhi's Teachings",
+            "author": "Mahatma Gandhi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Be The Change",
+                "content": "Be the change you wish to see in the world. Don't wait for others. Start with yourself. Change begins with the person in the mirror."
+            },
+            {
+                "type": "explanation",
+                "title": "The Personal Revolution",
+                "content": "Complaining about the world is easy. Being the change is hard but effective. Every movement starts with someone embodying the change.\n\nYou are the starting point."
+            },
+            {
+                "type": "example",
+                "title": "The Local Change",
+                "content": "Instead of complaining about rudeness, someone becomes radically kind. Their kindness spreads. Being the change changed others.\n\nThe embodiment was the lever."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify what you wish was different in the world",
+                    "Start embodying that change yourself",
+                    "Don't wait for others or systems",
+                    "Be the change you wish to see"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Be the change you wish to see in the world.",
+                "quoteAuthor": "Mahatma Gandhi"
+            }
+        ]
+    }
+]

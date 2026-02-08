@@ -1,0 +1,212 @@
+[
+    {
+        "id": "habits-atomic-021",
+        "title": "Commitment Devices",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Commitment Devices",
+                "content": "Use commitment devices: choices you make in the present that lock in better behavior in the future. Make good habits inevitable; make bad habits impossible."
+            },
+            {
+                "type": "explanation",
+                "title": "Future Self Protection",
+                "content": "Present-you has willpower; future-you may not. Lock future-you into good behavior with present decisions: commitments, investments, barriers.\n\nProtect your future self from their weaker moments."
+            },
+            {
+                "type": "example",
+                "title": "The Auto-Save",
+                "content": "Setting up automatic savings means you never have to choose. The money moves before you can spend it. The commitment device removed the decision.\n\nGood behavior is now automatic."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify behaviors you struggle with when tired or stressed",
+                    "Create a commitment device that removes the choice",
+                    "Automate, prepay, sign up, tell someone - lock it in",
+                    "Protect future-you with present-you's wisdom"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Make good behavior inevitable; bad behavior impossible.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-022",
+        "title": "The Social Environment",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Social Environment",
+                "content": "We imitate the habits of three groups: the close, the many, and the powerful. To build better habits, join a culture where the desired behavior is normal."
+            },
+            {
+                "type": "explanation",
+                "title": "Tribal Conformity",
+                "content": "Belonging matters more than being right. We adopt behaviors to fit in. If your tribe exercises, you'll exercise. If they don't, you likely won't.\n\nChange your tribe to change your habits."
+            },
+            {
+                "type": "example",
+                "title": "The Running Club",
+                "content": "Someone joins a running club. Now not-running feels like betraying the tribe. The social expectation creates behavior. Same person, different group, different habits.\n\nThe tribe pulled the behavior."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify what behaviors your current circles reinforce",
+                    "Seek communities where your desired habit is normal",
+                    "Make the behavior part of your social identity",
+                    "Let belonging drive behavior"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Join a culture where your desired behavior is normal.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-023",
+        "title": "Reframing Difficulty",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Reframing Difficulty",
+                "content": "Change 'have to' to 'get to.' You don't have to exercise - you get to build a body that's capable. Reframe burdens as opportunities."
+            },
+            {
+                "type": "explanation",
+                "title": "The Language Shift",
+                "content": "Language shapes experience. 'Have to' feels like obligation; 'get to' feels like privilege. Same action, different frame, different feeling.\n\nReframe your internal dialogue."
+            },
+            {
+                "type": "example",
+                "title": "The Morning Alarm",
+                "content": "'I have to wake up early' vs. 'I get to start my day before anyone else.' The alarm is the same; the meaning is different.\n\nThe frame changed the experience."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Notice when you think 'I have to...'",
+                    "Replace with 'I get to...'",
+                    "Find the genuine benefit being framed as burden",
+                    "Let the reframe change your experience"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "You don't have to. You get to.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-024",
+        "title": "Motion vs. Action",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Motion vs. Action",
+                "content": "Motion is planning, strategizing, learning. Action is doing the thing that produces results. Motion feels productive but action gets results."
+            },
+            {
+                "type": "explanation",
+                "title": "The Planning Trap",
+                "content": "Reading about exercise isn't exercising. Planning to write isn't writing. Motion feels like progress without the risk of failure.\n\nTo succeed, trade motion for action."
+            },
+            {
+                "type": "example",
+                "title": "The Forever Preparer",
+                "content": "Someone reads 20 books about starting a business but never starts one. They're in perpetual motion, feeling productive, producing nothing.\n\nMotion became a hiding place from action."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify where motion is masquerading as action",
+                    "Set a limit: 'No more than X preparation before action'",
+                    "Start before you feel fully ready",
+                    "Trade motion for action; trade planning for doing"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Motion feels productive. Action produces results.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "habits-atomic-025",
+        "title": "The Point of No Return",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Point of No Return",
+                "content": "Some one-time actions lock in good habits: buying equipment, changing location, automating deductions. These single actions have permanent effects."
+            },
+            {
+                "type": "explanation",
+                "title": "One-Time High Leverage",
+                "content": "Buying a water filter means you drink more water without daily willpower. One decision, permanent impact.\n\nIdentify and make these leverage decisions."
+            },
+            {
+                "type": "example",
+                "title": "The Smaller Plates",
+                "content": "Buying smaller plates leads to eating less - forever - with one purchase. You don't have to decide portion sizes each meal; the plate did it.\n\nOne action, endless influence."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify one-time actions that could lock in good habits",
+                    "Invest in equipment, automation, environment changes",
+                    "Make the decision once and benefit forever",
+                    "Look for high-leverage single actions"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "One decision can shape thousands of future moments.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    }
+]

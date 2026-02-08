@@ -1,0 +1,212 @@
+[
+    {
+        "id": "strategy-suntzu-011",
+        "title": "Plan for Victory",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Plan for Victory",
+                "content": "Plans are worthless, but planning is essential. The specific plan will change, but the process of planning prepares you for anything."
+            },
+            {
+                "type": "explanation",
+                "title": "Planning vs. Plans",
+                "content": "No plan survives contact with reality. But the thinking that goes into planning - understanding options, resources, contingencies - prepares you to adapt.\n\nThe plan is a scaffold; planning is the building."
+            },
+            {
+                "type": "example",
+                "title": "The Business Plan",
+                "content": "No startup follows its business plan exactly. But the exercise of writing it forces thinking about customers, competition, risks.\n\nThe document becomes irrelevant; the preparation remains valuable."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Plan thoroughly but hold plans loosely",
+                    "Use planning to think through scenarios",
+                    "Expect your plan to change upon contact with reality",
+                    "Value the process more than the document"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Plans are worthless, but planning is essential.",
+                "quoteAuthor": "Dwight D. Eisenhower (echoing Sun Tzu)"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-012",
+        "title": "Avoid Prolonged Warfare",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Avoid Prolonged Warfare",
+                "content": "There is no instance of a nation benefiting from prolonged warfare. Quick, decisive campaigns preserve resources; long ones exhaust them."
+            },
+            {
+                "type": "explanation",
+                "title": "The Cost of Attrition",
+                "content": "Every day of conflict consumes resources. Even the winning side is weakened by prolonged struggle. The fast victory is almost always better.\n\nEnd conflicts quickly. Don't let them drain you."
+            },
+            {
+                "type": "example",
+                "title": "The Endless Lawsuit",
+                "content": "Companies sometimes 'win' lawsuits after years of litigation. But legal fees, distraction, and reputation damage mean everyone lost.\n\nA quick settlement, even if imperfect, might have been the true victory."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Seek decisive resolution to conflicts",
+                    "Calculate the cost of prolonged struggle",
+                    "Sometimes the best strategy is ending quickly, not winning perfectly",
+                    "Avoid wars of attrition - even the winner loses"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "There is no instance of benefiting from prolonged warfare.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-013",
+        "title": "Numerical Superiority",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Concentrate Your Forces",
+                "content": "When ten to the enemy's one, surround them. When five to one, attack. When two to one, divide them. Equal numbers require strategy."
+            },
+            {
+                "type": "explanation",
+                "title": "The Math of Advantage",
+                "content": "Sun Tzu is practical about numbers. If you have overwhelming advantage, use it. If you're evenly matched, be clever. If outnumbered, don't fight the same war.\n\nKnow your ratios and adjust accordingly."
+            },
+            {
+                "type": "example",
+                "title": "The Niche Strategy",
+                "content": "A small company can't compete with a giant across all fronts. So they pick one niche where they can concentrate forces and be the bigger player.\n\nLocally, they have numerical superiority even if globally they don't."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Assess your force relative to competitors or challenges",
+                    "If stronger, leverage it directly",
+                    "If evenly matched, outthink rather than outmuscle",
+                    "If weaker, find a smaller battlefield where you're stronger"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "When strong, attack. When weak, retreat. When equal, strategize.",
+                "quoteAuthor": "Sun Tzu (paraphrased)"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-014",
+        "title": "Attack Plans, Not Forces",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Attack Plans, Not Forces",
+                "content": "The highest form of generalship is to frustrate the enemy's plans; the next best is to prevent their alliances; then to attack their army; last is to besiege their cities."
+            },
+            {
+                "type": "explanation",
+                "title": "The Hierarchy of Attack",
+                "content": "Attacking plans is cheap - just information and timing. Preventing alliances is moderately expensive. Fighting armies is costly. Sieges are the costliest.\n\nAlways prefer higher-level intervention to lower-level force."
+            },
+            {
+                "type": "example",
+                "title": "The Pre-Emptive Hire",
+                "content": "A company hires a key person the competitor needed for their strategy. No direct conflict, but the competitor's plan is now impossible.\n\nThey attacked at the plan level, not the market level."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Before direct conflict, ask: can I disrupt their plan instead?",
+                    "Prevent opposing alliances when possible",
+                    "Reserve direct force for when indirect measures fail",
+                    "Fight the war at the highest level you can"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "The highest form of generalship is to frustrate the enemy's plans.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    },
+    {
+        "id": "strategy-suntzu-015",
+        "title": "Unity of Command",
+        "category": "strategy",
+        "source": {
+            "book": "The Art of War",
+            "author": "Sun Tzu"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Unity of Command",
+                "content": "An army confused about its general's intent cannot fight effectively. Clear direction and unified purpose are essential for victory."
+            },
+            {
+                "type": "explanation",
+                "title": "The Clarity Imperative",
+                "content": "Every soldier must understand the commander's intent. This allows independent action aligned with overall strategy.\n\nAmbiguity causes fragmentation. Clarity creates coordination."
+            },
+            {
+                "type": "example",
+                "title": "The Startup Alignment",
+                "content": "Successful startups have clear vision everyone shares. Failed ones have confused or competing visions across teams.\n\nThe difference isn't talent - it's clarity and unity of purpose."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Ensure all participants understand the central goal",
+                    "Communicate intent, not just tasks",
+                    "Align everyone on what victory looks like",
+                    "Remove confusion about priorities"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "An army confused about its general's intent cannot fight effectively.",
+                "quoteAuthor": "Sun Tzu"
+            }
+        ]
+    }
+]

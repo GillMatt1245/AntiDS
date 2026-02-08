@@ -1,0 +1,212 @@
+[
+    {
+        "id": "strategy-musashi-011",
+        "title": "The Body of a Rock",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Body of a Rock",
+                "content": "When you have mastered the Way, your body becomes like a rock - immovable, invincible, steady. Nothing external can disturb you."
+            },
+            {
+                "type": "explanation",
+                "title": "Unshakeable Presence",
+                "content": "The rock doesn't react to weather - it simply is. The master has this quality: centered, grounded, unmoved by circumstances.\n\nThis isn't numbness but stability. You feel everything and move nothing."
+            },
+            {
+                "type": "example",
+                "title": "The Crisis Leader",
+                "content": "In crisis, some leaders panic while others become calmer. The rock-like leader provides anchor for everyone else's anxiety.\n\nTheir steadiness is itself a strategic asset."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "When disturbed, ground yourself and become still",
+                    "Practice maintaining center when pressured",
+                    "Be the rock that others can anchor to",
+                    "Let circumstances flow past without moving you"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "When mastered, your body becomes like a rock.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-012",
+        "title": "A Thousand Days of Training",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "A Thousand Days of Training",
+                "content": "One thousand days of training to forge the spirit. Ten thousand days of training to polish it. Mastery requires decades of dedicated practice."
+            },
+            {
+                "type": "explanation",
+                "title": "The Mastery Timeline",
+                "content": "Musashi is realistic: basic competence takes three years. Mastery takes thirty. There are no shortcuts.\n\nThose who expect quick mastery are deceived. True skill demands time."
+            },
+            {
+                "type": "example",
+                "title": "The 10,000 Hour Rule",
+                "content": "Research suggests about 10,000 hours of deliberate practice create expertise. This is roughly ten years of serious work.\n\nMusashi knew this six centuries ago."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Accept that mastery takes longer than you want",
+                    "Begin the thousand days of forging now",
+                    "Focus on daily practice, not quick results",
+                    "Trust the process over years, not weeks"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "A thousand days to forge, ten thousand days to polish.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-013",
+        "title": "Hold Down the Pillow",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Hold Down the Pillow",
+                "content": "Before the enemy fully awakens their attack, suppress it. Hold down the pillow - don't let their head rise. Preempt before the threat forms."
+            },
+            {
+                "type": "explanation",
+                "title": "Preemptive Suppression",
+                "content": "A pillow holds the head down. Similarly, suppress threats before they develop. The moment the enemy begins to form intention, interrupt it.\n\nDon't wait for the attack to form before responding."
+            },
+            {
+                "type": "example",
+                "title": "The Competitive Response",
+                "content": "A company sees a competitor beginning to enter their market. Instead of waiting, they preemptively drop prices, lock up distribution, or acquire key talent.\n\nThey held down the pillow."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify threats while they're still forming",
+                    "Act before they fully develop",
+                    "Suppress the 'head' before it rises",
+                    "Be proactive against emerging challenges, not reactive to mature ones"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Hold down the pillow - suppress before they rise.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-014",
+        "title": "The Mountain-Sea Spirit",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "The Mountain-Sea Spirit",
+                "content": "It is bad to repeat the same thing several times. If you repeat a tactic twice, you may do it a third time, but not a fourth. Mountains remain but the sea moves constantly."
+            },
+            {
+                "type": "explanation",
+                "title": "Unpredictability",
+                "content": "A predictable warrior is a dead warrior. Vary your tactics. What worked once, the enemy now expects. Change keeps them off balance.\n\nBe both mountain (stable) and sea (ever-changing)."
+            },
+            {
+                "type": "example",
+                "title": "The Negotiation Variation",
+                "content": "A negotiator who always makes the same moves becomes readable. The skilled negotiator varies: sometimes aggressive, sometimes soft, sometimes silent.\n\nUnpredictability itself is a tool."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify patterns you repeat that opponents could predict",
+                    "Vary your approaches deliberately",
+                    "Don't use the same tactic more than twice in a row",
+                    "Blend stability and change"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "If you repeat a tactic twice, do it a third time, but not a fourth.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    },
+    {
+        "id": "strategy-musashi-015",
+        "title": "Understand the Spirit",
+        "category": "strategy",
+        "source": {
+            "book": "The Book of Five Rings",
+            "author": "Miyamoto Musashi"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Understand the Spirit",
+                "content": "There is spirit in everything. In strategy, understand the spirit of your opponent, your weapon, the occasion. Spirit matters more than technique."
+            },
+            {
+                "type": "explanation",
+                "title": "Beyond Mechanics",
+                "content": "A move can be technically perfect but lacking spirit. Another can be technically rough but full of spirit. Spirit often determines victory.\n\nSpirit is intention, energy, soul in action."
+            },
+            {
+                "type": "example",
+                "title": "The Spirit of Teams",
+                "content": "Teams with inferior talent but superior spirit often win. The 'heart' of a team is real, not just metaphor.\n\nSpirit transforms capability."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Assess the spirit in your current challenges",
+                    "Bring full spirit to your actions, not just technique",
+                    "Read the spirit of opponents and situations",
+                    "When spirit is weak, address it before tactics"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Spirit matters more than technique.",
+                "quoteAuthor": "Miyamoto Musashi"
+            }
+        ]
+    }
+]

@@ -1,0 +1,212 @@
+[
+    {
+        "id": "wisdom-habits-extra-001",
+        "title": "Make Bad Habits Invisible",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Make Bad Habits Invisible",
+                "content": "The inversion of the first law: make the bad habit invisible. Remove cues for the habits you want to eliminate. Out of sight is out of mind."
+            },
+            {
+                "type": "explanation",
+                "title": "Environmental Redesign",
+                "content": "You can't eliminate cues entirely, but you can reduce exposure. Remove the phone from the bedroom. Hide the snacks. Make the bad habit harder to see.\n\nInvisibility reduces temptation."
+            },
+            {
+                "type": "example",
+                "title": "The Hidden Phone",
+                "content": "Someone keeps their phone visible all day and constantly checks it. Another puts the phone in a drawer. The visible one loses hours; the hidden one is productive.\n\nOut of sight was out of mind."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify bad habits you want to break",
+                    "Find the cues that trigger them",
+                    "Make those cues invisible or reduce exposure",
+                    "Redesign your environment to remove temptation"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Make bad habits invisible.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-habits-extra-002",
+        "title": "Make Bad Habits Unattractive",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Make Bad Habits Unattractive",
+                "content": "The inversion of the second law: make the bad habit unattractive. Highlight the downsides. Associate the habit with negative feelings."
+            },
+            {
+                "type": "explanation",
+                "title": "Reframing the Habit",
+                "content": "We do bad habits because they're attractive in some way. Reframe them. Focus on what the habit costs, not what it gives.\n\nMake the bad habit undesirable."
+            },
+            {
+                "type": "example",
+                "title": "The Smoking Reframe",
+                "content": "Instead of 'I'm quitting smoking,' reframe to 'I'm a non-smoker.' Now smoking isn't something you're giving up; it's just not who you are.\n\nThe reframe changed the attraction."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Identify why the bad habit seems attractive",
+                    "Reframe: highlight costs, downplay benefits",
+                    "Shift identity away from the habit",
+                    "Make doing the habit unappealing"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Make bad habits unattractive.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-habits-extra-003",
+        "title": "Make Bad Habits Difficult",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Make Bad Habits Difficult",
+                "content": "The inversion of the third law: make the bad habit difficult. Add friction. Every layer of difficulty reduces likelihood."
+            },
+            {
+                "type": "explanation",
+                "title": "Strategic Friction",
+                "content": "Laziness works both ways. If good habits should be easy, bad habits should be hard. Add steps, delays, inconveniences.\n\nFriction is a feature, not a bug."
+            },
+            {
+                "type": "example",
+                "title": "The Login Barrier",
+                "content": "Someone logs out of social media after each use. The login friction is just enough to prevent mindless checking. The difficulty reduced the habit.\n\nThe friction was intentional."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For habits you want to break, add friction",
+                    "Make the habit require more steps",
+                    "Use commitment devices that add difficulty",
+                    "Strategic difficulty reduces unwanted behavior"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Make bad habits difficult.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-habits-extra-004",
+        "title": "Make Bad Habits Unsatisfying",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Make Bad Habits Unsatisfying",
+                "content": "The inversion of the fourth law: make the bad habit unsatisfying. Add an immediate cost. Make the punishment visible and immediate."
+            },
+            {
+                "type": "explanation",
+                "title": "The Immediate Cost",
+                "content": "Bad habits feel good in the moment but hurt later. Invert this: add an immediate cost to reduce the behavior. Accountability partners help.\n\nPain now prevents pain later."
+            },
+            {
+                "type": "example",
+                "title": "The Accountability Bet",
+                "content": "Someone bets money that they'll exercise. Now missing a workout has immediate cost: losing money. The consequence is immediate, not distant.\n\nThe immediate cost changed behavior."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "Add immediate negative consequences to bad habits",
+                    "Get an accountability partner",
+                    "Make breaking the commitment painful now, not later",
+                    "Immediate pain prevents the behavior"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Make bad habits unsatisfying.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    },
+    {
+        "id": "wisdom-habits-extra-005",
+        "title": "Standardize Before You Optimize",
+        "category": "productivity",
+        "source": {
+            "book": "Atomic Habits",
+            "author": "James Clear"
+        },
+        "slides": [
+            {
+                "type": "concept",
+                "title": "Standardize Before You Optimize",
+                "content": "You can't improve a habit that doesn't exist. First, establish the habit. Then optimize it. Standardize before you optimize."
+            },
+            {
+                "type": "explanation",
+                "title": "The Order of Operations",
+                "content": "People try to optimize habits they haven't yet established. The first goal is consistency, not perfection. Show up first; improve later.\n\nConsistency beats optimization."
+            },
+            {
+                "type": "example",
+                "title": "The New Gym Goer",
+                "content": "Someone new to exercise tries complex programs. Another just goes every day, even for 5 minutes. The consistent one builds the habit; the optimizer doesn't.\n\nThe standard came before the optimization."
+            },
+            {
+                "type": "action",
+                "title": "Apply This Today",
+                "steps": [
+                    "For new habits, focus on showing up, not perfection",
+                    "Establish consistency first",
+                    "Optimization comes after the habit is standard",
+                    "First make it happen; then make it better"
+                ]
+            },
+            {
+                "type": "takeaway",
+                "title": "Remember This",
+                "quote": "Standardize before you optimize.",
+                "quoteAuthor": "James Clear"
+            }
+        ]
+    }
+]
